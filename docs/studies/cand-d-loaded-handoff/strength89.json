@@ -1,0 +1,393 @@
+{
+  "label": "exploratory",
+  "old42": {
+    "motor_arm_angle": 90,
+    "straddle": false,
+    "F": 42,
+    "T": [
+      22.225524266349794,
+      21.817586262618565
+    ],
+    "per_support_outer_N": {
+      "motor tube": [
+        80.15925777208187,
+        94.14052366256136
+      ],
+      "idler18": [
+        26.70867033335915,
+        26.70867033335915
+      ],
+      "relay": [
+        38.62013084611852,
+        20.041279128136484
+      ],
+      "idler16": [
+        47.58696272721169,
+        47.58696272721183
+      ],
+      "screw": [
+        11.202610903462231,
+        10.697866192869602
+      ]
+    },
+    "motor_L415_static_s0": 0.4036518867922144,
+    "relay_L415_static_s0": 0.9839428082574493,
+    "thrust_F3_static_s0": 22.19047619047619,
+    "pins": [
+      {
+        "d": 0.75,
+        "Fn_sum": 24.46448798476623,
+        "beam_bending_upper_MPa": 256.94590656659227,
+        "transverse_shear_upper_MPa": 73.83503062258397,
+        "lug_projected_bearing_upper_MPa": 130.47726925208656
+      },
+      {
+        "d": 0.75,
+        "Fn_sum": 42.301937165239195,
+        "beam_bending_upper_MPa": 533.6578055820366,
+        "transverse_shear_upper_MPa": 127.66933147895611,
+        "lug_projected_bearing_upper_MPa": 225.61033154794237
+      }
+    ],
+    "teeth": [
+      {
+        "teeth": [
+          18,
+          27
+        ],
+        "module": 0.16,
+        "width": 1.1,
+        "Fn": 13.981265890479493,
+        "Ft": 13.138092386529303,
+        "Lewis_nominal_MPa": [
+          229.9478386489151,
+          197.6446302620065
+        ],
+        "root_t_req_500MPa_K1p5": 0.2782001219931598,
+        "pitch_pressure_MPa": 1226.5875687388166,
+        "single_tooth_full_path_edge_max_MPa": 2127.5355086854343,
+        "pitch_at_half_effective_face_MPa": 1734.6567751486755,
+        "engagement_tangent_range": [
+          0.1076304363527234,
+          0.8537945428346584
+        ]
+      },
+      {
+        "teeth": [
+          27,
+          51
+        ],
+        "module": 0.16,
+        "width": 1.1,
+        "Fn": 10.483222094286734,
+        "Ft": 9.85100644406104,
+        "Lewis_nominal_MPa": [
+          148.19491818624877,
+          130.88914458455102
+        ],
+        "root_t_req_500MPa_K1p5": 0.24089703903519283,
+        "pitch_pressure_MPa": 830.7396011572181,
+        "single_tooth_full_path_edge_max_MPa": 1102.0025756468226,
+        "pitch_at_half_effective_face_MPa": 1174.8432107569536,
+        "engagement_tangent_range": [
+          0.32355418425087135,
+          1.123642079619684
+        ]
+      },
+      {
+        "teeth": [
+          18,
+          24
+        ],
+        "module": 0.16,
+        "width": 1.45,
+        "Fn": 24.363907959695343,
+        "Ft": 22.894584523232773,
+        "Lewis_nominal_MPa": [
+          303.98662098785036,
+          270.7926796156139
+        ],
+        "root_t_req_500MPa_K1p5": 0.31986732994461226,
+        "pitch_pressure_MPa": 1445.1262087079958,
+        "single_tooth_full_path_edge_max_MPa": 2390.622807448206,
+        "pitch_at_half_effective_face_MPa": 2043.7170836956598,
+        "engagement_tangent_range": [
+          0.11418677218184436,
+          0.8537945428346584
+        ]
+      },
+      {
+        "teeth": [
+          24,
+          48
+        ],
+        "module": 0.16,
+        "width": 1.45,
+        "Fn": 17.938029205543852,
+        "Ft": 16.85623367589167,
+        "Lewis_nominal_MPa": [
+          199.37224371508836,
+          171.31244645148328
+        ],
+        "root_t_req_500MPa_K1p5": 0.27446297937631364,
+        "pitch_pressure_MPa": 994.2071969307696,
+        "single_tooth_full_path_edge_max_MPa": 1422.8158569884354,
+        "pitch_at_half_effective_face_MPa": 1406.021301708433,
+        "engagement_tangent_range": [
+          0.24396895566186916,
+          1.0350009093924024
+        ]
+      }
+    ]
+  },
+  "straddled_same_axes42": {
+    "motor_arm_angle": 90,
+    "straddle": true,
+    "F": 42,
+    "T": [
+      19.46002987321297,
+      19.10354561117391
+    ],
+    "per_support_outer_N": {
+      "motor tube": [
+        7.6986481562244515,
+        13.769675137771427
+      ],
+      "idler18": [
+        26.70867033335915,
+        26.70867033335915
+      ],
+      "relay": [
+        38.62013084611852,
+        20.041279128136484
+      ],
+      "idler16": [
+        47.58696272721169,
+        47.58696272721183
+      ],
+      "screw": [
+        11.202610903462231,
+        10.697866192869602
+      ]
+    },
+    "motor_L415_static_s0": 2.7596874740902684,
+    "relay_L415_static_s0": 0.9839428082574493,
+    "thrust_F3_static_s0": 22.19047619047619,
+    "pins": [
+      {
+        "d": 0.75,
+        "Fn_sum": 24.46448798476623,
+        "beam_bending_upper_MPa": 256.94590656659227,
+        "transverse_shear_upper_MPa": 73.83503062258397,
+        "lug_projected_bearing_upper_MPa": 130.47726925208656
+      },
+      {
+        "d": 0.75,
+        "Fn_sum": 42.301937165239195,
+        "beam_bending_upper_MPa": 533.6578055820366,
+        "transverse_shear_upper_MPa": 127.66933147895611,
+        "lug_projected_bearing_upper_MPa": 225.61033154794237
+      }
+    ],
+    "teeth": [
+      {
+        "teeth": [
+          18,
+          27
+        ],
+        "module": 0.16,
+        "width": 1.1,
+        "Fn": 13.981265890479493,
+        "Ft": 13.138092386529303,
+        "Lewis_nominal_MPa": [
+          229.9478386489151,
+          197.6446302620065
+        ],
+        "root_t_req_500MPa_K1p5": 0.2782001219931598,
+        "pitch_pressure_MPa": 1226.5875687388166,
+        "single_tooth_full_path_edge_max_MPa": 2127.5355086854343,
+        "pitch_at_half_effective_face_MPa": 1734.6567751486755,
+        "engagement_tangent_range": [
+          0.1076304363527234,
+          0.8537945428346584
+        ]
+      },
+      {
+        "teeth": [
+          27,
+          51
+        ],
+        "module": 0.16,
+        "width": 1.1,
+        "Fn": 10.483222094286734,
+        "Ft": 9.85100644406104,
+        "Lewis_nominal_MPa": [
+          148.19491818624877,
+          130.88914458455102
+        ],
+        "root_t_req_500MPa_K1p5": 0.24089703903519283,
+        "pitch_pressure_MPa": 830.7396011572181,
+        "single_tooth_full_path_edge_max_MPa": 1102.0025756468226,
+        "pitch_at_half_effective_face_MPa": 1174.8432107569536,
+        "engagement_tangent_range": [
+          0.32355418425087135,
+          1.123642079619684
+        ]
+      },
+      {
+        "teeth": [
+          18,
+          24
+        ],
+        "module": 0.16,
+        "width": 1.45,
+        "Fn": 24.363907959695343,
+        "Ft": 22.894584523232773,
+        "Lewis_nominal_MPa": [
+          303.98662098785036,
+          270.7926796156139
+        ],
+        "root_t_req_500MPa_K1p5": 0.31986732994461226,
+        "pitch_pressure_MPa": 1445.1262087079958,
+        "single_tooth_full_path_edge_max_MPa": 2390.622807448206,
+        "pitch_at_half_effective_face_MPa": 2043.7170836956598,
+        "engagement_tangent_range": [
+          0.11418677218184436,
+          0.8537945428346584
+        ]
+      },
+      {
+        "teeth": [
+          24,
+          48
+        ],
+        "module": 0.16,
+        "width": 1.45,
+        "Fn": 17.938029205543852,
+        "Ft": 16.85623367589167,
+        "Lewis_nominal_MPa": [
+          199.37224371508836,
+          171.31244645148328
+        ],
+        "root_t_req_500MPa_K1p5": 0.27446297937631364,
+        "pitch_pressure_MPa": 994.2071969307696,
+        "single_tooth_full_path_edge_max_MPa": 1422.8158569884354,
+        "pitch_at_half_effective_face_MPa": 1406.021301708433,
+        "engagement_tangent_range": [
+          0.24396895566186916,
+          1.0350009093924024
+        ]
+      }
+    ]
+  },
+  "selector": {
+    "full_dry_primary_tooth_normals": [
+      17.232278381937647,
+      32.002802709312775
+    ],
+    "teeth": [
+      {
+        "teeth": [
+          16,
+          26
+        ],
+        "module": 0.14,
+        "width": 0.56,
+        "Fn": 17.232278381937647,
+        "Ft": 16.19304483483534,
+        "Lewis_nominal_MPa": [
+          677.7832761342121,
+          552.8361650745417
+        ],
+        "root_t_req_500MPa_K1p5": 0.4049130511019716,
+        "pitch_pressure_MPa": 2130.5161100338323,
+        "single_tooth_full_path_edge_max_MPa": 4847.576825314035,
+        "pitch_at_half_effective_face_MPa": 3013.004777664215,
+        "engagement_tangent_range": [
+          0.04810661627862722,
+          0.6927748012707862
+        ]
+      },
+      {
+        "teeth": [
+          14,
+          56
+        ],
+        "module": 0.14,
+        "width": 0.48,
+        "Fn": 32.002802709312775,
+        "Ft": 30.07279755040849,
+        "Lewis_nominal_MPa": [
+          1603.1063714996492,
+          null
+        ],
+        "root_t_req_500MPa_K1p5": 0.5960158731646333,
+        "pitch_pressure_MPa": 2284.3860921901824,
+        "single_tooth_full_path_edge_max_MPa": 4284.126519236128,
+        "pitch_at_half_effective_face_MPa": 3230.6097932718317,
+        "engagement_tangent_range": [
+          0.11411578559042401,
+          0.637452318541761
+        ]
+      }
+    ],
+    "pin_root_bending_upper": 771.989112369752,
+    "pin_shear_mean": 103.03756119924803,
+    "pin_deflection_upper_mm": 0.0034527856273382563,
+    "pin_slope_upper_deg": 0.2421705771749848,
+    "pin_edge_mismatch_across_0p48": 0.002028803483116086,
+    "spindle_reaction_sum_outer_N": 118.18872612455904,
+    "no_possible_two_38N_C0_certificate_from_sum_upper": true
+  },
+  "seated_dogs": [
+    {
+      "diameter": 1.6,
+      "single_section_mean_shear": 11.75435534659828,
+      "bush_projected_at_0p25_MPa": 59.08383424729129,
+      "flange_full_2mm_MPa": 7.385479280911412,
+      "flange_at_5um_MPa": 2954.191712364565,
+      "beam_stress_upper_MPa": 63.179659987965735,
+      "simply_supported_point_defl_upper": 0.0006084332881132741,
+      "beam_max_transverse_shear_MPa": 15.67247379546437
+    },
+    {
+      "diameter": 1.5,
+      "single_section_mean_shear": 13.373844305462931,
+      "bush_projected_at_0p25_MPa": 63.02275653044405,
+      "flange_full_2mm_MPa": 7.877844566305506,
+      "flange_at_5um_MPa": 3151.137826522203,
+      "beam_stress_upper_MPa": 76.6767073513208,
+      "simply_supported_point_defl_upper": 0.0007876401771810676,
+      "beam_max_transverse_shear_MPa": 17.831792407283906
+    }
+  ],
+  "loaded_skew": {
+    "smallest_frozen_clearance": {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.014683724703924397,
+      "remaining_mm": 2.8858386815005035e-05,
+      "certified_cells": 193,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    "original_clear_rows": 50,
+    "compliance_if_unchanged_budget_mm_N": 5.302122921506203e-07,
+    "slope_budget_rad_if_all_margin_over_11mm": 2.6234897104550033e-06,
+    "roller_1GPa_centered_shape_limit_deg": {
+      "48": 0.0060909646918978644,
+      "72": 0.006249745671722411
+    },
+    "assembly_and_contact_skew_are_different": true
+  }
+}

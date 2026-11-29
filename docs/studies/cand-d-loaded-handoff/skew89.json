@@ -1,0 +1,170 @@
+{
+  "label": "exploratory",
+  "table_wrench": [
+    0.6866999999999788,
+    17.16750000000001,
+    -27.46800000000001,
+    -31.588200000000782,
+    34.88435999999993,
+    -47.06094933009325
+  ],
+  "P_wall": 22.659319436457338,
+  "roller_sleeve_load": 54.427985247122386,
+  "normal_projected_wall_force": 6.390398244658791,
+  "beam_point_central": [
+    {
+      "mid_slope_rad": 0.0,
+      "mid_d_mm": -0.0003902400627791514,
+      "reactions": [
+        3.1951991223293956,
+        3.1951991223293956
+      ],
+      "max_journal_bending_MPa": 48.493586200166234
+    },
+    {
+      "mid_slope_rad": -2.382483905822799e-05,
+      "mid_d_mm": -0.00047471549362845865,
+      "reactions": [
+        3.3035984463502635,
+        3.086799798308528
+      ],
+      "max_journal_bending_MPa": 53.45120375046242
+    },
+    {
+      "mid_slope_rad": 2.382483905822799e-05,
+      "mid_d_mm": -0.000474715493628459,
+      "reactions": [
+        3.086799798308528,
+        3.3035984463502635
+      ],
+      "max_journal_bending_MPa": 53.45120375046242
+    },
+    {
+      "mid_slope_rad": -5.421010862427522e-20,
+      "mid_d_mm": -0.0005703028959240034,
+      "reactions": [
+        3.1951991223293956,
+        3.1951991223293956
+      ],
+      "max_journal_bending_MPa": 55.32825271159905
+    }
+  ],
+  "full_transverse_wall_load_screen": {
+    "mid_slope_rad": 8.668470516351922e-05,
+    "mid_d_mm": -0.0017272130359900898,
+    "reactions": [
+      11.231065601795747,
+      12.019869540383409
+    ],
+    "max_journal_bending_MPa": 194.47778121060782
+  },
+  "centered_form_free_1GPa_comparison_deg": 0.0060909646918978644,
+  "tangent_mismatch_at_6p25_before_support_twist": 0.0005155159351572804,
+  "rows": [
+    {
+      "differential_mm": 0,
+      "lever_mm": 6.25,
+      "projected_deg": 0.0013650627256149028,
+      "pressure": {
+        "F": 54.427985247122386,
+        "tilt_deg": 0.0013650627256149028,
+        "n": [
+          48,
+          144
+        ],
+        "endplay": 0.045,
+        "sleeve_toe_R": 3.0,
+        "form": 0.0,
+        "peak_MPa": 870.3958489248638,
+        "x_halfwidth_mm": 0.014999999999999998,
+        "t_footprint": [
+          -1.3980902777777777,
+          1.3942361111111115
+        ],
+        "outer_row_peak_MPa": 0.0,
+        "force_error_N": 4.263256414560601e-14,
+        "complementarity_mm": 1.4849337547345048e-10,
+        "iterations": 1501
+      }
+    },
+    {
+      "differential_mm": 0.0005,
+      "lever_mm": 6.25,
+      "projected_deg": 0.005942443326920455,
+      "pressure": {
+        "F": 54.427985247122386,
+        "tilt_deg": 0.005942443326920455,
+        "n": [
+          48,
+          144
+        ],
+        "endplay": 0.045,
+        "sleeve_toe_R": 3.0,
+        "form": 0.0,
+        "peak_MPa": 996.7709645879737,
+        "x_halfwidth_mm": 0.018750000000000003,
+        "t_footprint": [
+          -1.4184722222222221,
+          1.3942361111111115
+        ],
+        "outer_row_peak_MPa": 0.0,
+        "force_error_N": 4.973799150320701e-14,
+        "complementarity_mm": 2.400829419166653e-10,
+        "iterations": 1626
+      }
+    },
+    {
+      "differential_mm": 0.001,
+      "lever_mm": 6.25,
+      "projected_deg": 0.010519823869555295,
+      "pressure": {
+        "F": 54.427985247122386,
+        "tilt_deg": 0.010519823869555295,
+        "n": [
+          48,
+          144
+        ],
+        "endplay": 0.045,
+        "sleeve_toe_R": 3.0,
+        "form": 0.0,
+        "peak_MPa": 1105.504163989931,
+        "x_halfwidth_mm": 0.018750000000000003,
+        "t_footprint": [
+          -1.4184722222222221,
+          1.3738541666666666
+        ],
+        "outer_row_peak_MPa": 0.0,
+        "force_error_N": 7.105427357601002e-15,
+        "complementarity_mm": 2.550021123079449e-10,
+        "iterations": 1626
+      }
+    },
+    {
+      "differential_mm": 0.005,
+      "lever_mm": 6.25,
+      "projected_deg": 0.04713885905800652,
+      "pressure": {
+        "F": 54.427985247122386,
+        "tilt_deg": 0.04713885905800652,
+        "n": [
+          48,
+          144
+        ],
+        "endplay": 0.045,
+        "sleeve_toe_R": 3.0,
+        "form": 0.0,
+        "peak_MPa": 1665.8529174432142,
+        "x_halfwidth_mm": 0.026249999999999996,
+        "t_footprint": [
+          -1.4592361111111112,
+          0.41590277777777795
+        ],
+        "outer_row_peak_MPa": 0.0,
+        "force_error_N": 7.105427357601002e-14,
+        "complementarity_mm": 2.763284427664825e-10,
+        "iterations": 1601
+      }
+    }
+  ],
+  "scope": "No link from external wrench to differential sleeve roll, slot-wall pressure center or flex of relieved cheeks; these are conditional loaded skew trials, not a universal angle."
+}

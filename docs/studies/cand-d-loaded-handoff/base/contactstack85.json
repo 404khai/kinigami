@@ -1,0 +1,33 @@
+{
+  "label": "exploratory",
+  "center_u_mm": [
+    -4.2700000000000005,
+    0.6249999999999996
+  ],
+  "center_y_mm": [
+    4.90466017178,
+    7.04
+  ],
+  "dx_within_slot_range": [
+    -0.025,
+    0.025
+  ],
+  "normal_eta_range": [
+    -0.026,
+    0
+  ],
+  "after_pose_form_budget": {
+    "lower_lift": 0.019345133682890668,
+    "side_roof": 0.4953451336828913,
+    "central_land_to_journal": 0.9853451336828906,
+    "rear_window": 1.4153451336828904,
+    "front_bridge": 0.11534513368289094,
+    "cap_wall_t": 0.007000000000000055,
+    "slot_clear_halfwidth": 0.015065881296401004
+  },
+  "draw_wall_upper_land_tail_gap": 1.254552017826427e-13,
+  "centered_corridor_draw_tail_gap": -0.036062445840388646,
+  "centered_stack_negative_guest_x_shift_just_to_clear": 0.051,
+  "corresponding_V_face_normal_interference": 0.02155353134877567,
+  "strict_clearance_for_independent_skew_at_simultaneous_loaded_contacts": false
+}

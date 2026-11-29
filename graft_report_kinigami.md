@@ -690,3 +690,24 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
 
 - **Take 89 (mechanics):** Close the remaining G6 mechanics prerequisites from Take 87: (1) eliminate or bound the laterally floating nut's 41.69 N adverse pilot-contact screw thrust with positive torque margin under 23.96 N·mm across all table-load branches; (2) design overlapping primary/pilot engagement + nut/pin registration sensing so power loss at ANY point in the handoff transition retains both torque signs at μ=0; (3) verify gear-tooth, pin, and bearing strength plus loaded skew bounds.
 - **Take 90 (packaging):** Relocate the stop cam stack & guides to clear yaw sector 1 at −15° own yaw, clear the draw yoke vs clamshell interference, widen the ~0.001 mm ejector-train gap to ≥0.05 mm, integrate Take 89's overlapping-handoff / sensing provisions, and rerun the full all-stock + own-yaw + registered two-Kin + service-extraction sweeps targeting zero collisions inside Ø60.0 mm.
+
+### Take 89 — loaded separation, handoff retention, sensing, and cage/component strength audit (exploratory)
+
+- **Graft:** `loaded-handoff` (from `888927b`). Archive: `docs/studies/cand-d-loaded-handoff/` (10/10 JSON outputs reproduced byte-for-byte; 44/44 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; revised ejector improves torque margin, but cage arm stress (3.849 GPa) and 175° handoff gap block G6 readiness.**
+  - **Cage load path blocker:** Relieved cage arms require at least **3.849 GPa** axial stress to carry Take 85's table-load witness, regardless of load sharing; the cage load path must be rebuilt before advancing.
+  - **Ejection & relay bearing:** Original 68:9 drive needs 22.065 / 21.660 N·mm at 41.692 N; Take 90's 14 mm guide gives conditional 41.365 N / 19.598 N·mm if nut side load ≤0.75 N; supplemental 50T wheel keeps the broader 53.482 N branch under 23.96 N·mm (23.10 N·mm), but its relay bearing bound reaches **44.564 N** against a 38 N static rating (L415). Physical escape across the table-load box remains unproved.
+  - **Handoff & sensing:** Both pins seat at 59–60°, but both are clear at **175°** (power loss there leaves neither torque sign retained at μ=0). Direct flange optics and pin-depth witnesses allocate 0.011705 mm error against 0.012 mm (not measured accuracy). Selector overhangs 1.790 / 1.820 mm give 17.975 / 16.325 N·mm dry torque.
+
+### Take 90 — selector re-clock, staggered 50T ejector, and complete 66k/132k-pair Kin contact audit (exploratory)
+
+- **Graft:** `quadrant-selector` (from `888927b`). Archive: `docs/studies/sector-clearance90/` (30/30 generated JSONs byte-identical in clean replay; 123/123 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; clears both Take 88 collisions inside Ø59.9896 mm, but fails zero-collision on a 0.00002597 mm³ primary-pin/flange touch and inherits Take 89's structural blockers.**
+  - **What closed:** Stop cam vs sector 1 **≥0.500 mm** across full selector & yaw travel; draw yoke vs shell **≥0.1945 mm**; bridge vs case **≥0.4444 mm**; changed nonworking ejector gaps **≥0.060 mm**; nominal covered **Ø59.989588 mm**; own flange/screw ≥0.350 mm; crosshead/shaft ≥1.940 mm; both 12 mm lid pulls and assembled M18 extraction clear; four flange sensor heads, near/far pin pickups, and 14 mm guide span fit nominally; **132,496 registered inter-Kin pairs** checked with no unintended registered collision.
+  - **Remaining items:** (1) 0.00002597 mm³ primary-pin/flange overlap at the −0.360 mm shift; (2) Take 89's 3.849 GPa relieved cage arm stress; (3) L415 relay bearing 44.56 N vs 38 N static rating; (4) 175° zero-retention handoff window.
+  - No Gate 1 evaluation, declaration edit, or candidate promotion.
+
+### Next assigned workstreams (Takes 91–92, exploratory)
+
+- **Take 91 (mechanics):** Rebuild the cage load path so roller axial/table-load reactions transfer through thick solid sections or a fixed barrel shoulder with peak stress strictly **≤400 MPa** (eliminating the 3.849 GPa relieved-arm failure), redesign the primary/pilot handoff cam so at least one positive two-sign stop is engaged at EVERY angle from LOCK through UNLOCK handoff (eliminating the 175° zero-retention gap), and verify a ≥80 N static relay bearing rating on the 50T ejector train.
+- **Take 92 (packaging):** Package Take 91's rebuilt low-stress cage, overlapping-handoff cam, and upgraded ≥80 N static ejector relay bearing, clear the 0.00002597 mm³ primary-pin/flange chamfer at −0.360 mm, and rerun the full 66k-internal / 132k-inter-Kin contact sweep inside Ø≤60.0 mm targeting zero unintended collisions.

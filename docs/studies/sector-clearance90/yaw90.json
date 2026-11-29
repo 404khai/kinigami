@@ -1,0 +1,3976 @@
+{
+  "label": "exploratory",
+  "method": "AABB or 3D mesh distance at cell midpoint less maximum yaw chord displacement and half translation range. Pose independent of sleeve, draw and selector; eject translation conservatively independent of yaw. All lengths nominal, finite polyhedra, no tolerances.",
+  "own_flange_screw_at_plus15_mm": 0.5894105967345425,
+  "rows": [
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 34.60634812230917,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 11.016530948763668,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 34.61093311731605,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 20.253495417723702,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 11.031712735384653,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 11.016530948763668,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 35.696348122309175,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 10.306348122309172,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 35.046764541472186,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 35.05544086326521,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 35.046764541472186,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 6.491985871974246,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 36.70496113283941,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 6.265149946394653,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 31.19774192980109,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 7.663550363376687,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 7.267214354731876,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 8.344491695503141,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 5.6324832483373894,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 5.137679390693591,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 6.429733036900127,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 5.969545369850711,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 2.1760927603974043,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 2.011732158418231,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 7.101770780301211,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 6.612777015872909,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 5.848088103829933,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 5.355369710172023,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 7.785104977417904,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 7.666248892591592,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 7.178811041184347,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 8.599717031643404,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 3.746348122309173,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 3.746348122309173,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 5.695584957058286,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 5.43805227462511,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 4.660360121943003,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 4.506894612821898,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 5.003917873218037,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 5.190391463195932,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 4.770807231966141,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 6.403810926760349,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 7.060954350535929,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 6.882814728934977,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 3.703647310895861,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 3.8370580586775906,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 3.595605780118313,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 7.114094800206648,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 7.598805624236356,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 6.47774308922869,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 4.296610420950722,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 6.044051750377659,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 1.2043697081050166,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.1563481223091694,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.1563481223091694,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 5.47634812230917,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 5.47634812230917,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 3.6563481223091694,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 1.2143697081050147,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 1.2143697081050147,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 1.4843697081050178,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 8.976348122309169,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 8.98634812230917,
+      "tail": "own tri-flat pin",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 35.047856833911126,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 11.457856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 35.047856833911126,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 20.687856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 11.457856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 11.457856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 36.13785683391113,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 10.747856833911126,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 35.487856833911124,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 35.487856833911124,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 35.487856833911124,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 5.172506262979945,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 36.425529839482664,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 5.034016827347327,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 31.093590378231347,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 6.0213255957996585,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 5.634024008280053,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 6.717699153587573,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 4.027916159111011,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 3.547819758922137,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 4.861115872404359,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 4.428432342973227,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 1.9605609558531585,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 1.8862691880405693,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 5.473501469245984,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 4.999377769568389,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 4.1615513846913315,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 3.6810499675222212,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 6.071225490056581,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 5.955933402165818,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 5.467601836710162,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 7.00724960097068,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 4.187856833911126,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 4.187856833911126,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 5.102534483017883,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 4.941703158284054,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 4.458179146858767,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 4.370282035781286,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 4.586872217995777,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 4.816752943792868,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 4.415238663220012,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 6.156863643710493,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 6.782210684604867,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 6.675914033741541,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 2.7382433276916682,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 3.3117964583916146,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 3.154350345690016,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 5.4826126401890685,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 5.8722396155970875,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 5.134034632909386,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 4.091927513726074,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 5.938756964322061,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 0.02785683391112226,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.5978568339111225,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.5978568339111225,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 5.917856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 5.917856833911123,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 4.0978568339111225,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 0.03785683391112027,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 0.03785683391112027,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.3078568339111234,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 9.417856833911124,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 9.427856833911125,
+      "tail": "own eject boss",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 35.32659110352816,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 11.736907661751212,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 36.402610667671645,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 22.635480421214236,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 13.922166864198198,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 14.23818720585282,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 36.416591103528155,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 11.026591103528157,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 35.76713255606186,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 36.82024220039296,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 36.96777721116301,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 10.088065991489525,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 38.378401758470325,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 9.781066330064714,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 32.77763973427491,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 11.89220060363532,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 11.527017914340114,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 12.206696205991381,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 9.909441398767498,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 9.421892891908364,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 10.413461590747293,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 9.94390463280639,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 8.359364072474492,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 8.024122960027686,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 11.196648829563845,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 10.706209761311712,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 11.945843359706558,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 11.517223169670455,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 13.691306069073988,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 13.552446841762741,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 13.152540730451914,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 14.059411720205198,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 5.294305669869231,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 5.140461589946605,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 11.840023748001219,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 11.514833055256734,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 10.293545503696148,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 9.983749341167169,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 11.239060630612112,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 11.25868266771852,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 10.835181328132503,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 11.906682252588844,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 12.435110501479624,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 12.144167759111056,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 10.758072099209226,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 10.358641704700343,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 10.023823149318297,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 11.225192747275699,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 13.072550848977698,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 12.752313664987785,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 10.059230119834403,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 11.218671388876885,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 3.7871817815700197,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 2.087141851951232,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 1.8630837420268387,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 6.812667223222809,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 6.690778541825968,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 5.5072291081644265,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 3.06306596892878,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 2.7123638451909473,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 1.6327557761273823,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 10.068211747962948,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 10.89662193751315,
+      "tail": "own ball and stem 60",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 35.30347480932595,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 12.89917694524291,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 34.22619364495963,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 19.8666297507503,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 10.640181813280016,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 12.89917694524291,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 35.31707761661381,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 9.925443793004163,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 35.75510303625972,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 34.66874288712425,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 35.75510303625972,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 8.15344695443106,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 36.749407299561554,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 7.956743438109882,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 31.41516399912578,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 9.184304230780068,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 8.871272517899262,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 9.83655038550669,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 7.579124413874567,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 7.204316204416976,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 8.131052344691575,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 7.772676484752312,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 1.3444190894201693,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 1.2261565266715833,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 8.68297563831494,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 8.29229200551428,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 5.869122317056437,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 5.427208436258363,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 7.660298144828776,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 7.537563494641498,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 7.0971754248811685,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 8.349521770040711,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 3.3654437930041627,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 3.3654437930041627,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 4.671108379726194,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 4.455798119293219,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 3.448541539541049,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 3.4030389792278353,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 3.4396599022311722,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 3.690882016030198,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 3.3044480591404337,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 5.096527925237979,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 6.200640495829836,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 6.069948870403978,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 2.6412036266701575,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 2.841039812623131,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 2.6518494054285213,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 8.69682370305455,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 7.941215853303582,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 5.6889523518021985,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 3.2669058713232815,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 5.11407466274051,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 0.5568729960112968,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.5065475180885435,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.5065475180885435,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 5.09544379300416,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 5.09544379300416,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 3.2754437930041593,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 0.18743445430192818,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 0.05203329599415607,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.21654751808854433,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 8.59544379300416,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 8.605443793004161,
+      "tail": "own ball and stem 180",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 36.55013109174319,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 14.23818720585282,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 36.402610667671645,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 22.635480421214236,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 13.922166864198198,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 11.736907661751212,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 36.416591103528155,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 11.026591103528157,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 36.96777721116301,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 36.82024220039297,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 35.76713255606186,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 18.841496345428443,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 42.67293572850389,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 18.3995815849626,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 36.76587867248446,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 21.441635374606093,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 21.07389544707274,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 21.81378390447832,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 19.356416718373872,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 18.83381969469386,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 19.657670001040316,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 19.141959277124304,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 11.44813292251554,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 10.949278998401244,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 20.601514171256774,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 20.075748465627935,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 19.104811397087477,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 18.569443727481442,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 21.24087892290754,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 21.046928259780167,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 20.603869654200388,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 21.241516798519584,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 6.164235543393024,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 5.870726759558759,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 15.816723907878831,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 15.325838829008912,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 12.551884347086887,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 12.09087708490775,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 14.028826487643983,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 13.961635704474702,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 13.460114030624506,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 14.376885581410164,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 15.841424304259359,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 15.387470452078531,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 15.26508839332493,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 14.164830205587197,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 13.667166409562434,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 20.645856786666013,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 21.157710167176354,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 18.456267175834192,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 12.74621395959214,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 13.728040957938106,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 5.921756445164259,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 3.236633463014776,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 2.843258395957662,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 7.4876833627974575,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 7.2478043149037985,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 6.632731316321938,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 5.006906288739018,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 4.53441968716555,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 2.653882652115543,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 10.495949299160056,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 11.971044382348701,
+      "tail": "own ball and stem 300",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 33.300907393044604,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 9.7109073930446,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 33.300907393044604,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 18.940907393044597,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 9.7109073930446,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 9.7109073930446,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 34.3909073930446,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 9.000907393044603,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 33.740907393044594,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 33.740907393044594,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 33.740907393044594,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 1.2907440056489632,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 33.864938175643076,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 1.4038959112690605,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 28.898399861929896,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 0.5617353076018681,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 0.22528248891307268,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 1.4074387546457237,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 0.04906879228312455,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 0.0609073930445998,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 0.0609073930445998,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 0.24305309939486897,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 0.29065331036539543,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 0.22796173779056428,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 1.9267858677416818,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 2.446699518868508,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 2.120907393044602,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 2.4409073930446024,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 2.120907393044602,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 3.9609073930445984,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 4.550907393044598,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 4.550907393044598,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 0.8309073930446029,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 0.8309073930446029,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 0.22389306128164854,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 0.04859742803606881,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 1.1851095630025412,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 2.090907393044601,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 3.985907393044597,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 5,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 0.35,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 3,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.026387696635943536,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 4,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.07416981754397156,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 4.170907393044599,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 4.170907393044599,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 2.350907393044599,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 4,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 0.11310433892291094,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 4,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 0.026815358969842773,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 6,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.05801612583867774,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 7.670907393044599,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 7.680907393044601,
+      "tail": "own flange",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 25.22173041451142,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 3.6842414531917367,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 25.2569899975343,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 11.820893520224425,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 3.709499881292901,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 0.7543735239932392,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 25.434373523993244,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 0.0443735239932419,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 25.639114849526194,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 25.653820983180125,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 24.78437352399324,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 15.807210048182625,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 32.14537194912919,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 15.251947555142777,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 26.20096104047013,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 19.289573273744033,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 18.94056551221103,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 19.444650480578574,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 17.197919217772117,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 16.669051355895224,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 17.197919217772117,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 16.669051355895224,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 8.651547487373513,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 8.12053872755376,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 18.29041874459218,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 17.755099853166477,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 16.94260366537426,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 16.39955182869318,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 19.150169089412532,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 18.9097549576014,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 18.50670784654981,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 18.506776781301657,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 0.19191424451384265,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 12.32537333093078,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 11.789118325999416,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 8.870367009463388,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 8.353982467604085,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 10.662793513882272,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 10.430952798217932,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 10.042984732654006,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 10.042984732654006,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 11.231074827723523,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 10.701521529433727,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 12.816952566474535,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 11.231074827723523,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 10.701521529433727,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 18.354571914900934,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 19.02449542777309,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 15.696443912061127,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 9.181711859609758,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 9.181711859609758,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 3.298525057062943,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 1.0526463354390772,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 2.296287228850048,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 1.7740691660982688,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 2.8835503473189985,
+      "tail": "turn fork -1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 24.344373523993237,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 0.7543735239932392,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 25.2569899975343,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 11.820893520224425,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 3.709499881292901,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 3.6842414531917367,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 25.434373523993244,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 0.0443735239932419,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 24.78437352399324,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 25.653820983180125,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 25.639114849526194,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 9.369656218402149,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 28.555929475064957,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 8.821733993690893,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 22.697012609931736,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 12.822836165120671,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 12.475825635715832,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 12.858539385855295,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 10.745840106873441,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 10.221932177972684,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 10.745840106873441,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 10.221932177972684,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 6.77858433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 6.39458433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 11.829832875980907,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 11.298417537508204,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 12.00369972403368,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 11.518733860798292,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 14.011691699929187,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 13.790555356443168,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 13.421055655244711,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 13.42114616833782,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 0.2028520235277913,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 9.41858433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 9.03458433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 7.559737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 7.175737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 8.880737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 8.710737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 8.425737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 8.425737722839305,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 8.63458433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 8.254584330801851,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 9.68689933454238,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 8.63458433080185,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 8.254584330801851,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 11.893549008292363,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 13.515150791880423,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 11.586152332934978,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 7.450216873717846,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 7.450216873717846,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 2.2383735239932396,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.34999999999999987,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 0.34999999999999987,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 0.6043735239932397,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 1.5143735239932394,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 1.1343735239932395,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.34999999999999987,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 2.037973014082858,
+      "tail": "turn fork 1",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (60, 0)",
+      "lower_gap_mm": 33.09818236596666,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 60",
+      "lower_gap_mm": 9.508182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 0)",
+      "lower_gap_mm": 33.09818236596666,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject bush (180, 1)",
+      "lower_gap_mm": 18.73818236596665,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 180",
+      "lower_gap_mm": 9.508182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "pushrod 300",
+      "lower_gap_mm": 9.508182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "annular ejector",
+      "lower_gap_mm": 34.188182365966654,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject crosshead",
+      "lower_gap_mm": 8.798182365966655,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 60",
+      "lower_gap_mm": 33.53818236596665,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 180",
+      "lower_gap_mm": 33.53818236596665,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject rod tie 300",
+      "lower_gap_mm": 33.53818236596665,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject 0615/06-1",
+      "lower_gap_mm": 1.0804711872098212,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject wire",
+      "lower_gap_mm": 33.651535128765765,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 0",
+      "lower_gap_mm": 1.1895555168541243,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject motor band 1",
+      "lower_gap_mm": 28.690556923455343,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject gearhead axle",
+      "lower_gap_mm": 0.5515027036834343,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject floating torque tube",
+      "lower_gap_mm": 0.232951065786291,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject coupling key",
+      "lower_gap_mm": 1.3126705234178804,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 0 seat",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion L415 1 seat",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject train root 0",
+      "lower_gap_mm": 0.18698605178577132,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject train teeth 0",
+      "lower_gap_mm": 0.18698605178577132,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 1",
+      "lower_gap_mm": 0.14998157531271517,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 1",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train root 2",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train teeth 2",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train fixed idler pin",
+      "lower_gap_mm": 0.19129943105972202,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler bush",
+      "lower_gap_mm": 0.10512391802629839,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 0",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train idler pad 1",
+      "lower_gap_mm": 1.7157609131631393,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 0",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 0",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 1",
+      "lower_gap_mm": 2.2407564930694424,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 1",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh root 2",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh teeth 2",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh fixed idler pin",
+      "lower_gap_mm": 1.918182365966655,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler bush",
+      "lower_gap_mm": 2.2381823659666553,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 0",
+      "lower_gap_mm": 1.918182365966655,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh idler pad 1",
+      "lower_gap_mm": 3.7581823659666513,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415",
+      "lower_gap_mm": 4.348182365966651,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject front idle L415 seat",
+      "lower_gap_mm": 4.348182365966651,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject relay axle",
+      "lower_gap_mm": 0.23662267754046873,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0",
+      "lower_gap_mm": 0.6281823659666559,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject idle L415 0 seat",
+      "lower_gap_mm": 0.6281823659666559,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject pinion flanged driver",
+      "lower_gap_mm": 0.1386271369329224,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 0",
+      "lower_gap_mm": 0.34999999999999964,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject train mount web 1",
+      "lower_gap_mm": 0.9731569809176452,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 0",
+      "lower_gap_mm": 1.888182365966654,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust mesh mount web 1",
+      "lower_gap_mm": 3.78318236596665,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject M3 screw",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 3,
+      "drive": "eject F3-8M 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 3,
+      "drive": "eject F3-8M 0 seat",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1",
+      "lower_gap_mm": 3.968182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject F3-8M 1 seat",
+      "lower_gap_mm": 3.968182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust flange",
+      "lower_gap_mm": 2.148182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 2,
+      "drive": "eject aft radial bush seat",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 3,
+      "drive": "eject thrust abutment 0",
+      "lower_gap_mm": 0.3500000000000001,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject thrust abutment 1",
+      "lower_gap_mm": 7.468182365966652,
+      "tail": "tail fairing",
+      "unresolved": []
+    },
+    {
+      "certified_cells": 1,
+      "drive": "eject nose bronze bush",
+      "lower_gap_mm": 7.478182365966654,
+      "tail": "tail fairing",
+      "unresolved": []
+    }
+  ]
+}
