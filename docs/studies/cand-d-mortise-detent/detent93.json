@@ -1,0 +1,18 @@
+{
+  "label": "exploratory",
+  "q85_compliant": true,
+  "uses_spring_closed_latch": false,
+  "uses_magnet_or_sma": false,
+  "flank_angle_deg": 0.0,
+  "mu_zero_backdrive_axial_force_N": 0.0,
+  "free_play_deg": 0.3015567342793806,
+  "proof_torque_Nmm": 75.0,
+  "lug_tangential_force_N": 7.894736842105263,
+  "lug_shear_MPa": 6.578947368421052,
+  "lug_shear_safety_factor": 87.70400000000001,
+  "lug_bearing_MPa": 8.223684210526315,
+  "lug_bearing_safety_factor": 121.60000000000001,
+  "deliberate_unlock_prestroke_mm": 0.9,
+  "unpowered_selector_can_reach_withdrawal_ramp": false,
+  "scope": "Rigid zero-slope positive stop analysis; requires Take 94 3D packaging clearance check of the 0.80x1.00x1.20 mm lug on the parked crosshead."
+}
