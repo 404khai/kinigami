@@ -1,0 +1,60 @@
+{
+  "label": "exploratory",
+  "contact_branches": [
+    {
+      "residual": -109.46104798049004,
+      "drive": -118.46104798049004,
+      "moving_drag": 5,
+      "loaded_member": "fully seated primary negative flank",
+      "net_signed_Nmm": -222.92209596098007,
+      "nominal_tangent_reaction": 16.512747848961485,
+      "primary_normal_during_withdrawal": null
+    },
+    {
+      "residual": -109.46104798049004,
+      "drive": 118.46104798049004,
+      "moving_drag": -5,
+      "loaded_member": "fully seated pilot center stop",
+      "net_signed_Nmm": 4.0,
+      "nominal_tangent_reaction": 0.2962962962962963,
+      "primary_normal_during_withdrawal": 0.0
+    },
+    {
+      "residual": 109.46104798049004,
+      "drive": -118.46104798049004,
+      "moving_drag": 5,
+      "loaded_member": "fully seated primary negative flank",
+      "net_signed_Nmm": -4.0,
+      "nominal_tangent_reaction": 0.2962962962962963,
+      "primary_normal_during_withdrawal": null
+    },
+    {
+      "residual": 109.46104798049004,
+      "drive": 118.46104798049004,
+      "moving_drag": -5,
+      "loaded_member": "fully seated pilot center stop",
+      "net_signed_Nmm": 222.92209596098007,
+      "nominal_tangent_reaction": 16.512747848961485,
+      "primary_normal_during_withdrawal": 0.0
+    }
+  ],
+  "negative_primary_supported_stop_actual_q": [
+    -0.4309110378504884,
+    -0.28896429970511145
+  ],
+  "post_pilot_backoff": {
+    "target_indicated_q": -0.21,
+    "gauge_error": 0.012,
+    "remaining_hold_motion_mm": 0.013000000000000001,
+    "zero_lash_stiffness_required_Nmm_per_rad_if_full_residual_flips": 227342.1765748639,
+    "formula": "R*(lash_rad+delta_torque/K)+dynamic_error_mm <= .013; use measured nut/dog registration throughout"
+  },
+  "index_pitch_deg": 18,
+  "adjacent_centers": 4.223730556086234,
+  "radial_tooth_ligament": 0.4240518851452517,
+  "stadium_neighbor_stock_lower": 1.9037305560862339,
+  "engaged_far_bush_min_if_takeup_error_0p12": 0.25,
+  "withdrawn_front_face_gap_if_takeup_error_0p12": 0.08000000000000002,
+  "quick_gear_change_ratio_if_aggregate_dormant_bounded_12p94": 3.104761904761905,
+  "no_two_sign_passive_hold_after_both_noses_out": true
+}

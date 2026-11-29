@@ -1,0 +1,75 @@
+{
+  "label": "exploratory",
+  "supported_primary": {
+    "q_outer": [
+      -0.43091103785048845,
+      0.43091103785048845
+    ],
+    "negative_stop_inner": -0.28896429970511145,
+    "positive_stop_inner": 0.28896429970511145,
+    "full_backlash_deg": 3.6583078779640146,
+    "lead_slack": 0.005080983163838909
+  },
+  "supported_pilot": {
+    "q_outer": [
+      -0.8900991686285122,
+      0.07099698433240223
+    ],
+    "negative_stop_inner": -0.7483590217969064,
+    "positive_stop_inner": -0.07100487208224109,
+    "full_backlash_deg": 4.081762583990918,
+    "lead_slack": 0.005669114699987386
+  },
+  "old_protected_if_cam_stays_in_interval_deg": [
+    0,
+    118
+  ],
+  "old_both_worstcase_deg": [
+    59,
+    60
+  ],
+  "old_counterexample_deg": 175,
+  "old_actual_pin_withdrawals_at_counterexample": [
+    2.62,
+    2.62
+  ],
+  "power_off_current_both_signs_all_phases": false,
+  "full_pin_can_stop_both_signs_but_reverse_catches_partial_primary": true,
+  "mechanical_alternative": {
+    "actual_states": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "transition_count": 8,
+    "shuttle_hard_travel_deg": 18,
+    "worst_bounded_rotation_if_selector_cannot_auto_rearm": 22.08176258399092,
+    "axial_sleeve_drift": 0.03066911469998739,
+    "power_steps_per_4p60_stroke": 184,
+    "required_extra_hard_stop_radial_quasistatic_N": 8.108222222222222,
+    "requirements": [
+      "New guided full-depth moving B bush and bilateral end stops and trapped-key bar; not present on 88.",
+      "Separate positive anti-run latch: full state cannot transition on inertia or by backdrive; retaining a bolt alone does not prevent repeated cycles.",
+      "Opposed-flank takeup must limit actual registration drift while either partial; 4.08\u00b0 gross arrest alone can reload a withdrawing nose.",
+      "Return B to start only while A is physically trapped grounded. Restore fail-closed from either endpoint before restart.",
+      "Bound hard-stop impact, \u00b10.031 mm axial creep vs retained contact reserve, assembly/184-cycle fatigue, and only intentionally authorize guest release."
+    ]
+  }
+}

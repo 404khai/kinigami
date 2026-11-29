@@ -711,3 +711,23 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
 
 - **Take 91 (mechanics):** Rebuild the cage load path so roller axial/table-load reactions transfer through thick solid sections or a fixed barrel shoulder with peak stress strictly **≤400 MPa** (eliminating the 3.849 GPa relieved-arm failure), redesign the primary/pilot handoff cam so at least one positive two-sign stop is engaged at EVERY angle from LOCK through UNLOCK handoff (eliminating the 175° zero-retention gap), and verify a ≥80 N static relay bearing rating on the 50T ejector train.
 - **Take 92 (packaging):** Package Take 91's rebuilt low-stress cage, overlapping-handoff cam, and upgraded ≥80 N static ejector relay bearing, clear the 0.00002597 mm³ primary-pin/flange chamfer at −0.360 mm, and rerun the full 66k-internal / 132k-inter-Kin contact sweep inside Ø≤60.0 mm targeting zero unintended collisions.
+
+### Take 91 — rebuilt steel cage, captured handoff spacer, and dual 98 N relay bearings (exploratory)
+
+- **Graft:** `captured-cartridge` (from `3092dc7`). Archive: `docs/studies/cand-d-captured-cartridge/` (12/12 JSON outputs byte-identical in clean replay; 63/63 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; steel cage and relay bearings meet sizing targets, while front barrel mortise contact pressure (≥608.85 MPa on 7075 Al), unloaded catch rotation on power loss, and post-pilot lateral support remain open.**
+  - **Rebuilt steel cage:** Nominal arm section stress drops from 3.849 GPa to **120.83 MPa**; 3D cage model peaks at **195.01 MPa** (**5.13×** H1025 yield margin). All 50/50 rigid skew checks pass. However, transferring the same witness into the 7075 aluminum front barrel socket requires **≥608.85 MPa** contact pressure even at zero friction.
+  - **Captured handoff spacer:** With the spacer captured, at least one pin remains **≥0.2785 mm** into its far bush and stops both torque signs at μ=0 (at 175° both pins clear only after deliberate release). The revised catch resists keeper lift, but nothing independently prevents its unloaded rotation on power loss.
+  - **Dual NSK 692 relay bearings (98 N static each):** **2.20×** the old 44.564 N bound and **2.39×** the revised 41.033 N bound. Post-pilot same-wrench case still lacks 26.9 N lateral support at the ring; full-box physical escape remains unproved.
+
+### Take 92 — captured-transfer packaging, zero pin collision, and 70k/142k-pair contact audit (exploratory)
+
+- **Graft:** `captured-transfer` (from `3092dc7`). Archive: `docs/studies/captured-transfer92/` (34/34 JSON outputs byte-identical in clean replay; 137/137 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; clears the last geometric pin collision inside Ø59.9896 mm across 70,876 internal and 142,129 registered inter-Kin pairs, while inheriting Take 91's 608.85 MPa mortise contact pressure and unproved power-off catch rotation.**
+  - **Geometric & drive closure:** Primary/flange clearance is **0.057408 mm** at −0.360 mm; 50/50 rigid cage clearance checks pass; dual 98 N relay bearings fit with dry ejector torque **15.290 N·mm** (35 N) / **23.205 N·mm** (53.482 N); nominal covered sphere **Ø59.989588 mm**; **70,876 internal pairs** audited and **zero unintended collisions found among 142,129 registered inter-Kin pairs**; all Take 90 clearance minima, both 12 mm lid pulls, assembled M18 extraction, and sensor reserves retained.
+  - No Gate 1 evaluation, declaration edit, or candidate promotion.
+
+### Next assigned workstreams (Takes 93–94, exploratory)
+
+- **Take 93 (mechanics):** (1) Replace the 7075 Al front barrel mortise seat with a **17-4PH H1025 / hardened 4140 steel insert** (and/or wider bearing land) so peak mortise contact pressure has ≥2× bearing-yield margin (eliminating the ≥608.85 MPa 7075 blocker); (2) add a **positive mechanical catch detent / non-backdrivable lock** preventing unloaded catch rotation on power loss at μ=0; (3) bound post-pilot ejection separation cleanly so we can judge readiness for a formal revision decision + independent retention & originality reviews.
+- **Take 94 (packaging):** Package Take 93's steel front-barrel mortise insert / widened land and positive anti-rotation catch detent inside Ø≤60.0 mm, verify mass delta stays within the provisional budget, and rerun the full 70k-internal + 142k-registered-inter-Kin contact sweep and service extraction checks.

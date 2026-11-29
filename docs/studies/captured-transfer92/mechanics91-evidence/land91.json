@@ -1,0 +1,730 @@
+{
+  "label": "exploratory",
+  "radial_separation": [
+    {
+      "total_extra_radial_error": 0.0,
+      "theta_strict_limit_deg": 6.233793386617631
+    },
+    {
+      "total_extra_radial_error": 0.01,
+      "theta_strict_limit_deg": 5.3949132360126395
+    },
+    {
+      "total_extra_radial_error": 0.02,
+      "theta_strict_limit_deg": 4.539724463426843
+    },
+    {
+      "total_extra_radial_error": 0.04,
+      "theta_strict_limit_deg": 2.7783245486680332
+    }
+  ],
+  "relieved_mu0_FE": [
+    {
+      "mesh": 0.24,
+      "reinforced": "relieved",
+      "volume": 22.056771846153385,
+      "elements": 9410,
+      "rows": [
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.1337257743056371,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 35,
+          "peak": 192.0630996690686,
+          "peak_xyz": [
+            -0.16193155477137433,
+            4.367745658452826,
+            -0.30132285784463697
+          ],
+          "strap_peak": 192.0630996690686,
+          "rib_beyond_boss": 61.411108373557624,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.007997523601756554
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13348562060002414,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 75,
+          "peak": 172.78332440805167,
+          "peak_xyz": [
+            -0.16193155477137433,
+            4.367745658452826,
+            -0.30132285784463697
+          ],
+          "strap_peak": 172.78332440805167,
+          "rib_beyond_boss": 61.40443459698452,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00843651018423212
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13422239731596247,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 35,
+          "peak": 168.5774316176474,
+          "peak_xyz": [
+            -0.1597182209238359,
+            2.9131315355612304,
+            0.30102688366178115
+          ],
+          "strap_peak": 168.5774316176474,
+          "rib_beyond_boss": 99.63774712935881,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.010601460573851541
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13181309487254328,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 75,
+          "peak": 119.55610042646587,
+          "peak_xyz": [
+            -0.1588100200924558,
+            3.015892161131815,
+            -0.47900348558983885
+          ],
+          "strap_peak": 119.55610042646587,
+          "rib_beyond_boss": 94.76526819244205,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.01019956524939903
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 3.3045437895495295e-05,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 35,
+          "peak": 90.02358511328679,
+          "peak_xyz": [
+            0.16007153964745496,
+            4.366865622291085,
+            -0.30110135180488207
+          ],
+          "strap_peak": 90.02358511328679,
+          "rib_beyond_boss": 65.61776607177096,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008137187250000642
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 1.3533903325981288e-05,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 75,
+          "peak": 99.15956326167215,
+          "peak_xyz": [
+            -0.16193155477137433,
+            4.367745658452826,
+            -0.30132285784463697
+          ],
+          "strap_peak": 99.15956326167215,
+          "rib_beyond_boss": 65.61724153072969,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00860369618701292
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 4.333188698540815e-05,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 35,
+          "peak": 105.65436628742313,
+          "peak_xyz": [
+            -0.16193155477137433,
+            4.367745658452826,
+            -0.30132285784463697
+          ],
+          "strap_peak": 105.65436628742313,
+          "rib_beyond_boss": 87.35268169351633,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009047472056890434
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": -6.517549353637538e-05,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 75,
+          "peak": 97.97603620691746,
+          "peak_xyz": [
+            -0.1613093290373497,
+            3.5372548079931803,
+            -0.7799989566041031
+          ],
+          "strap_peak": 97.97603620691746,
+          "rib_beyond_boss": 82.56480660304041,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008764514414607082
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13285651717577932,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 35,
+          "peak": 210.07511998555623,
+          "peak_xyz": [
+            0.16129674206775538,
+            4.264070630615317,
+            -0.4790519164051288
+          ],
+          "strap_peak": 210.07511998555623,
+          "rib_beyond_boss": 71.769587339799,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008979160552144629
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13311361785728504,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 75,
+          "peak": 169.21724486352338,
+          "peak_xyz": [
+            0.16007153964745496,
+            4.366865622291085,
+            -0.30110135180488207
+          ],
+          "strap_peak": 169.21724486352338,
+          "rib_beyond_boss": 71.77570893001308,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009482809955312041
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13234958508848776,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 35,
+          "peak": 159.98790471814613,
+          "peak_xyz": [
+            0.250970327374493,
+            2.8162165266402357,
+            0.34807762088695504
+          ],
+          "strap_peak": 159.98790471814613,
+          "rib_beyond_boss": 85.302098923532,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00932007482263794
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.1309473352996985,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 75,
+          "peak": 107.60111468722556,
+          "peak_xyz": [
+            0.16197217119385235,
+            3.0158921611318177,
+            -0.47900348558984235
+          ],
+          "strap_peak": 107.60111468722556,
+          "rib_beyond_boss": 81.72205468303069,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008988639251455963
+        }
+      ]
+    },
+    {
+      "mesh": 0.15,
+      "reinforced": "relieved",
+      "volume": 22.056771846153385,
+      "elements": 32781,
+      "rows": [
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13623460660564468,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 35,
+          "peak": 151.6567895329651,
+          "peak_xyz": [
+            -0.19082758982619635,
+            4.321912530633226,
+            -0.41402655542759637
+          ],
+          "strap_peak": 151.6567895329651,
+          "rib_beyond_boss": 61.56783164425137,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008187344995909101
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13581458126135096,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 75,
+          "peak": 126.68881329986444,
+          "peak_xyz": [
+            -0.19482945731015253,
+            4.425544325958936,
+            -0.2768735368599783
+          ],
+          "strap_peak": 126.68881329986444,
+          "rib_beyond_boss": 67.56106920596241,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008701743603928737
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13735217240572317,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 35,
+          "peak": 194.01041441873775,
+          "peak_xyz": [
+            -0.19585435927274622,
+            2.8478536433437562,
+            0.37887934670347345
+          ],
+          "strap_peak": 194.01041441873775,
+          "rib_beyond_boss": 127.90850737700002,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.011173595348230295
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13791919112261347,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 75,
+          "peak": 128.2706817481357,
+          "peak_xyz": [
+            -0.15991027773339989,
+            3.400989274745388,
+            -0.7983443647519896
+          ],
+          "strap_peak": 128.2706817481357,
+          "rib_beyond_boss": 121.78520168395065,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.010785016941758211
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 0.00016540309295180983,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 35,
+          "peak": 100.02589891458449,
+          "peak_xyz": [
+            -0.09208553558550059,
+            4.285089315294989,
+            -0.5021125461427391
+          ],
+          "strap_peak": 100.02589891458449,
+          "rib_beyond_boss": 66.04546867536507,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00829268974851134
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 8.343415310878288e-05,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 75,
+          "peak": 98.89595211212614,
+          "peak_xyz": [
+            -0.09208553558550059,
+            4.285089315294989,
+            -0.5021125461427391
+          ],
+          "strap_peak": 98.89595211212614,
+          "rib_beyond_boss": 68.29618499960138,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008819494999303472
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 0.0003746463107591982,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 35,
+          "peak": 119.8304464785239,
+          "peak_xyz": [
+            -0.15991027773339989,
+            3.400989274745388,
+            -0.7983443647519896
+          ],
+          "strap_peak": 119.8304464785239,
+          "rib_beyond_boss": 115.54451662842945,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00941710799612913
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 4.384191203323877e-06,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 75,
+          "peak": 111.47591825753535,
+          "peak_xyz": [
+            -0.15991027773339989,
+            3.400989274745388,
+            -0.7983443647519896
+          ],
+          "strap_peak": 111.47591825753535,
+          "rib_beyond_boss": 108.49393568464095,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009093559779760731
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13314458352094552,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 35,
+          "peak": 198.48084920550377,
+          "peak_xyz": [
+            0.17834227760324545,
+            4.28303658349689,
+            -0.4570070496955662
+          ],
+          "strap_peak": 198.48084920550377,
+          "rib_beyond_boss": 72.41322672379226,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009171692503694187
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.1334684637336985,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 75,
+          "peak": 153.14245626226273,
+          "peak_xyz": [
+            0.1781030505391192,
+            4.35668858078462,
+            -0.330624665475037
+          ],
+          "strap_peak": 153.14245626226273,
+          "rib_beyond_boss": 79.43157331098315,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009753576737047649
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13483411965737724,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 35,
+          "peak": 144.72050146485984,
+          "peak_xyz": [
+            0.18988121137922992,
+            2.9486354041236384,
+            0.3979750544676111
+          ],
+          "strap_peak": 144.72050146485984,
+          "rib_beyond_boss": 116.94566751902646,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009818369986810897
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13533690691466296,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 75,
+          "peak": 114.26985533533976,
+          "peak_xyz": [
+            0.332818950177844,
+            4.713080418467976,
+            -0.944775260793036
+          ],
+          "strap_peak": 108.58449461367385,
+          "rib_beyond_boss": 110.86016526041011,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009471888640027662
+        }
+      ]
+    },
+    {
+      "mesh": 0.095,
+      "reinforced": "relieved",
+      "volume": 22.056771846153385,
+      "elements": 123122,
+      "rows": [
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.1388347002423519,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 35,
+          "peak": 228.71341884746232,
+          "peak_xyz": [
+            -0.13521540927558637,
+            4.309138429041592,
+            -0.4587224116079349
+          ],
+          "strap_peak": 228.71341884746232,
+          "rib_beyond_boss": 70.86134666124404,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00824225519404147
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13834174197389615,
+          "load": 27.074567589396807,
+          "pressure_width_each_side_deg": 75,
+          "peak": 177.4149681125446,
+          "peak_xyz": [
+            -0.1911035730176012,
+            4.360021513438573,
+            -0.32570499048434043
+          ],
+          "strap_peak": 177.4149681125446,
+          "rib_beyond_boss": 80.6205528296134,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008809951044465409
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13671605304997658,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 35,
+          "peak": 239.82133174150027,
+          "peak_xyz": [
+            -0.10446195872140339,
+            2.853861178019243,
+            0.1964885556697047
+          ],
+          "strap_peak": 239.82133174150027,
+          "rib_beyond_boss": 165.6162312870957,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.011520082416464704
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": -0.14,
+          "actual_pressure_centroid_x": -0.13783972657378657,
+          "load": 37.8505768347462,
+          "pressure_width_each_side_deg": 75,
+          "peak": 162.54946042899743,
+          "peak_xyz": [
+            -0.30960617642474225,
+            4.741888475616975,
+            -0.9423131731209273
+          ],
+          "strap_peak": 143.9382932046113,
+          "rib_beyond_boss": 156.3058654665093,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.011088529721980388
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": -1.519565278804172e-05,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 35,
+          "peak": 106.19091312282309,
+          "peak_xyz": [
+            -0.13521540927558637,
+            4.309138429041592,
+            -0.4587224116079349
+          ],
+          "strap_peak": 106.19091312282309,
+          "rib_beyond_boss": 72.98069787845657,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008321927778407531
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": -3.7250583685064667e-06,
+          "load": 28.93173350596405,
+          "pressure_width_each_side_deg": 75,
+          "peak": 104.82321197322352,
+          "peak_xyz": [
+            0.18874569147538847,
+            4.35889331700435,
+            -0.32354692375147376
+          ],
+          "strap_peak": 104.82321197322352,
+          "rib_beyond_boss": 80.0489341575856,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.008904765609104979
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": 2.8310546872813024e-05,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 35,
+          "peak": 153.93860672633699,
+          "peak_xyz": [
+            0.4160714646014614,
+            4.844343450834986,
+            -0.9254987991983576
+          ],
+          "strap_peak": 128.34567072191726,
+          "rib_beyond_boss": 153.93860672633699,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009672281176197757
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.0,
+          "actual_pressure_centroid_x": -2.711252019383288e-06,
+          "load": 35.743484409981974,
+          "pressure_width_each_side_deg": 75,
+          "peak": 144.05343389606838,
+          "peak_xyz": [
+            0.4160714646014614,
+            4.844343450834986,
+            -0.9254987991983576
+          ],
+          "strap_peak": 116.83611799826443,
+          "rib_beyond_boss": 144.05343389606838,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.00931640698302687
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13712864746184675,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 35,
+          "peak": 237.96319147804354,
+          "peak_xyz": [
+            0.18874569147538847,
+            4.35889331700435,
+            -0.32354692375147376
+          ],
+          "strap_peak": 237.96319147804354,
+          "rib_beyond_boss": 82.26124948432745,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009236157040801307
+        },
+        {
+          "station": 0,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13772220282115996,
+          "load": 31.034791085147095,
+          "pressure_width_each_side_deg": 75,
+          "peak": 204.3400938265245,
+          "peak_xyz": [
+            0.18874569147538847,
+            4.35889331700435,
+            -0.32354692375147376
+          ],
+          "strap_peak": 204.3400938265245,
+          "rib_beyond_boss": 97.07787400458092,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009879274085502984
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.1378808191087926,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 35,
+          "peak": 210.02558191532432,
+          "peak_xyz": [
+            0.14880802888382716,
+            2.8356757959227403,
+            0.22496198955506652
+          ],
+          "strap_peak": 210.02558191532432,
+          "rib_beyond_boss": 161.27612950108113,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.010164076005056007
+        },
+        {
+          "station": 1,
+          "nominal_patch_center_x": 0.14,
+          "actual_pressure_centroid_x": 0.13827572556555634,
+          "load": 33.88202299810331,
+          "pressure_width_each_side_deg": 75,
+          "peak": 152.744204672233,
+          "peak_xyz": [
+            0.4160714646014614,
+            4.844343450834986,
+            -0.9254987991983576
+          ],
+          "strap_peak": 124.03565140626212,
+          "rib_beyond_boss": 152.744204672233,
+          "volume_above_400_mm3": 0.0,
+          "guess_E_max_displacement_mm": 0.009767405423797174
+        }
+      ]
+    }
+  ],
+  "dry_axial_contact_sensitivity": [
+    {
+      "max_contact_normal_tilt_deg": 0.0,
+      "effective_axial_to_transverse": 0.23000000000000004,
+      "normals": [
+        73.42367386956714,
+        80.28926764141394,
+        1.2430559581987315
+      ],
+      "spring_thrust_upper": 80.6398794179058,
+      "estimated_peak_section_VM": 279.0799712228277
+    },
+    {
+      "max_contact_normal_tilt_deg": 0.5,
+      "effective_axial_to_transverse": 0.23920699919778216,
+      "normals": [
+        76.84234176673185,
+        83.70793553857864,
+        1.2430559581987315
+      ],
+      "spring_thrust_upper": 83.7020977401652,
+      "estimated_peak_section_VM": 296.66278940474535
+    },
+    {
+      "max_contact_normal_tilt_deg": 1.0,
+      "effective_axial_to_transverse": 0.24845251854204564,
+      "normals": [
+        80.59314607535703,
+        87.45873984720383,
+        1.2430559581987315
+      ],
+      "spring_thrust_upper": 87.06175468669841,
+      "estimated_peak_section_VM": 315.9334987830514
+    },
+    {
+      "max_contact_normal_tilt_deg": 2.0,
+      "effective_axial_to_transverse": 0.26706578229495853,
+      "normals": [
+        89.3085482120986,
+        96.17414198394539,
+        1.2430559581987315
+      ],
+      "spring_thrust_upper": 94.86805747128713,
+      "estimated_peak_section_VM": 360.6424730763424
+    },
+    {
+      "max_contact_normal_tilt_deg": 3.0,
+      "effective_axial_to_transverse": 0.2858533958689834,
+      "normals": [
+        100.13771280339776,
+        107.00330657524458,
+        1.2430559581987315
+      ],
+      "spring_thrust_upper": 104.56729558004855,
+      "estimated_peak_section_VM": 416.09026222883267
+    }
+  ],
+  "frame_joint": {
+    "inward_pull_N": 32.53086866545892,
+    "max_positive_radial_projected_side_area_mm2": 0.14640228105964836,
+    "mu0_contact_pressure_necessary_MPa": 222.20192492905855,
+    "outer_barrel_ligament_min_radial_mm": 0.7654807228285083,
+    "nominal_root_force_N": [
+      -32.53086866545892,
+      14.810106739564297
+    ],
+    "nominal_root_twist_Nmm": 89.74924684175963,
+    "socket_clearance_per_side_vs_radial_slack_ratio": 6.4,
+    "fastener_or_bond_rating": null
+  },
+  "scope": "Alternative R1.51 housing x\u00b1.60, central R.782 x\u00b1.20, conical .09 axial blend to R.852 end relief. Open ends stay clear if radial center error incl loaded motion plus rod tilt/curvature, housing strain, runout/tolerance are within limit. Eq uses nominal center gap .032 plus .60 tan(theta)+.75(sec(theta)-1)+additional error < .102. Supplied beta for working contact NORMAL, not pose command. Cone slope .07/.09 can add axial reaction; do NOT use .23 alone if loaded working normal tilts. Native FE loads straight land only, not conical-edge contact. Mortise bound optimistic: ideally conformal side flanks over entire .385 mm maximum penetration, no gap, friction or anchors; projection bound from flared side normals; no credit for a positive fastener. Required peak normal pressure not von Mises or allowable. Remaining roof ligament is geometry, not bending/shear or fatigue strength."
+}

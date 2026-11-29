@@ -1,0 +1,1626 @@
+{
+  "designated_joints_and_tooth_working_envelopes": [
+    [
+      "eject pinion L415 0",
+      "eject pinion L415 0 seat",
+      0.0
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train mount web 0",
+      0.0
+    ],
+    [
+      "eject pinion L415 1",
+      "eject pinion L415 1 seat",
+      0.0
+    ],
+    [
+      "eject train root 0",
+      "eject train teeth 0",
+      0.0
+    ],
+    [
+      "eject train root 0",
+      "eject relay axle",
+      0.0
+    ],
+    [
+      "eject train teeth 0",
+      "eject train teeth 2",
+      0.0
+    ],
+    [
+      "eject train root 1",
+      "eject train teeth 1",
+      0.0
+    ],
+    [
+      "eject train root 1",
+      "eject pinion flanged driver",
+      0.0
+    ],
+    [
+      "eject train teeth 1",
+      "eject train teeth 2",
+      0.0
+    ],
+    [
+      "eject train root 2",
+      "eject train teeth 2",
+      0.0
+    ],
+    [
+      "eject train root 2",
+      "eject train idler bush",
+      0.0
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject train idler pad 0",
+      0.0
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject train idler pad 1",
+      0.0
+    ],
+    [
+      "eject train idler pad 0",
+      "eject train mount web 0",
+      0.0
+    ],
+    [
+      "eject train idler pad 1",
+      "eject train mount web 1",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust mesh teeth 0",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust flange",
+      0.0
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject thrust mesh teeth 2",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 1",
+      "eject thrust mesh teeth 1",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 1",
+      "eject relay axle",
+      0.0
+    ],
+    [
+      "eject thrust mesh teeth 1",
+      "eject thrust mesh teeth 2",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh teeth 2",
+      0.0
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh idler bush",
+      0.0
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject thrust mesh idler pad 0",
+      0.0
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject thrust mesh idler pad 1",
+      0.0
+    ],
+    [
+      "eject thrust mesh idler pad 0",
+      "eject thrust mesh mount web 0",
+      0.0
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "eject thrust mesh mount web 1",
+      0.0
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject relay NSK692 front seat",
+      0.0
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject relay axle",
+      0.0
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "eject relay housing brace 1",
+      0.0
+    ],
+    [
+      "eject relay axle",
+      "eject relay NSK692 aft",
+      0.0
+    ],
+    [
+      "eject relay NSK692 aft",
+      "eject relay NSK692 aft seat",
+      0.0
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "eject relay housing brace 0",
+      0.0
+    ],
+    [
+      "eject pinion flanged driver",
+      "eject floating torque tube",
+      0.0
+    ],
+    [
+      "eject train mount web 1",
+      "eject motor band 0",
+      0.0
+    ],
+    [
+      "eject thrust mesh mount web 0",
+      "eject F3-8M 0 seat",
+      0.0
+    ],
+    [
+      "eject thrust mesh mount web 1",
+      "eject F3-8M 1 seat",
+      0.0
+    ],
+    [
+      "eject relay housing brace 0",
+      "eject F3-8M 0 seat",
+      0.0
+    ],
+    [
+      "eject relay housing brace 1",
+      "eject F3-8M 1 seat",
+      0.0
+    ]
+  ],
+  "label": "exploratory",
+  "nonworking_nearby": [
+    [
+      "eject pinion L415 0",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 0",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train root 1",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train teeth 1",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train root 2",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train teeth 2",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train idler bush",
+      0.2
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train idler pad 0",
+      0.2
+    ],
+    [
+      "eject pinion L415 0",
+      "eject pinion flanged driver",
+      0.05999999999999517
+    ],
+    [
+      "eject pinion L415 0",
+      "eject train mount web 0",
+      0.06996252112334225
+    ],
+    [
+      "eject pinion L415 0",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 0",
+      "clamshell 0",
+      0.11008258568274853
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject floating torque tube",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train root 1",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train teeth 1",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train root 2",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train teeth 2",
+      0.18999999999999773
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train fixed idler pin",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train idler bush",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject train idler pad 0",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "eject pinion flanged driver",
+      0.2
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 0 seat",
+      "clamshell 0",
+      0.09377859470746619
+    ],
+    [
+      "eject pinion L415 1",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 1",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject pinion L415 1",
+      "eject coupling key",
+      0.0769587732356807
+    ],
+    [
+      "eject pinion L415 1",
+      "eject train root 1",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1",
+      "eject train teeth 1",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1",
+      "eject train root 2",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1",
+      "eject train teeth 2",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1",
+      "eject train idler bush",
+      0.2
+    ],
+    [
+      "eject pinion L415 1",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject floating torque tube",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject coupling key",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train root 1",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train teeth 1",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train root 2",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train teeth 2",
+      0.1600000000000037
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train fixed idler pin",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "eject train idler bush",
+      0.2
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion L415 1 seat",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "own flange",
+      0.06090739404459988
+    ],
+    [
+      "eject train root 0",
+      "eject train root 2",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject train teeth 2",
+      0.06700849895479136
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh root 0",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh teeth 0",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh root 1",
+      0.09000000000000341
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh teeth 1",
+      0.09000000000000341
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh root 2",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh teeth 2",
+      0.09000000000000341
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh fixed idler pin",
+      0.07000000000000028
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh idler bush",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh idler pad 0",
+      0.07000000000000028
+    ],
+    [
+      "eject train root 0",
+      "eject relay NSK692 aft",
+      0.12999999999999545
+    ],
+    [
+      "eject train root 0",
+      "eject relay NSK692 aft seat",
+      0.10994110462239841
+    ],
+    [
+      "eject train root 0",
+      "eject thrust mesh mount web 0",
+      0.06422893637343588
+    ],
+    [
+      "eject train root 0",
+      "eject F3-8M 0",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject F3-8M 0 seat",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "eject thrust flange",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "cell bulk",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train root 0",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject train root 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "own flange",
+      0.06090739404459988
+    ],
+    [
+      "eject train teeth 0",
+      "eject train root 2",
+      0.06700849895479136
+    ],
+    [
+      "eject train teeth 0",
+      "eject relay axle",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "eject relay NSK692 aft",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "eject relay NSK692 aft seat",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "eject F3-8M 0",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "eject F3-8M 0 seat",
+      0.08300374923762696
+    ],
+    [
+      "eject train teeth 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "cell bulk",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train teeth 0",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject train teeth 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train root 1",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject train root 1",
+      "eject floating torque tube",
+      0.06496519818595985
+    ],
+    [
+      "eject train root 1",
+      "eject coupling key",
+      0.13992504224668992
+    ],
+    [
+      "eject train root 1",
+      "eject train root 2",
+      0.2
+    ],
+    [
+      "eject train root 1",
+      "eject train teeth 2",
+      0.06497637448700255
+    ],
+    [
+      "eject train root 1",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train root 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject train teeth 1",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "eject floating torque tube",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "eject coupling key",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "eject train root 2",
+      0.06497637448700506
+    ],
+    [
+      "eject train teeth 1",
+      "eject train idler pad 0",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "eject pinion flanged driver",
+      0.07168496872278109
+    ],
+    [
+      "eject train teeth 1",
+      "eject train mount web 0",
+      0.2
+    ],
+    [
+      "eject train teeth 1",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train teeth 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train root 2",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject train root 2",
+      "eject 0615/06-1",
+      0.12999999999999545
+    ],
+    [
+      "eject train root 2",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject train root 2",
+      "eject floating torque tube",
+      0.2
+    ],
+    [
+      "eject train root 2",
+      "eject train fixed idler pin",
+      0.1669105861085508
+    ],
+    [
+      "eject train root 2",
+      "eject train idler pad 0",
+      0.07000000000000028
+    ],
+    [
+      "eject train root 2",
+      "eject train idler pad 1",
+      0.06999999999999318
+    ],
+    [
+      "eject train root 2",
+      "eject pinion flanged driver",
+      0.2
+    ],
+    [
+      "eject train root 2",
+      "eject train mount web 0",
+      0.09499999999999886
+    ],
+    [
+      "eject train root 2",
+      "eject train mount web 1",
+      0.09499999999999886
+    ],
+    [
+      "eject train root 2",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject train root 2",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train root 2",
+      "clamshell 0",
+      0.18752275315121092
+    ],
+    [
+      "eject train teeth 2",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject train teeth 2",
+      "eject 0615/06-1",
+      0.13000000000000256
+    ],
+    [
+      "eject train teeth 2",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject floating torque tube",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject coupling key",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject train fixed idler pin",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject train idler bush",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject train idler pad 0",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject train idler pad 1",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject relay NSK692 aft seat",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject pinion flanged driver",
+      0.12383573729711174
+    ],
+    [
+      "eject train teeth 2",
+      "eject train mount web 0",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "eject train mount web 1",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject train teeth 2",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train teeth 2",
+      "clamshell 0",
+      0.08999999999999986
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject 0615/06-1",
+      0.2
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject motor band 0",
+      0.0899999999999963
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject train mount web 0",
+      0.064965198185962
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject train mount web 1",
+      0.06496519818596155
+    ],
+    [
+      "eject train fixed idler pin",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train fixed idler pin",
+      "clamshell 0",
+      0.09000000000000341
+    ],
+    [
+      "eject train idler bush",
+      "eject 0615/06-1",
+      0.14154113886804431
+    ],
+    [
+      "eject train idler bush",
+      "eject train idler pad 0",
+      0.07000000000000028
+    ],
+    [
+      "eject train idler bush",
+      "eject train idler pad 1",
+      0.06999999999999318
+    ],
+    [
+      "eject train idler bush",
+      "eject train mount web 0",
+      0.09499999999999886
+    ],
+    [
+      "eject train idler bush",
+      "eject train mount web 1",
+      0.09499999999999886
+    ],
+    [
+      "eject train idler bush",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train idler bush",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train idler pad 0",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject train idler pad 0",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train idler pad 0",
+      "clamshell 0",
+      0.09000000000000341
+    ],
+    [
+      "eject train idler pad 1",
+      "eject 0615/06-1",
+      0.07995716699810798
+    ],
+    [
+      "eject train idler pad 1",
+      "eject motor band 0",
+      0.09000000000000341
+    ],
+    [
+      "eject train idler pad 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust mesh root 2",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust mesh teeth 2",
+      0.06689042806456534
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust mesh mount web 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject thrust mesh mount web 1",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject M3 screw",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject F3-8M 0",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh root 0",
+      "eject F3-8M 0 seat",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "draw wrap yoke",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 0",
+      "turn fork -1",
+      0.20000000000000018
+    ],
+    [
+      "eject thrust mesh root 0",
+      "turn fork 1",
+      0.20000000000000018
+    ],
+    [
+      "eject thrust mesh root 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject thrust mesh root 2",
+      0.06689042806456472
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject thrust mesh mount web 0",
+      0.08420612809178589
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject thrust mesh mount web 1",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject M3 screw",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject F3-8M 0",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject F3-8M 0 seat",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "eject thrust flange",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "draw wrap yoke",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "yaw main steel knuckle 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "turn fork -1",
+      0.20000000000000018
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "turn fork 1",
+      0.20000000000000018
+    ],
+    [
+      "eject thrust mesh teeth 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 1",
+      "eject thrust mesh root 2",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 1",
+      "eject thrust mesh teeth 2",
+      0.06575368269624846
+    ],
+    [
+      "eject thrust mesh root 1",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 1",
+      "eject thrust mesh root 2",
+      0.06575368269624837
+    ],
+    [
+      "eject thrust mesh teeth 1",
+      "eject relay axle",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 1",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh fixed idler pin",
+      0.16691058610855086
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh idler pad 0",
+      0.07000000000000028
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh idler pad 1",
+      0.07000000000000028
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject relay axle",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh mount web 0",
+      0.06200000000000472
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject thrust mesh mount web 1",
+      0.09499999999999886
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject F3-8M 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 2",
+      "eject F3-8M 0 seat",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh root 2",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 2",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh root 2",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh fixed idler pin",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh idler bush",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh idler pad 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh idler pad 1",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject relay axle",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh mount web 0",
+      0.08235237553096722
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject thrust mesh mount web 1",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject F3-8M 0",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "eject F3-8M 0 seat",
+      0.09000000000000341
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh teeth 2",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject relay NSK692 front",
+      0.08999999999999986
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject relay NSK692 front seat",
+      0.08999999999999986
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject thrust mesh mount web 0",
+      0.1052994877687298
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject thrust mesh mount web 1",
+      0.10529948776872938
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "eject thrust mesh idler pad 0",
+      0.07000000000000028
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "eject thrust mesh idler pad 1",
+      0.07000000000000028
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "eject thrust mesh mount web 0",
+      0.06200000000000472
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "eject thrust mesh mount web 1",
+      0.09499999999999886
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler bush",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 0",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "eject relay NSK692 front",
+      0.08999999999999986
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "eject relay NSK692 front seat",
+      0.08999999999999986
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject thrust mesh idler pad 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject thrust mesh mount web 1",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject relay housing brace 1",
+      0.06996252112334397
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject F3-8M 1",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "eject F3-8M 1 seat",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "eject relay axle",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "eject thrust mesh mount web 1",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "eject F3-8M 1",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "eject F3-8M 1 seat",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject relay NSK692 front seat",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay axle",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject relay axle",
+      "eject relay NSK692 aft seat",
+      0.2
+    ],
+    [
+      "eject relay axle",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay axle",
+      "tail fairing",
+      0.09803220826934833
+    ],
+    [
+      "eject relay axle",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft",
+      "own flange",
+      0.07387685514415399
+    ],
+    [
+      "eject relay NSK692 aft",
+      "eject relay housing brace 0",
+      0.06996252112334365
+    ],
+    [
+      "eject relay NSK692 aft",
+      "eject F3-8M 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft",
+      "eject F3-8M 0 seat",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft",
+      "tail fairing",
+      0.0823941960107546
+    ],
+    [
+      "eject relay NSK692 aft",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "own flange",
+      0.1446090491916998
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "eject F3-8M 0",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "eject F3-8M 0 seat",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "tail fairing",
+      0.0980964644754184
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "cell cassette",
+      0.2
+    ],
+    [
+      "eject relay NSK692 aft seat",
+      "clamshell 0",
+      0.09000000000000341
+    ],
+    [
+      "eject pinion flanged driver",
+      "eject gearhead axle",
+      0.2
+    ],
+    [
+      "eject pinion flanged driver",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject pinion flanged driver",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject train mount web 0",
+      "own flange",
+      0.20000000000000018
+    ],
+    [
+      "eject train mount web 0",
+      "tail fairing",
+      0.20000000000000018
+    ],
+    [
+      "eject train mount web 0",
+      "clamshell 0",
+      0.09491404270973593
+    ],
+    [
+      "eject train mount web 1",
+      "eject 0615/06-1",
+      0.06996252112334338
+    ],
+    [
+      "eject train mount web 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh mount web 0",
+      "eject F3-8M 0",
+      0.06996252112334497
+    ],
+    [
+      "eject thrust mesh mount web 0",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh mount web 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject thrust mesh mount web 1",
+      "eject F3-8M 1",
+      0.06996252112334511
+    ],
+    [
+      "eject thrust mesh mount web 1",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject thrust mesh mount web 1",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay housing brace 0",
+      "own flange",
+      0.09039406243784276
+    ],
+    [
+      "eject relay housing brace 0",
+      "eject F3-8M 0",
+      0.06996252112334501
+    ],
+    [
+      "eject relay housing brace 0",
+      "tail fairing",
+      0.1694027139259897
+    ],
+    [
+      "eject relay housing brace 0",
+      "clamshell 0",
+      0.2
+    ],
+    [
+      "eject relay housing brace 1",
+      "eject F3-8M 1",
+      0.06996252112334474
+    ],
+    [
+      "eject relay housing brace 1",
+      "dpin return fork",
+      0.2
+    ],
+    [
+      "eject relay housing brace 1",
+      "clamshell 0",
+      0.2
+    ]
+  ],
+  "scope": "Every changed eject wheel/root and idler pad/web/pin and motor L415 seat versus every non-guest stock. Translation hulls and circumscribed angular stock superset; continuous yaw with arc displacement debit. All tooth shapes are tooth-band reserves. Intended root fit, bearing interfaces, bolted/welded mounting lands and working tooth bands do not prove a realizable gear profile, life or strength.",
+  "unresolved": [],
+  "working_journal_fit_gaps": [
+    [
+      "eject pinion L415 0",
+      "eject floating torque tube",
+      0.0019989291749472537
+    ],
+    [
+      "eject pinion L415 1",
+      "eject floating torque tube",
+      0.0019989291749484637
+    ],
+    [
+      "eject train fixed idler pin",
+      "eject train idler bush",
+      0.015991433399619573
+    ],
+    [
+      "eject thrust mesh fixed idler pin",
+      "eject thrust mesh idler bush",
+      0.015991433399619344
+    ]
+  ]
+}

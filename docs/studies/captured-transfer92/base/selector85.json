@@ -1,0 +1,342 @@
+{
+  "label": "exploratory",
+  "assumed_total_dormant_radial_N": 2.0,
+  "independent_pin_drag_N": 0.14,
+  "stages": [
+    "3..58 deg pilot inserts while primary held",
+    "61..116 deg primary withdraws on seated pilot",
+    "119..174 deg pilot withdraws after actual negative backoff; no simultaneous ramps"
+  ],
+  "scenarios": {
+    "dry_installed": {
+      "primary": {
+        "enclosure_feedback": 0.8581151586395631,
+        "upper_Nmm": 50.54401069169303,
+        "max_midpoint_formula": 50.17939905523458,
+        "worst_fraction": [
+          0.6123046875,
+          0.61328125
+        ],
+        "at_cell": {
+          "feedback": 0.8579224306999927,
+          "torque": 50.54401069169303,
+          "active_axial": 7.342397812548998,
+          "output_pin_axial": 0.243540519557772,
+          "yoke_normal": 30.429814317353156,
+          "pin_normal": 0.45017617199031296,
+          "torque_per_cam_axial": 6.423897464542108,
+          "dormant_drag": 2.6772000000000005
+        }
+      },
+      "pilot": {
+        "enclosure_feedback": 0.8581151586395631,
+        "upper_Nmm": 49.41987713330631,
+        "max_midpoint_formula": 49.064903228567296,
+        "worst_fraction": [
+          0.611328125,
+          0.6123046875
+        ],
+        "at_cell": {
+          "feedback": 0.8578631329421621,
+          "torque": 49.41987713330631,
+          "active_axial": 7.161065043932327,
+          "output_pin_axial": 0.240018789617873,
+          "yoke_normal": 29.656722844845444,
+          "pin_normal": 0.4348643026864043,
+          "torque_per_cam_axial": 6.429585103729637,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    "dry_old_edge": {
+      "primary": {
+        "enclosure_feedback": 1.1632934594070627,
+        "upper_Nmm": null,
+        "reason": "feedback enclosure >= 1, not proof of an actual jam"
+      },
+      "pilot": {
+        "enclosure_feedback": 1.1632934594070627,
+        "upper_Nmm": null,
+        "reason": "feedback enclosure >= 1, not proof of an actual jam"
+      }
+    },
+    "measured_0p10": {
+      "primary": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 9.05102481228299,
+        "max_midpoint_formula": 9.039542627129412,
+        "worst_fraction": [
+          0.5830078125,
+          0.583984375
+        ],
+        "at_cell": {
+          "feedback": 0.3137058927566204,
+          "torque": 9.05102481228299,
+          "active_axial": 0.863752981385993,
+          "output_pin_axial": 0.23941657780572057,
+          "yoke_normal": 5.243364035802724,
+          "pin_normal": 0.4322459904596546,
+          "torque_per_cam_axial": 6.568804895097058,
+          "dormant_drag": 2.6772000000000005
+        }
+      },
+      "pilot": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 8.947281530359128,
+        "max_midpoint_formula": 8.93611825790164,
+        "worst_fraction": [
+          0.58203125,
+          0.5830078125
+        ],
+        "at_cell": {
+          "feedback": 0.31360258902542604,
+          "torque": 8.947281530359128,
+          "active_axial": 0.8474540373038383,
+          "output_pin_axial": 0.2360844078706348,
+          "yoke_normal": 5.113696294332035,
+          "pin_normal": 0.41775829508971646,
+          "torque_per_cam_axial": 6.57272404776105,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    "balanced_dry": {
+      "primary": {
+        "enclosure_feedback": 0.5814269501252166,
+        "upper_Nmm": 19.41584084190392,
+        "max_midpoint_formula": 19.366199244646573,
+        "worst_fraction": [
+          0.5986328125,
+          0.599609375
+        ],
+        "at_cell": {
+          "feedback": 0.5801793663042024,
+          "torque": 19.41584084190392,
+          "active_axial": 2.4681938634792955,
+          "output_pin_axial": 0.24161087697629863,
+          "yoke_normal": 9.24601298479564,
+          "pin_normal": 0.4417864216360809,
+          "torque_per_cam_axial": 6.498128481405026,
+          "dormant_drag": 2.6772000000000005
+        }
+      },
+      "pilot": {
+        "enclosure_feedback": 0.5814269501252166,
+        "upper_Nmm": 19.037384230312004,
+        "max_midpoint_formula": 18.989213364476004,
+        "worst_fraction": [
+          0.5986328125,
+          0.599609375
+        ],
+        "at_cell": {
+          "feedback": 0.5801793663042024,
+          "torque": 19.037384230312004,
+          "active_axial": 2.4099530003330987,
+          "output_pin_axial": 0.23830950607064708,
+          "yoke_normal": 9.007145627228049,
+          "pin_normal": 0.42743263508976975,
+          "torque_per_cam_axial": 6.498128481405026,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    }
+  },
+  "partial": [
+    {
+      "residual_P": 0,
+      "result": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 9.05102481228299,
+        "max_midpoint_formula": 9.039542627129412,
+        "worst_fraction": [
+          0.5830078125,
+          0.583984375
+        ],
+        "at_cell": {
+          "feedback": 0.3137058927566204,
+          "torque": 9.05102481228299,
+          "active_axial": 0.863752981385993,
+          "output_pin_axial": 0.23941657780572057,
+          "yoke_normal": 5.243364035802724,
+          "pin_normal": 0.4322459904596546,
+          "torque_per_cam_axial": 6.568804895097058,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    {
+      "residual_P": 0.05,
+      "result": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 10.694915492965873,
+        "max_midpoint_formula": 10.680142493789457,
+        "worst_fraction": [
+          0.5595703125,
+          0.560546875
+        ],
+        "at_cell": {
+          "feedback": 0.3105510791073264,
+          "torque": 10.694915492965873,
+          "active_axial": 1.1009261916979705,
+          "output_pin_axial": 0.3240251572273423,
+          "yoke_normal": 6.769010344706281,
+          "pin_normal": 0.7501093792493143,
+          "torque_per_cam_axial": 6.646872013899207,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    {
+      "residual_P": 0.25,
+      "result": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 17.48568850416682,
+        "max_midpoint_formula": 17.457739853935056,
+        "worst_fraction": [
+          0.51953125,
+          0.5205078125
+        ],
+        "at_cell": {
+          "feedback": 0.3022283096929781,
+          "torque": 17.48568850416682,
+          "active_axial": 2.1042305669144827,
+          "output_pin_axial": 0.6849878121477262,
+          "yoke_normal": 13.192427547667565,
+          "pin_normal": 2.1195122267292446,
+          "torque_per_cam_axial": 6.70482062469735,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    {
+      "residual_P": 1.0,
+      "result": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 43.39033919268791,
+        "max_midpoint_formula": 43.3092529009545,
+        "worst_fraction": [
+          0.4912109375,
+          0.4921875
+        ],
+        "at_cell": {
+          "feedback": 0.2944771140873741,
+          "torque": 43.39033919268791,
+          "active_axial": 5.979947394336849,
+          "output_pin_axial": 2.0849454986391716,
+          "yoke_normal": 37.95001895697678,
+          "pin_normal": 7.4562847766920495,
+          "torque_per_cam_axial": 6.691219262326839,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    },
+    {
+      "residual_P": 11.106509047552983,
+      "result": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 393.6636490896716,
+        "max_midpoint_formula": 392.82504771772545,
+        "worst_fraction": [
+          0.478515625,
+          0.4794921875
+        ],
+        "at_cell": {
+          "feedback": 0.2905930291469056,
+          "torque": 393.6636490896716,
+          "active_axial": 58.50095550439412,
+          "output_pin_axial": 21.0593483441906,
+          "yoke_normal": 373.4160716020352,
+          "pin_normal": 79.84717940544962,
+          "torque_per_cam_axial": 6.67145426471464,
+          "dormant_drag": 2.6772000000000005
+        }
+      }
+    }
+  ],
+  "permissible_way_mu_for_25Nmm_in_model": 0.20083884854280112,
+  "max_total_dormant_radial_N_for_25": 13.914668450408643,
+  "dormant_seated_dog_axial_cone_allowance_N": 12.942173216073334,
+  "dormant_comparison_not_predicted_force": {
+    "primary": {
+      "0.23": {
+        "enclosure_feedback": 0.8581151586395631,
+        "upper_Nmm": 65.1912037587288,
+        "max_midpoint_formula": 64.82659212227036,
+        "worst_fraction": [
+          0.6123046875,
+          0.61328125
+        ],
+        "at_cell": {
+          "feedback": 0.8579224306999927,
+          "torque": 65.1912037587288,
+          "active_axial": 7.342397812548998,
+          "output_pin_axial": 0.243540519557772,
+          "yoke_normal": 30.429814317353156,
+          "pin_normal": 0.45017617199031296,
+          "torque_per_cam_axial": 6.423897464542108,
+          "dormant_drag": 17.324393067035768
+        }
+      },
+      "0.1": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 23.698217879318758,
+        "max_midpoint_formula": 23.68673569416518,
+        "worst_fraction": [
+          0.5830078125,
+          0.583984375
+        ],
+        "at_cell": {
+          "feedback": 0.3137058927566204,
+          "torque": 23.698217879318758,
+          "active_axial": 0.863752981385993,
+          "output_pin_axial": 0.23941657780572057,
+          "yoke_normal": 5.243364035802724,
+          "pin_normal": 0.4322459904596546,
+          "torque_per_cam_axial": 6.568804895097058,
+          "dormant_drag": 17.324393067035768
+        }
+      }
+    },
+    "pilot": {
+      "0.23": {
+        "enclosure_feedback": 0.8581151586395631,
+        "upper_Nmm": 64.06707020034207,
+        "max_midpoint_formula": 63.71209629560306,
+        "worst_fraction": [
+          0.611328125,
+          0.6123046875
+        ],
+        "at_cell": {
+          "feedback": 0.8578631329421621,
+          "torque": 64.06707020034207,
+          "active_axial": 7.161065043932327,
+          "output_pin_axial": 0.240018789617873,
+          "yoke_normal": 29.656722844845444,
+          "pin_normal": 0.4348643026864043,
+          "torque_per_cam_axial": 6.429585103729637,
+          "dormant_drag": 17.324393067035768
+        }
+      },
+      "0.1": {
+        "enclosure_feedback": 0.31563919657229583,
+        "upper_Nmm": 23.594474597394896,
+        "max_midpoint_formula": 23.58331132493741,
+        "worst_fraction": [
+          0.58203125,
+          0.5830078125
+        ],
+        "at_cell": {
+          "feedback": 0.31360258902542604,
+          "torque": 23.594474597394896,
+          "active_axial": 0.8474540373038383,
+          "output_pin_axial": 0.2360844078706348,
+          "yoke_normal": 5.113696294332035,
+          "pin_normal": 0.41775829508971646,
+          "torque_per_cam_axial": 6.57272404776105,
+          "dormant_drag": 17.324393067035768
+        }
+      }
+    }
+  },
+  "unbounded_assembly_drag_without_preload_limits": true
+}

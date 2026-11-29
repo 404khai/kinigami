@@ -1,0 +1,403 @@
+{
+  "label": "exploratory",
+  "finite_head92": {
+    "tilted_8deg_oblique_1p75mm": {
+      "pilot": {
+        "overlap_mm3": 0.04642812146717366,
+        "gap_mm": 0.0
+      },
+      "rail-free cage": {
+        "overlap_mm3": 0.0,
+        "gap_mm": 0.12060539514724296
+      }
+    },
+    "routes": {
+      "straight": [
+        {
+          "end": [
+            0.6,
+            0,
+            0
+          ],
+          "non_designated_min": [
+            0.0003569593801356526,
+            "guest ball and stem 180",
+            "V plate"
+          ],
+          "working": [
+            [
+              "guest eject boss",
+              "annular ejector",
+              "opposed planes; parallel offset >=0"
+            ]
+          ],
+          "hull_requires_refinement": [],
+          "pairs": 240
+        },
+        {
+          "end": [
+            8.1,
+            7.5,
+            0
+          ],
+          "non_designated_min": [
+            0.0003569593801356526,
+            "guest ball and stem 180",
+            "V plate"
+          ],
+          "working": [
+            [
+              "guest eject boss",
+              "annular ejector",
+              "opposed planes; parallel offset >=0"
+            ]
+          ],
+          "hull_requires_refinement": [],
+          "pairs": 240
+        }
+      ],
+      "pilot_branch": [
+        {
+          "end": [
+            4.1,
+            3.5,
+            0
+          ],
+          "non_designated_min": [
+            0.0003569593801356526,
+            "guest ball and stem 180",
+            "V plate"
+          ],
+          "working": [
+            [
+              "guest eject boss",
+              "annular ejector",
+              "opposed planes; parallel offset >=0"
+            ]
+          ],
+          "hull_requires_refinement": [],
+          "pairs": 240
+        },
+        {
+          "end": [
+            4.1,
+            3.5,
+            0.524035578353578
+          ],
+          "non_designated_min": [
+            0.13276788162441658,
+            "guest ball and stem 60",
+            "annular ejector"
+          ],
+          "working": [
+            [
+              "guest tri-flat pin",
+              "pilot",
+              "six-plane projection, designated terminal contact"
+            ],
+            [
+              "guest eject boss",
+              "annular ejector",
+              "opposed planes; parallel offset >=0"
+            ]
+          ],
+          "hull_requires_refinement": [],
+          "pairs": 240
+        },
+        {
+          "end": [
+            4.2,
+            3.6,
+            0.524035578353578
+          ],
+          "non_designated_min": [
+            0.13276788162441658,
+            "guest ball and stem 60",
+            "annular ejector"
+          ],
+          "working": [
+            [
+              "guest tri-flat pin",
+              "pilot",
+              "six-plane projection, designated terminal contact"
+            ],
+            [
+              "guest eject boss",
+              "annular ejector",
+              "opposed planes; parallel offset >=0"
+            ]
+          ],
+          "hull_requires_refinement": [],
+          "pairs": 240
+        }
+      ]
+    },
+    "opposite_shift_invalid_mm": 0.524035578353578,
+    "opposite_shift_overlaps_mm3": {
+      "annular ejector": 0.0659244853508566,
+      "pushrod 300": 0.005592554096416176
+    },
+    "straight_terminal_pin_ahead_of_plate_mm": 0.7400000000000002,
+    "straight_terminal_ball_ahead_mm": 6.0,
+    "ideal_straight_ring_push_N": 20,
+    "straight_neutral_guest_path_no_dynamic_guarantee": true
+  },
+  "ideal_footprint": {
+    "max_clipped_and_shifted_radius": 5.1000000000000005,
+    "limiting_pilot_radius": 5.1,
+    "contact_point_body_yz": [
+      2.2879822108232113,
+      -3.9629014359595676
+    ]
+  },
+  "table_witness": {
+    "nut_side_allowance": 0.0,
+    "pilot_x": -0.1,
+    "pilot_normal": 31.5,
+    "level_guest_shift": 0.524035578353578,
+    "guest_advance": 3.5,
+    "ring_CoP": 6.1,
+    "feasible_guest_ring_push_N": 27.245,
+    "external_wrench": [
+      -20,
+      15.750000000000004,
+      -27.279800219209815,
+      0,
+      4.645610056143052,
+      2.682144216464224
+    ],
+    "table_abs_moment_limits": [
+      31.5882,
+      34.884359999999994,
+      47.06094933009321
+    ],
+    "ring_push_lower_any_contact_distribution": 25.876151581346758,
+    "lower_screw_thrust_floating_nut_projected_LP": 41.69203997719768,
+    "relaxed_solution": [
+      41.69203997719768,
+      25.876151581346758,
+      -5.951514863709755,
+      25.548485136290246,
+      0.0,
+      131.06701063728752,
+      0.0,
+      0.0,
+      31.406608646081914,
+      0.0,
+      37.35812350979167,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.0,
+      0.0,
+      0.0
+    ],
+    "guest_moment_balance_residual": 0.0,
+    "screw_projection_mm": -4.406236650439299,
+    "LP_dual_lower": 41.692039977197695,
+    "LP_dual_residual": 1.465841337200402e-16,
+    "after_pilot_clears_unsupported_lateral_deficit_N": 26.9
+  },
+  "table_wrench_components_limits": [
+    20,
+    17.1675,
+    27.468,
+    31.5882,
+    34.884359999999994,
+    47.06094933009321
+  ],
+  "postpilot": {
+    "same_wrench_lateral": 31.5,
+    "ring_lateral_capacity": 4.6000000000000005,
+    "unsupplied": 26.9,
+    "ring_roll_capacity": 29.072000000000006,
+    "max_table_roll": 31.5882
+  },
+  "broad_ideal": {
+    "H": 0.0,
+    "M": 0.0,
+    "Q": 0.0,
+    "pre": 0.0,
+    "kap": 1.0,
+    "N": 106.51525638773484,
+    "F": 53.48178641600697,
+    "drive_equivalent_F": 53.48178641600697,
+    "T": [
+      23.20533642589395,
+      22.951850799566717
+    ]
+  },
+  "broad_conditional": [
+    {
+      "H": 0,
+      "M": 0.0,
+      "Q": 0.0,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 106.51525638773484,
+      "F": 53.48178641600697,
+      "drive_equivalent_F": 53.48178641600697,
+      "T": [
+        23.20533642589395,
+        22.951850799566717
+      ]
+    },
+    {
+      "H": 0.25,
+      "M": 0.0,
+      "Q": 0.225,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 108.10365451178554,
+      "F": 53.847117984538635,
+      "drive_equivalent_F": 54.302884392396024,
+      "T": [
+        23.556998676693105,
+        23.29962132294295
+      ]
+    },
+    {
+      "H": 0.5,
+      "M": 0.0,
+      "Q": 0.45,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 109.69205263583625,
+      "F": 54.2124495530703,
+      "drive_equivalent_F": 55.123982368785086,
+      "T": [
+        23.908660927492246,
+        23.647391846319188
+      ]
+    },
+    {
+      "H": 0.75,
+      "M": 0.0,
+      "Q": 0.675,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 111.28045075988696,
+      "F": 54.57778112160196,
+      "drive_equivalent_F": 55.945080345174134,
+      "T": [
+        24.260323178291394,
+        23.99516236969544
+      ]
+    },
+    {
+      "H": 1.0,
+      "M": 0.0,
+      "Q": 0.9,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 112.86884888393766,
+      "F": 54.94311269013362,
+      "drive_equivalent_F": 56.76617832156319,
+      "T": [
+        24.611985429090538,
+        24.34293289307167
+      ]
+    }
+  ],
+  "broad_disturbed": [
+    {
+      "H": 0,
+      "M": 1.0,
+      "Q": 0.5,
+      "pre": 0.2,
+      "kap": 1.04,
+      "N": 111.52918097469781,
+      "F": 54.634989071008455,
+      "drive_equivalent_F": 55.136706020508576,
+      "T": [
+        23.914110250389303,
+        23.65278086339922
+      ]
+    },
+    {
+      "H": 0.75,
+      "M": 1.0,
+      "Q": 1.175,
+      "pre": 0.2,
+      "kap": 1.04,
+      "N": 116.49858216592753,
+      "F": 55.777951344991294,
+      "drive_equivalent_F": 57.64696751806359,
+      "T": [
+        24.989212410799873,
+        24.715985231110732
+      ]
+    },
+    {
+      "H": 2.0,
+      "M": 1.0,
+      "Q": 2.3,
+      "pre": 0.2,
+      "kap": 1.04,
+      "N": 124.78091748464375,
+      "F": 57.68288846829603,
+      "drive_equivalent_F": 61.83073668065529,
+      "T": [
+        26.7810493448175,
+        26.48799251062993
+      ]
+    }
+  ],
+  "H_budget_if_only_extra_Q_eq_point9H": 0.5364974292741808,
+  "individual_adverse_branch_disturbed": [
+    {
+      "H": 0,
+      "M": 1.0,
+      "Q": 0.5,
+      "kap": 1.04,
+      "preload_equiv_N": 0.2,
+      "L": 14,
+      "feedback": 0.14161448985044797,
+      "guide_normal_upper": 56.42108209238286,
+      "F": 40.22184888124806,
+      "thread_torque_upper": 17.733479486215447,
+      "screw_extra_torque": 0.5755750273822563,
+      "extra_screw_radial_reaction_sum": 0.2190580503833516,
+      "equiv_F_for_train": 40.72356583074818,
+      "T": 17.74120827527455,
+      "slot_transverse_N": 2.4328186978771327
+    },
+    {
+      "H": 0.75,
+      "M": 1.0,
+      "Q": 1.175,
+      "kap": 1.04,
+      "preload_equiv_N": 0.2,
+      "L": 14,
+      "feedback": 0.14161448985044797,
+      "guide_normal_upper": 61.390483283612596,
+      "F": 41.364811155230896,
+      "thread_torque_upper": 18.89819384420918,
+      "screw_extra_torque": 2.1441552573932094,
+      "extra_screw_radial_reaction_sum": 2.809145673603505,
+      "equiv_F_for_train": 43.23382732830319,
+      "T": 18.816310435685114,
+      "slot_transverse_N": 2.8193117005156734
+    },
+    {
+      "H": 2.0,
+      "M": 1.0,
+      "Q": 2.3,
+      "kap": 1.04,
+      "preload_equiv_N": 0.2,
+      "L": 14,
+      "feedback": 0.14161448985044797,
+      "guide_normal_upper": 69.67281860232882,
+      "F": 43.26974827853563,
+      "thread_torque_upper": 20.83938444086541,
+      "screw_extra_torque": 4.758455640744797,
+      "extra_screw_radial_reaction_sum": 7.125958378970427,
+      "equiv_F_for_train": 47.417596490894894,
+      "T": 20.60814736970275,
+      "slot_transverse_N": 3.463466704913241
+    }
+  ],
+  "physical_escape_across_full_table_box": false,
+  "interpretation": "Fits, tilt, finite contact orientations, pressure and redundant threaded crosshead binding remain unresolved. H is actual side force, M extra bending couple, Q extra thread torque; none is bounded by a nonfloating nut. Axial-slide equilibria of guest, then crosshead, then train; conditional upper bounds are not required forces. After pilot ends forces-only ring cannot maintain the level quasistatic same wrench; missing equilibrium is NOT a jam or a proof of dynamic escape. Need loaded 6D path/recontact after loss of pilot support."
+}

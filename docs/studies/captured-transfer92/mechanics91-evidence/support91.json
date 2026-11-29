@@ -1,0 +1,185 @@
+{
+  "label": "exploratory",
+  "W": [
+    44.99999999999445,
+    -8.075687988258581,
+    -1.5678253097393826,
+    -12.145913990920784,
+    -93.0403404785627,
+    -23.936989502975592
+  ],
+  "bell_force_moment": [
+    44.99999999999445,
+    -8.075687988258581,
+    -1.5678253097393826,
+    -12.145913990920784,
+    -67.70428347317427,
+    -154.44010739323426
+  ],
+  "unguided_required_axial_spring_forces": [
+    20.458568065732457,
+    -30.356859733697654,
+    54.898291667959676
+  ],
+  "nominal_guided": [
+    -44.99999999999445,
+    -23.433868692311837,
+    16.967586798705643,
+    32.53086866545892,
+    -14.810106739564297,
+    1.1793094988039254
+  ],
+  "original_rib_necessary_MPa": [
+    1271.6515431855241,
+    1109.9571974222022,
+    88.38444510929273
+  ],
+  "original_linear_MPa": [
+    1907.4773147782864,
+    1664.935796133303,
+    132.5766676639391
+  ],
+  "rows": {
+    "free": {
+      "bound": {
+        "component_abs": [
+          44.99999999999445,
+          33.5553475226913,
+          22.711549286521656,
+          42.707553549075584,
+          20.582832873692606,
+          1.243055958198732
+        ],
+        "normal": [
+          40.47705639439449,
+          47.35017060618281,
+          1.243055958198732
+        ],
+        "feedback_rho": 0.0,
+        "mu": 0.0
+      },
+      "original_rib_upper": [
+        {
+          "sigma_max": 3798.174897922418,
+          "nominal_vm_sampled": 3955.879308794993,
+          "r": 9.96
+        },
+        {
+          "sigma_max": 3841.9129013501124,
+          "nominal_vm_sampled": 3970.4728724424654,
+          "r": 9.96
+        },
+        {
+          "sigma_max": 154.74893096634287,
+          "nominal_vm_sampled": 156.72954228400363,
+          "r": 9.96
+        }
+      ],
+      "flare_078_upper": [
+        {
+          "sigma_max": 201.1549131153077,
+          "nominal_vm_sampled": 250.28640567740013,
+          "r": 4.2
+        },
+        {
+          "sigma_max": 229.50117987962528,
+          "nominal_vm_sampled": 271.0854245580817,
+          "r": 4.2
+        },
+        {
+          "sigma_max": 5.7193085051710755,
+          "nominal_vm_sampled": 6.393194014079205,
+          "r": 6.675648000000001
+        }
+      ],
+      "flare_120_upper": [
+        {
+          "sigma_max": 109.0377716465227,
+          "nominal_vm_sampled": 126.22719635899655,
+          "r": 5.009856
+        },
+        {
+          "sigma_max": 118.52282782143993,
+          "nominal_vm_sampled": 133.85572295364835,
+          "r": 4.661952
+        },
+        {
+          "sigma_max": 3.7175505283611994,
+          "nominal_vm_sampled": 4.029175029145819,
+          "r": 6.947520000000001
+        }
+      ]
+    },
+    "dry": {
+      "bound": {
+        "component_abs": [
+          97.36849257146051,
+          102.720947679897,
+          35.200814258892976,
+          111.87315370628127,
+          33.072097846063926,
+          1.2430559581987322
+        ],
+        "normal": [
+          109.78646398341095,
+          116.65957819519926,
+          1.243055958198732
+        ],
+        "feedback_rho": 0.6090179640718565,
+        "mu": 0.23
+      },
+      "original_rib_upper": [
+        {
+          "sigma_max": 16367.640489730738,
+          "nominal_vm_sampled": 16663.47939736386,
+          "r": 9.96
+        },
+        {
+          "sigma_max": 16964.32161472993,
+          "nominal_vm_sampled": 17248.403811387947,
+          "r": 9.96
+        },
+        {
+          "sigma_max": 258.6956896930617,
+          "nominal_vm_sampled": 261.8265522466521,
+          "r": 9.96
+        }
+      ],
+      "flare_078_upper": [
+        {
+          "sigma_max": 885.7034710169286,
+          "nominal_vm_sampled": 912.3014935475386,
+          "r": 8.24928
+        },
+        {
+          "sigma_max": 928.6947669279134,
+          "nominal_vm_sampled": 953.6499751156462,
+          "r": 8.310336
+        },
+        {
+          "sigma_max": 11.581006937514836,
+          "nominal_vm_sampled": 11.975984689090655,
+          "r": 9.96
+        }
+      ],
+      "flare_120_upper": [
+        {
+          "sigma_max": 417.10399981292267,
+          "nominal_vm_sampled": 432.46793877724355,
+          "r": 7.5315840000000005
+        },
+        {
+          "sigma_max": 434.0450121517272,
+          "nominal_vm_sampled": 448.8395808060775,
+          "r": 7.472832
+        },
+        {
+          "sigma_max": 6.135007512055385,
+          "nominal_vm_sampled": 6.3542606827596195,
+          "r": 8.956608
+        }
+      ]
+    }
+  },
+  "scope": "Nominal guide normals through master axes, slave tangential \u00b1.28 setting; endpoints enclose rational translations/lever changes with one variable fixed at a time. Spring reactions equal, no initial squeeze. Free = no axial guide traction, dry = independently reversible Coulomb <=.23 times resultant at sole contacts; not arbitrary preloaded ground. Holder strength excludes contact concentrations, fit, local fillets and shell fasteners; no measured load."
+}

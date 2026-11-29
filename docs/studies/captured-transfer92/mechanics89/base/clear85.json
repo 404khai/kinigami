@@ -1,0 +1,978 @@
+{
+  "label": "exploratory",
+  "center_curve_knots": [
+    -3.93,
+    -0.7480194846605364,
+    -0.22030303803317908,
+    0.41609306503471377
+  ],
+  "straight_mm": 0.7463037559077461,
+  "rows": [
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.001,
+        0.01,
+        11,
+        0.004
+      ],
+      "budget_mm": 0.006919862174756998,
+      "minimum_lower_gap_mm": 0.00999463577476206,
+      "remaining_mm": 0.0030747736000050624,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.001,
+        0.01,
+        11,
+        0.004
+      ],
+      "budget_mm": 0.006919862174756998,
+      "minimum_lower_gap_mm": 0.008080573274761837,
+      "remaining_mm": 0.0011607111000048395,
+      "certified_cells": 64,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.001,
+        0.01,
+        11,
+        0.004
+      ],
+      "budget_mm": 0.006919862174756998,
+      "minimum_lower_gap_mm": 0.008080573274761837,
+      "remaining_mm": 0.0011607111000048395,
+      "certified_cells": 64,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.001,
+        0.01,
+        11,
+        0.004
+      ],
+      "budget_mm": 0.006919862174756998,
+      "minimum_lower_gap_mm": 0.0077485420247618494,
+      "remaining_mm": 0.0008286798500048518,
+      "certified_cells": 1024,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.001,
+        0.01,
+        11,
+        0.004
+      ],
+      "budget_mm": 0.006919862174756998,
+      "minimum_lower_gap_mm": 0.00999463577476259,
+      "remaining_mm": 0.003074773600005593,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "reduced cage"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.012,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.04119861933517329,
+      "minimum_lower_gap_mm": 0.08995180277287185,
+      "remaining_mm": 0.048753183437698557,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "reduced cage"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.012,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.04119861933517329,
+      "minimum_lower_gap_mm": 0.05932680277287177,
+      "remaining_mm": 0.01812818343769848,
+      "certified_cells": 4,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "reduced cage"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.012,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.04119861933517329,
+      "minimum_lower_gap_mm": 0.05932680277287177,
+      "remaining_mm": 0.01812818343769848,
+      "certified_cells": 4,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "reduced cage"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.012,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.04119861933517329,
+      "minimum_lower_gap_mm": 0.044062489899999176,
+      "remaining_mm": 0.002863870564825885,
+      "certified_cells": 64,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "reduced cage"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.012,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.04119861933517329,
+      "minimum_lower_gap_mm": 0.07999998989999955,
+      "remaining_mm": 0.038801370564826264,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.03399999076725718,
+      "remaining_mm": 0.019345124450147792,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.018687490767257176,
+      "remaining_mm": 0.004032624450147784,
+      "certified_cells": 8,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.018687490767257176,
+      "remaining_mm": 0.004032624450147784,
+      "certified_cells": 8,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.014683724703924397,
+      "remaining_mm": 2.8858386815005035e-05,
+      "certified_cells": 193,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.005,
+        0.08,
+        4.05,
+        0.004
+      ],
+      "budget_mm": 0.014654866317109392,
+      "minimum_lower_gap_mm": 0.033999993178255694,
+      "remaining_mm": 0.019345126861146304,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.11993574039716282,
+      "remaining_mm": 0.06819926449818511,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.11993574039716282,
+      "remaining_mm": 0.06819926449818511,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.11993574039716282,
+      "remaining_mm": 0.06819926449818511,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.0839982403971623,
+      "remaining_mm": 0.03226176449818461,
+      "certified_cells": 64,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.11993574039716272,
+      "remaining_mm": 0.06819926449818503,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.08999998990000076,
+      "remaining_mm": 0.03826351400102306,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.08999998990000076,
+      "remaining_mm": 0.03826351400102306,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.08999998990000076,
+      "remaining_mm": 0.03826351400102306,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.06624998989999661,
+      "remaining_mm": 0.01451351400101892,
+      "certified_cells": 15,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.018,
+        0.08,
+        17,
+        0.01
+      ],
+      "budget_mm": 0.051736475898977695,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.4482635140010223,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.0491986193351733,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.4508013705648267,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.0491986193351733,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3283013705648267,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.0491986193351733,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3283013705648267,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.0491986193351733,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.4508013705648267,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        11,
+        0.01
+      ],
+      "budget_mm": 0.0491986193351733,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.4508013705648267,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        4.05,
+        0.008
+      ],
+      "budget_mm": 0.035068582573404714,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.46493140732659527,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        4.05,
+        0.008
+      ],
+      "budget_mm": 0.035068582573404714,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.34243140732659527,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        4.05,
+        0.008
+      ],
+      "budget_mm": 0.035068582573404714,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.34243140732659527,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        4.05,
+        0.008
+      ],
+      "budget_mm": 0.035068582573404714,
+      "minimum_lower_gap_mm": 0.21249998989999946,
+      "remaining_mm": 0.17743140732659474,
+      "certified_cells": 6,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.02,
+        0.1,
+        4.05,
+        0.008
+      ],
+      "budget_mm": 0.035068582573404714,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.46493140732659527,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.21249998989999946,
+      "remaining_mm": 0.13908407233582434,
+      "certified_cells": 8,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3040840723358249,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3040840723358249,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "reduced cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.012
+      ],
+      "budget_mm": 0.07341591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42658407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.01
+      ],
+      "budget_mm": 0.07141591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42858407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.01
+      ],
+      "budget_mm": 0.07141591756417512,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3060840723358249,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.01
+      ],
+      "budget_mm": 0.07141591756417512,
+      "minimum_lower_gap_mm": 0.3774999899,
+      "remaining_mm": 0.3060840723358249,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.01
+      ],
+      "budget_mm": 0.07141591756417512,
+      "minimum_lower_gap_mm": 0.21249998989999946,
+      "remaining_mm": 0.14108407233582435,
+      "certified_cells": 6,
+      "failed_cells": 0,
+      "first_failure": []
+    },
+    {
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "position_angle_radius_form": [
+        0.03,
+        0.15,
+        12,
+        0.01
+      ],
+      "budget_mm": 0.07141591756417512,
+      "minimum_lower_gap_mm": 0.4999999899,
+      "remaining_mm": 0.42858407233582485,
+      "certified_cells": 1,
+      "failed_cells": 0,
+      "first_failure": []
+    }
+  ],
+  "analytic": {
+    "normal_error": 0.014654866317109392,
+    "upper_free": 0.011345133682890607,
+    "lower_free": 0.019345133682890613,
+    "slot_radius_reserve": 0.008065881296400984,
+    "slot_axial_error": 0.012934118703599017,
+    "endcap_reserve": 0.006999999999999999,
+    "working_face_edge_lane": 0.22034513368289066,
+    "edge_roof": 0.09534513368289181,
+    "bridge_nose": 0.14034513368289087,
+    "roller_body_cheek": 1.3403451336828907,
+    "q0_cyl_failed_if_retained_wall_x_offset": 0.005724677040146453,
+    "untrimmed_cage_radial_air": 0.01,
+    "untrimmed_cross_axis_overlap_at_0p025": 0.015000000000000001
+  },
+  "scope": "Rigid, bounded relative transforms over the full strokes; freely positioned corridor not a forced/elastic equilibrium. Certified mesh rows require as-inspected profile envelopes including polygon-to-real deviation."
+}

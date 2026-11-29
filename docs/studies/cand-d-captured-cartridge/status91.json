@@ -1,0 +1,95 @@
+{
+  "label": "exploratory",
+  "base_commit": "3092dc70417398320920623e3c9918ca52470b1b",
+  "cage": {
+    "steel_witness_section_VM": 120.8274653922079,
+    "steel_cage_FE_peak": 195.01231570609758,
+    "steel_H1025_sampled_yield_ratio": 5.127881264212547,
+    "rigid_corridors": 50,
+    "loaded_corridors_proven": false,
+    "installed_peak_below_400_proven": false
+  },
+  "guide": {
+    "bronze_loaded_land_max_sampled": 239.82133174150027,
+    "mortise_necessary_pressure_MPa": [
+      276.4851788562844,
+      608.8522225702541
+    ],
+    "material_qualified": false
+  },
+  "handoff": {
+    "dwell": [
+      [
+        0,
+        60
+      ],
+      [
+        59,
+        120
+      ]
+    ],
+    "min_supported_depth_with_key_nominal": 0.2785283517647278,
+    "positive_two_sign_geometry_while_key_captured": true,
+    "all_power_loss_states_proven": false
+  },
+  "bearings": {
+    "old_demand_direct_margin": 2.1990844627950814,
+    "actual_layout_worst": {
+      "F": 53.48178641600697,
+      "T": [
+        23.20533642589395,
+        22.951850799566717
+      ],
+      "relay": [
+        41.03283233048083,
+        29.517693117680484
+      ],
+      "motor": [
+        15.237180054444513,
+        15.470402198134945
+      ],
+      "static_margin": 2.3883313540411315,
+      "s0_motor": 2.456303301835368,
+      "independent_mesh_force_and_station_shaft_bound": {
+        "moment_Nmm": 57.92705325466092,
+        "torque_Nmm": 49.009983009086,
+        "nominal_solid_VM_MPa": 91.70929823772676,
+        "key_min_area_at_200MPa": 0.24529521025568568
+      }
+    },
+    "max_local_sampled_dish_VM": 374.7833178051637,
+    "rating_is_installed": false
+  },
+  "separation": {
+    "table_box": [
+      20,
+      17.1675,
+      27.468,
+      31.5882,
+      34.884359999999994,
+      47.06094933009321
+    ],
+    "ideal_guide_train": {
+      "H": 0.0,
+      "M": 0.0,
+      "Q": 0.0,
+      "pre": 0.0,
+      "kap": 1.0,
+      "N": 106.51525638773484,
+      "F": 53.48178641600697,
+      "drive_equivalent_F": 53.48178641600697,
+      "T": [
+        23.20533642589395,
+        22.951850799566717
+      ]
+    },
+    "postpilot_deficit": 26.9,
+    "escape_proven": false
+  },
+  "next_work": [
+    "Design a continuous frame load path or wide positive anchor; resolve 7075 shell & bronze-seat elasticity, two-sided contacts, fits, wear, fatigue and loaded skew.",
+    "Bound negative rotation of the unpowered catch before authorization; test jam, fractured probe, stalled selector, impact capacity and reverse re-arm.",
+    "Demonstrate compliant loaded 6D disengagement and post-pilot recontact on the same wrench; bound nut/rail and mesh force including preload."
+  ],
+  "gate_run": false
+}
