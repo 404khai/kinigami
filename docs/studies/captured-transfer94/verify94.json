@@ -1,0 +1,78 @@
+{
+  "label": "exploratory",
+  "envelope_mm": 59.989588015245516,
+  "exterior_silhouette_unchanged": true,
+  "registered_inter_kin_pairs_inherited": 142129,
+  "station1_deep_mortise": {
+    "r_max_mm": 10.832964737319145,
+    "outer_steel_wall_ligament_mm": 0.06703526268085547,
+    "overlaps_with_other_parts": [],
+    "min_gap_mm": 0.8024988616023611,
+    "nearest_part": "selector 0615/06-1"
+  },
+  "steel_insert_ring": {
+    "volume_mm3": 589.7960013468215,
+    "mass_delta_g": 2.9430820467206393
+  },
+  "crosshead_deadbolt_lug": {
+    "mass_g": 0.007487999999999993,
+    "pose_checks": {
+      "park_0mm": {
+        "overlaps": [],
+        "min_gap_mm": 1.0,
+        "nearest_fixed_part": "barrel"
+      },
+      "prestroke_m0p9mm": {
+        "overlaps": [],
+        "min_gap_mm": 1.0,
+        "nearest_fixed_part": "barrel"
+      },
+      "eject_p8p1mm": {
+        "overlaps": [],
+        "min_gap_mm": 1.0,
+        "nearest_fixed_part": "barrel"
+      }
+    }
+  },
+  "actual_mass_audit": {
+    "take92_ledger_g": 134.61851330689493,
+    "take94_installed_mass_g": 137.56908335361555,
+    "mass_scale_vs_70g": 1.965272619337365,
+    "eval_70g": {
+      "mass_g": 70.0,
+      "W_N": 0.6864655000000001,
+      "ring_push_N": 28.980591237492316,
+      "screw_thrust_N": 53.476829651741056,
+      "dry_ejector_gearhead_Nmm": [
+        23.20321352834876,
+        22.94975139541205
+      ],
+      "motor_limit_Nmm": 23.96,
+      "passes_23p96_limit": true
+    },
+    "eval_actual_137p6g": {
+      "mass_g": 137.56908335361555,
+      "W_N": 1.349091851269734,
+      "ring_push_N": 36.57100953524811,
+      "screw_thrust_N": 67.48315212349986,
+      "dry_ejector_gearhead_Nmm": [
+        29.201882417411408,
+        28.88203504078298
+      ],
+      "motor_limit_Nmm": 23.96,
+      "passes_23p96_limit": false
+    },
+    "max_kin_mass_passing_23p96_Nmm_ejector_g": 78.52445244789124,
+    "actual_mass_rescaled_metrics": {
+      "cage_3d_peak_MPa": 383.2478134969795,
+      "cage_H1025_yield_margin": 2.609277769585713,
+      "mortise_variantA_MPa": 216.37651538904387,
+      "mortise_variantA_H1025_margin": 4.6215736407530414,
+      "mortise_variantB_MPa": 69.90474706983008,
+      "mortise_variantB_H1025_margin": 14.305180147509413,
+      "relay_bearing_load_N": 51.7801111082399,
+      "relay_bearing_98N_static_margin": 1.8926185730877083
+    }
+  },
+  "scope": "Exploratory 3D packaging audit of Take 93 hardware + exact actual-mass (137.57 g) coupled load rescaling; exposes the mass-to-ejector-rating mismatch before any formal v8 promotion."
+}
