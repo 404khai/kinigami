@@ -1,0 +1,50 @@
+{
+  "eject_35N": {
+    "assumed_efficiency_per_mesh": 0.84,
+    "continuous_Nmm": 25,
+    "gear_ratio": 0.7771428571428571,
+    "gearhead_Nmm": 57.60022093774324,
+    "thread_and_collar_Nmm": 31.585196351653376
+  },
+  "expanded_single_planet_drag": {
+    "pilot dormant 12.942": {
+      "assumed_additional_carrier_bearing_effective_mu": 0.023,
+      "drag_coefficient": 0.24089577391985675,
+      "gearhead_Nmm": 24.317523260665606,
+      "gearhead_margin_Nmm": 0.682476739334394,
+      "one_planet_reaction_sum_N": 50.61206274832695,
+      "optimistic_motor_margin_Nmm": -0.3559232606656053,
+      "total_carrier_bush_reaction_sum_N": 148.9451826366135
+    },
+    "pilot dormant 2.0": {
+      "assumed_additional_carrier_bearing_effective_mu": 0.023,
+      "drag_coefficient": 0.24089577391985675,
+      "gearhead_Nmm": 18.848402090526097,
+      "gearhead_margin_Nmm": 6.151597909473903,
+      "one_planet_reaction_sum_N": 39.22918050023868,
+      "optimistic_motor_margin_Nmm": 5.113197909473904,
+      "total_carrier_bush_reaction_sum_N": 115.44673615354426
+    },
+    "primary dormant 12.942": {
+      "assumed_additional_carrier_bearing_effective_mu": 0.023,
+      "drag_coefficient": 0.24089577391985675,
+      "gearhead_Nmm": 24.737270576049845,
+      "gearhead_margin_Nmm": 0.2627294239501552,
+      "one_planet_reaction_sum_N": 51.48568286321061,
+      "optimistic_motor_margin_Nmm": -0.7756705760498441,
+      "total_carrier_bush_reaction_sum_N": 151.5161410307301
+    },
+    "primary dormant 2.0": {
+      "assumed_additional_carrier_bearing_effective_mu": 0.023,
+      "drag_coefficient": 0.24089577391985675,
+      "gearhead_Nmm": 19.268149405910332,
+      "gearhead_margin_Nmm": 5.731850594089668,
+      "one_planet_reaction_sum_N": 40.102800615122334,
+      "optimistic_motor_margin_Nmm": 4.6934505940896685,
+      "total_carrier_bush_reaction_sum_N": 118.01769454766082
+    }
+  },
+  "label": "exploratory",
+  "note": "Inherited 35 N screw/flat-collar dry sensitivity only, not a guaranteed actual ejection load or stall. Eject reroute is a packaging improvement, NOT a rated replacement for Take 84.",
+  "warning": "Neither load sharing, multi-contact preload, bearing drag, output side force, flank modification nor as-built efficiency is established. .023 is a trial effective friction coefficient for the carrier rolling bearings, not a catalog upper. Reaction sums are not individual bearing demands. The lower-drag handoff86 calculation omits additional carrier reactions and is NOT a total."
+}

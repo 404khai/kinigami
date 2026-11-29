@@ -668,3 +668,25 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
 
 - **Take 87 (mechanics):** Increase selector reduction/mechanical advantage so dry high-dormant primary/pilot torque drops strictly below **18 N·mm** (≥25% margin under 23.96 N·mm rated output), specify the exact ejector gear/leadscrew ratio keeping the dry 35 N comparison strictly below **23.96 N·mm**, and audit remaining G6 retention/release prerequisites (nut registration sensing, transition hold, tilt tolerance).
 - **Take 88 (packaging):** Clear the R0.175 mm stop-bridge vs fixed selector reducer case overlap with positive margin across full stroke, package the upgraded ejector gear/fine-pitch leadscrew strictly under 23.96 N·mm continuous in the dry 35 N case, and give the captive M18 ring-nut a verified extraction path out of the assembled Kin while preserving Ø≤60.0 mm, ≥0.268 mm own-flange clearance, ≥1.94 mm crosshead clearance, PCB-lid withdrawal, and registered two-Kin clearance.
+
+### Take 87 — dry selector & ejector torque budgets, adverse pilot separation, and G6 readiness audit (exploratory)
+
+- **Graft:** `dry-release` (from `ab72f56`). Archive: `docs/studies/cand-d-dry-release/` (7/7 JSON outputs reproduced byte-for-byte; 25/25 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; both dry torque comparisons meet target, while adverse loaded separation and G6 prerequisites remain open.**
+  - **7.5:1 selector (12.942 N dormant, dry μ=0.23):** **17.71 / 17.49 N·mm** (primary / pilot) with plain spindle journals (<18 N·mm target, <23.96 N·mm continuous); 13.47 / 13.30 N·mm with rolling spindle supports.
+  - **M3×0.35 ejector (68:9 reduction, 0.20 mm aft bearing shift):** **18.57 N·mm** at 35 N dry screw thrust (<20 N·mm target, <23.96 N·mm continuous).
+  - **Adverse loaded separation:** 20 N at the ring balances centered −20 N compression, but in a level sideways-shifted table-load branch where the relieved head contacts the pilot, 27.245 N ring force requires **≥41.69 N screw thrust** if the nut floats laterally (defeating a universal 35 N claim, though 41.69 N on the 68:9 M3×0.35 train is still ~22.12 N·mm).
+  - **G6 readiness gaps:** Beyond clearing the two remaining internal packaging collisions, independent review still requires nut/pin-depth registration sensing, power-loss retention through the handoff transition, justified pre-alignment, loaded skew/strength verification, and physical escape under the same wrench.
+
+### Take 88 — stepped front receiver, reduced drives, and assembled-Kin M18 nut serviceability (exploratory)
+
+- **Graft:** `stepped-cartridge` (from `ab72f56`). Archive: `docs/studies/stepped-cartridge88/` (20/20 JSON outputs reproduced byte-for-byte in clean directory; 63/63 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; reject this installation.**
+  - **What improved over Take 86:** Relocated stop bridge clears the selector reducer case by **≥0.203 mm** through full stroke; 7.5:1 selector and 68:9 M3×0.35 ejector meet dry continuous torque targets (**13.47–17.71 N·mm** and **18.57 N·mm**); **one-piece M18 nut extracts with the stepped front receiver** (≥0.020 mm clearance, exits by 13.72 mm on 36 mm forward pull with both shells installed). Preserved **Ø59.876 mm** covered envelope, own flange/screw ≥0.350 mm, crosshead/shaft ≥1.940 mm, registered two-Kin ±15°×±15° + ejection clearance, and both 12 mm lid withdrawals.
+  - **Remaining two internal collisions:** (1) At LOCK, selector 0°, own yaw −15°, the **stop cam intersects yaw sector 1** by 4.160 mm³ (R0.529 mm common ball). (2) Moving **draw yoke intersects the clamshell**. (Also ejector train smallest functional gap is ~0.001 mm before tolerances.)
+  - No Gate 1 evaluation, declaration edit, or candidate promotion.
+
+### Next assigned workstreams (Takes 89–90, exploratory)
+
+- **Take 89 (mechanics):** Close the remaining G6 mechanics prerequisites from Take 87: (1) eliminate or bound the laterally floating nut's 41.69 N adverse pilot-contact screw thrust with positive torque margin under 23.96 N·mm across all table-load branches; (2) design overlapping primary/pilot engagement + nut/pin registration sensing so power loss at ANY point in the handoff transition retains both torque signs at μ=0; (3) verify gear-tooth, pin, and bearing strength plus loaded skew bounds.
+- **Take 90 (packaging):** Relocate the stop cam stack & guides to clear yaw sector 1 at −15° own yaw, clear the draw yoke vs clamshell interference, widen the ~0.001 mm ejector-train gap to ≥0.05 mm, integrate Take 89's overlapping-handoff / sensing provisions, and rerun the full all-stock + own-yaw + registered two-Kin + service-extraction sweeps targeting zero collisions inside Ø60.0 mm.

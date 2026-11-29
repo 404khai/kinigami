@@ -1,0 +1,2804 @@
+{
+  "bridge_rows": [
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "barrel"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve band 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve band 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "V plate"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pilot"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spline 30"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spline 150"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spline 270"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (60, 0)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (60, 1)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cage reset abutment 60"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush spine 60"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush bridge 60"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pilot web 60"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (180, 0)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (180, 1)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cage reset abutment 180"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush spine 180"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush bridge 180"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pilot web 180"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (300, 0)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject bush (300, 1)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cage reset abutment 300"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush spine 300"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bush bridge 300"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pilot web 300"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cross roller CRBT205A"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cross roller front seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cross roller removable rear cap"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cross roller split shim"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "removable nut journal keeper"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "indexed journal hub"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "rotating hollow nut"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut insert rear shoulder"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut service clip 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut clip rear boss 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut service clip 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut clip rear boss 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut service clip 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut clip rear boss 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.19003406467421868,
+      "kind": "fixed stock",
+      "other": "102T teeth"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve 0615/06-1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve wire"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve motor band 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve motor band 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve gearhead axle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve floating torque tube"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve coupling key"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve pinion L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve pinion L415 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve pinion L415 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve pinion L415 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve transfer root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve transfer teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve transfer root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve transfer teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve relay axle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "relay L415 2 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve reduction root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve reduction teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve lock bushing 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve lock bushing 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve lock bushing 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "sleeve lock bushing 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "stop bushing 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "stop bushing 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.4123044641306375,
+      "kind": "fixed stock",
+      "other": "stop bushing 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.1268469401432776,
+      "kind": "fixed stock",
+      "other": "stop bushing 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.11993575049716229,
+      "kind": "co-moving",
+      "other": "stop pilot"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "nut angular scale"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "nut scale pickup 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "nut scale pickup 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.40709142024551764,
+      "kind": "co-moving",
+      "other": "stop depth flag"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "stop depth datum"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "stop flag pickup"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject 0615/06-1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject wire"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject motor band 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject motor band 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject gearhead axle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject floating torque tube"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject coupling key"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject pinion L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject pinion L415 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject pinion L415 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject pinion L415 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train root 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train teeth 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train fixed idler pin"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train idler bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train idler pad 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train idler pad 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh root 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh teeth 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh fixed idler pin"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh idler bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh idler pad 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh idler pad 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject front idle L415"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject front idle L415 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject relay axle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject idle L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject idle L415 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train mount web 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject train mount web 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh mount web 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust mesh mount web 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject M3 screw"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject F3-8M 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject F3-8M 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject F3-8M 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject F3-8M 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust flange"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject aft radial bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject aft radial bush seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust abutment 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject thrust abutment 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "eject nose bronze bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw 0615/06-1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw wire"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw motor band 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw motor band 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw gearhead axle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw floating torque tube"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw coupling key"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw pinion L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw pinion L415 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw pinion L415 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw pinion L415 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw train teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw train root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw train teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw M3 screw"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw rear L730"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw rear L730 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw F3-8M 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw F3-8M 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw F3-8M 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw F3-8M 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw thrust flange"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw thrust abutment 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw thrust abutment 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw nose L730"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw nose L730 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw runner way 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw runner way 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw input stop 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw input stop 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "sleeve closed cam"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spin cam follower guide 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spin cam follower guide 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "draw closed cam"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "dpin cam follower guide 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "dpin cam follower guide 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw lock bush 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw lock bush 0 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw lock bush 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "draw lock bush 1 seat"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.1294810098176608,
+      "kind": "whole rotation superset",
+      "other": "stop closed cam"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "co-moving",
+      "other": "stop follower"
+    },
+    {
+      "envelope_common_mm3": 0.04317914377702506,
+      "gap_lower_or_capped_mm": 0.0,
+      "kind": "co-moving",
+      "other": "stop slider shoe"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.20314165364228245,
+      "kind": "fixed stock",
+      "other": "stop cam follower guide 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "stop cam follower guide 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.025000000000000355,
+      "kind": "co-moving",
+      "other": "stop thrust collar"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector 0615/06-1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector motor key"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector sun torque sleeve"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector sun tang"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector sun root"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector sun teeth"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector ring teeth"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.20287136139753448,
+      "kind": "fixed stock",
+      "other": "selector ring case"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "selector rear sun bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "selector carrier sun bush"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet pivot 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet bush 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.4234283541878925,
+      "kind": "whole rotation superset",
+      "other": "planet teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound hub 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound root 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound teeth 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet pivot 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet bush 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "planet root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.4234283541878936,
+      "kind": "whole rotation superset",
+      "other": "planet teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound hub 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound root 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "compound teeth 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "cam carrier"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "stop cam drive tube"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "cam spindle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "whole rotation superset",
+      "other": "cam carrier boss"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cam spindle L415 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cam spindle L415 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 3"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 4"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 5"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 6"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 7"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 8"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 9"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 10"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 11"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 12"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 13"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 14"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw main steel knuckle 15"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "knuckle tang"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw motor body"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw pinion"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw pinion shaft"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw motor lower saddle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw motor upper saddle"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "lower yaw motor rail"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "upper yaw motor rail"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell bulk"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 0)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 1)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 2)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 3)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 4)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 5)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 6)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 7)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 8)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (-3.55, 9)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 0)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 1)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 2)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 3)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 4)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 5)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 6)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 7)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 8)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "folded tab (3.55, 9)"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "tab insulator"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "protection board"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "spot joint reserve"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "controller board incl LDO SWD"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "BMD antenna air reserve"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "coupler H-bridge"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "independent cutoff"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "yaw H-bridge"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "parking motor bridge"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "bus connector"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "interface flex reserve"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "fourth H bridge"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "fixed hinge link -1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "fixed hinge link 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell screw lug 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell M2 screw 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell screw lug 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell M2 screw 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell cassette"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "cell lid"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb screw lug 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb M2 screw 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb screw lug 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb M2 screw 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb cassette"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "pcb lid"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "foot 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "foot 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "foot 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "foot 3"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver boss 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front barrel ear 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver screw 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver boss 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front barrel ear 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver screw 1"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver boss 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front barrel ear 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "front receiver screw 2"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "clamshell 0"
+    },
+    {
+      "envelope_common_mm3": 0.0,
+      "gap_lower_or_capped_mm": 0.45,
+      "kind": "fixed stock",
+      "other": "clamshell 1"
+    }
+  ],
+  "internal_witness": {
+    "center": [
+      -16.435312446457218,
+      9.836768242560526,
+      16.75065277746925
+    ],
+    "center_to_mesh_triangles_mm": [
+      0.5666428175032924,
+      0.5293472225307486
+    ],
+    "parts": [
+      "stop closed cam",
+      "yaw 114T sector 1"
+    ],
+    "polyhedron_ball_minus_part_mm3": [
+      0.0,
+      0.0
+    ],
+    "radius_mm": 0.529,
+    "selector_angle": 0.0,
+    "volume_mm3": 4.160222444353177,
+    "yaw": -15.0
+  },
+  "label": "exploratory",
+  "nonworking_check_note": "Full stop stroke is an exact polyhedral translation; independent angular envelope rows may be conservative. Tooth envelopes are not involutes. A separated case says nothing about all other stock.",
+  "sample_yaw_collisions": [
+    [
+      4.450352,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      89.0
+    ],
+    [
+      4.450332,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      117.0
+    ],
+    [
+      4.390839,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      59.0
+    ],
+    [
+      4.213766,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      16.0
+    ],
+    [
+      4.160222,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      0.0
+    ],
+    [
+      3.946783,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      117.0
+    ],
+    [
+      3.946664,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      89.0
+    ],
+    [
+      3.920152,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      146.0
+    ],
+    [
+      3.919365,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      176.0
+    ],
+    [
+      3.879531,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      176.0
+    ],
+    [
+      3.680281,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      -15.0,
+      146.0
+    ],
+    [
+      3.631247,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      0.0
+    ],
+    [
+      3.599081,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      16.0
+    ],
+    [
+      3.598611,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      0.0
+    ],
+    [
+      3.583331,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      16.0
+    ],
+    [
+      3.538161,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      59.0
+    ],
+    [
+      3.530699,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      59.0
+    ],
+    [
+      3.501257,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      89.0
+    ],
+    [
+      3.406699,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      117.0
+    ],
+    [
+      3.404937,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      -15.0,
+      176.0
+    ],
+    [
+      2.876736,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      176.0
+    ],
+    [
+      2.876736,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      146.0
+    ],
+    [
+      2.68438,
+      "stop closed cam",
+      "yaw 114T sector 2",
+      -15.0,
+      146.0
+    ],
+    [
+      2.301993,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      0.0
+    ],
+    [
+      2.20351,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      16.0
+    ],
+    [
+      1.813209,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      89.0
+    ],
+    [
+      1.813209,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      59.0
+    ],
+    [
+      1.640602,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      176.0
+    ],
+    [
+      1.640602,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      146.0
+    ],
+    [
+      1.475627,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      117.0
+    ],
+    [
+      1.415079,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      0.0
+    ],
+    [
+      1.226175,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      176.0
+    ],
+    [
+      1.226175,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      146.0
+    ],
+    [
+      1.226159,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      117.0
+    ],
+    [
+      1.109285,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      0.0
+    ],
+    [
+      1.096279,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      16.0
+    ],
+    [
+      0.904454,
+      "stop closed cam",
+      "yaw 114T sector 3",
+      -15.0,
+      117.0
+    ],
+    [
+      0.79391,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      16.0
+    ],
+    [
+      0.671844,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      59.0
+    ],
+    [
+      0.625498,
+      "stop closed cam",
+      "yaw 114T sector 0",
+      0.0,
+      89.0
+    ],
+    [
+      0.46083,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      59.0
+    ],
+    [
+      0.441121,
+      "stop closed cam",
+      "yaw 114T sector 4",
+      -15.0,
+      89.0
+    ],
+    [
+      0.205569,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      176.0
+    ],
+    [
+      0.205569,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      146.0
+    ],
+    [
+      0.205558,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      0.0
+    ],
+    [
+      0.205554,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      117.0
+    ],
+    [
+      0.168257,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      89.0
+    ],
+    [
+      0.162274,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      16.0
+    ],
+    [
+      0.147568,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      146.0
+    ],
+    [
+      0.140009,
+      "stop closed cam",
+      "yaw 114T sector 1",
+      0.0,
+      59.0
+    ],
+    [
+      0.136637,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      16.0
+    ],
+    [
+      0.122909,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      176.0
+    ],
+    [
+      0.122909,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      0.0
+    ],
+    [
+      0.118874,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      117.0
+    ],
+    [
+      0.118874,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      89.0
+    ],
+    [
+      0.118874,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      59.0
+    ],
+    [
+      0.114143,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      176.0
+    ],
+    [
+      0.114143,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      0.0
+    ],
+    [
+      0.098388,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      16.0
+    ],
+    [
+      0.097108,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      176.0
+    ],
+    [
+      0.097108,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      0.0
+    ],
+    [
+      0.088252,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      146.0
+    ],
+    [
+      0.088035,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      16.0
+    ],
+    [
+      0.086147,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      -15.0,
+      146.0
+    ],
+    [
+      0.084545,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      146.0
+    ],
+    [
+      0.077322,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      117.0
+    ],
+    [
+      0.077322,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      89.0
+    ],
+    [
+      0.077322,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      59.0
+    ],
+    [
+      0.076544,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      117.0
+    ],
+    [
+      0.076544,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      89.0
+    ],
+    [
+      0.076544,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      59.0
+    ],
+    [
+      0.074955,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      117.0
+    ],
+    [
+      0.074955,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      89.0
+    ],
+    [
+      0.074955,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      -15.0,
+      59.0
+    ],
+    [
+      0.071599,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      117.0
+    ],
+    [
+      0.071599,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      89.0
+    ],
+    [
+      0.071599,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      59.0
+    ],
+    [
+      0.067772,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      117.0
+    ],
+    [
+      0.067772,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      89.0
+    ],
+    [
+      0.067772,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      59.0
+    ],
+    [
+      0.065301,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      16.0
+    ],
+    [
+      0.059062,
+      "stop return fork",
+      "yaw 114T sector 3",
+      -15.0,
+      176.0
+    ],
+    [
+      0.059062,
+      "stop return fork",
+      "yaw 114T sector 3",
+      -15.0,
+      0.0
+    ],
+    [
+      0.058924,
+      "stop return fork",
+      "yaw 114T sector 0",
+      0.0,
+      146.0
+    ],
+    [
+      0.058066,
+      "stop return fork",
+      "yaw 114T sector 1",
+      0.0,
+      117.0
+    ],
+    [
+      0.058066,
+      "stop return fork",
+      "yaw 114T sector 1",
+      0.0,
+      89.0
+    ],
+    [
+      0.058066,
+      "stop return fork",
+      "yaw 114T sector 1",
+      0.0,
+      59.0
+    ],
+    [
+      0.057121,
+      "stop return fork",
+      "yaw 114T sector 4",
+      -15.0,
+      146.0
+    ],
+    [
+      0.056971,
+      "stop return fork",
+      "yaw 114T sector 3",
+      -15.0,
+      16.0
+    ],
+    [
+      0.056399,
+      "stop return fork",
+      "yaw 114T sector 5",
+      -15.0,
+      117.0
+    ],
+    [
+      0.056399,
+      "stop return fork",
+      "yaw 114T sector 5",
+      -15.0,
+      89.0
+    ],
+    [
+      0.056399,
+      "stop return fork",
+      "yaw 114T sector 5",
+      -15.0,
+      59.0
+    ],
+    [
+      0.05409,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      176.0
+    ],
+    [
+      0.05409,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      146.0
+    ],
+    [
+      0.054086,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      0.0
+    ],
+    [
+      0.054079,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      89.0
+    ],
+    [
+      0.054063,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      117.0
+    ],
+    [
+      0.05405,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      176.0
+    ],
+    [
+      0.05405,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      0.0,
+      0.0
+    ],
+    [
+      0.053375,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      16.0
+    ],
+    [
+      0.052944,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      16.0
+    ],
+    [
+      0.052881,
+      "stop closed cam",
+      "yaw 114T sector 5",
+      -15.0,
+      59.0
+    ],
+    [
+      0.052424,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      0.0,
+      117.0
+    ],
+    [
+      0.052424,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      0.0,
+      89.0
+    ],
+    [
+      0.052424,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      0.0,
+      59.0
+    ],
+    [
+      0.050681,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      146.0
+    ],
+    [
+      0.042715,
+      "stop slider shoe",
+      "yaw 114T sector 6",
+      -15.0,
+      117.0
+    ],
+    [
+      0.042715,
+      "stop slider shoe",
+      "yaw 114T sector 6",
+      -15.0,
+      89.0
+    ],
+    [
+      0.042715,
+      "stop slider shoe",
+      "yaw 114T sector 6",
+      -15.0,
+      59.0
+    ],
+    [
+      0.042072,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      176.0
+    ],
+    [
+      0.042072,
+      "stop slider shoe",
+      "yaw 114T sector 4",
+      -15.0,
+      0.0
+    ],
+    [
+      0.039921,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      146.0
+    ],
+    [
+      0.025747,
+      "stop return fork",
+      "yaw 114T sector 0",
+      0.0,
+      16.0
+    ],
+    [
+      0.024181,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      146.0
+    ],
+    [
+      0.018181,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      16.0
+    ],
+    [
+      0.007798,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      0.0,
+      117.0
+    ],
+    [
+      0.007798,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      0.0,
+      89.0
+    ],
+    [
+      0.007798,
+      "stop slider shoe",
+      "yaw 114T sector 3",
+      0.0,
+      59.0
+    ],
+    [
+      0.005934,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      16.0
+    ],
+    [
+      0.005802,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      176.0
+    ],
+    [
+      0.005802,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      0.0,
+      0.0
+    ],
+    [
+      0.004809,
+      "stop slider shoe",
+      "yaw 114T sector 2",
+      0.0,
+      146.0
+    ],
+    [
+      0.002734,
+      "stop return fork",
+      "yaw 114T sector 0",
+      0.0,
+      176.0
+    ],
+    [
+      0.002734,
+      "stop return fork",
+      "yaw 114T sector 0",
+      0.0,
+      0.0
+    ],
+    [
+      0.002696,
+      "stop return fork",
+      "yaw 114T sector 4",
+      -15.0,
+      117.0
+    ],
+    [
+      0.002696,
+      "stop return fork",
+      "yaw 114T sector 4",
+      -15.0,
+      89.0
+    ],
+    [
+      0.002696,
+      "stop return fork",
+      "yaw 114T sector 4",
+      -15.0,
+      59.0
+    ],
+    [
+      0.002124,
+      "stop return fork",
+      "yaw 114T sector 4",
+      -15.0,
+      16.0
+    ],
+    [
+      0.001974,
+      "stop return fork",
+      "yaw 114T sector 3",
+      -15.0,
+      146.0
+    ],
+    [
+      0.001029,
+      "stop return fork",
+      "yaw 114T sector 2",
+      0.0,
+      117.0
+    ],
+    [
+      0.001029,
+      "stop return fork",
+      "yaw 114T sector 2",
+      0.0,
+      89.0
+    ],
+    [
+      0.001029,
+      "stop return fork",
+      "yaw 114T sector 2",
+      0.0,
+      59.0
+    ],
+    [
+      0.000674,
+      "stop slider shoe",
+      "yaw 114T sector 7",
+      -15.0,
+      117.0
+    ],
+    [
+      0.000674,
+      "stop slider shoe",
+      "yaw 114T sector 7",
+      -15.0,
+      89.0
+    ],
+    [
+      0.000674,
+      "stop slider shoe",
+      "yaw 114T sector 7",
+      -15.0,
+      59.0
+    ],
+    [
+      0.000588,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      -15.0,
+      176.0
+    ],
+    [
+      0.000588,
+      "stop slider shoe",
+      "yaw 114T sector 0",
+      -15.0,
+      0.0
+    ],
+    [
+      0.000171,
+      "stop return fork",
+      "yaw 114T sector 1",
+      0.0,
+      146.0
+    ],
+    [
+      5.8e-05,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      117.0
+    ],
+    [
+      5.8e-05,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      89.0
+    ],
+    [
+      5.8e-05,
+      "stop slider shoe",
+      "yaw 114T sector 1",
+      -15.0,
+      59.0
+    ],
+    [
+      3.3e-05,
+      "stop return fork",
+      "yaw 114T sector 2",
+      -15.0,
+      176.0
+    ],
+    [
+      3.3e-05,
+      "stop return fork",
+      "yaw 114T sector 2",
+      -15.0,
+      0.0
+    ],
+    [
+      1.3e-05,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      176.0
+    ],
+    [
+      1.3e-05,
+      "stop slider shoe",
+      "yaw 114T sector 5",
+      -15.0,
+      0.0
+    ]
+  ]
+}

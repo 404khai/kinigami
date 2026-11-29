@@ -1,0 +1,8 @@
+
+### Take 87 — dry drive margins and loaded pilot departure (exploratory)
+
+- Fresh Graft `dry-release-bounds`, base `ab72f560a8d09d870c3138a841f101d62f2c5581`; companion Take 88. [Mechanics study](docs/studies/cand-d-dry-release/README.md).
+- **Selector:** dry µ=.23, 12.942 N dormant, .245 mm pressure eccentricity and 7.5:1 compound give **13.474 / 13.299 N·mm** full-two-mesh gearhead comparison. With even the spindle journals charged at dry .23: **17.714 / 17.491 N·mm** by carrier-relative power. R3.850 annulus tip removes negative base-tangent interference; root form/strength unqualified. The rerouted bridge clears the case, but a separate yaw-sector/stop-cam stock overlap prevents an installed rating.
+- **Ejector:** M3×.35 and 18→27→51 / 18→24→48 spur train (68/9, four .84 meshes) with aft L415 moved .20 mm needs **18.571 N·mm** at 35 N screw thrust and dry R3.125 thrust collar. The .78 mm shift is a rejected packaging trial. No stall or rated force is inferred.
+- **Actual release:** 20 N at the ring balances centered −20 N axial compression. A level head shifted .524 mm on departure touches the pilot. In an admissible table wrench, 27.245 N at the annulus is feasible; any axial-slide solution needs ≥25.876 N at the ring. Projected guide equilibrium requires **≥41.692 N** at a laterally floating screw, or ≥35.122 N with up to 8 N side reaction. An actual threaded nut can carry side force/moment; that alters the guides and screws, not a verified escape.
+- **G6:** flange q and fully seated/clear pin witnesses, torque carry on loss of power, loaded skew/strength, pre-alignment, physical separation, assembly/service and independent review remain necessary. Packaging success alone cannot justify promotion. No change to Ø60, Q85/Q100, Gate or R10.

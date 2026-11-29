@@ -1,0 +1,31 @@
+{
+  "label": "exploratory",
+  "support_knots_mm": {
+    "-6.761": 5.208987390051824,
+    "-5.6": 5.221557419837189,
+    "0.7": 4.344766883788776,
+    "0.73": 4.348942076817578
+  },
+  "support_max_mm": 5.221557419837189,
+  "min_cheek_or_arm_gap": 0.028442580162811204,
+  "after_roll_shift_form": 0.006414066622647829,
+  "allowable_total_form_roll_shift": 0.028442580162811204,
+  "lower_ligament_mm": {
+    "2.9": -0.054999338580351775,
+    "3.04": 0.06247460978446728,
+    "3.1": 0.11282058765510428,
+    "3.2": 0.11499999999999932,
+    "3.28": 0.11499999999999932
+  },
+  "min_abs_t_for_untrimmed_floor": 3.1025973224917727,
+  "aft_taper_shoulder_axial_keepout": 0.033094683014341264,
+  "rear_centerline_plane_margin": 0.6020455616527012,
+  "other_parts_unchecked": [
+    "roller",
+    "pilot",
+    "V seats",
+    "eject ring/guest flange",
+    "neighbor body"
+  ],
+  "plate_front_to_x_swept_min": 0.8038037355836991
+}
