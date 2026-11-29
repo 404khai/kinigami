@@ -1,0 +1,88 @@
+{
+  "active": [
+    [
+      "clamshell 0",
+      [
+        -41.54439654341054,
+        -6.7972651668882405,
+        -20.574396543410543
+      ]
+    ],
+    [
+      "clamshell 0",
+      [
+        -38.72767815692643,
+        -6.778854715219403,
+        23.054856217833272
+      ]
+    ],
+    [
+      "clamshell 0",
+      [
+        -3.2123218430735676,
+        -6.778854715219403,
+        23.054856217833272
+      ]
+    ],
+    [
+      "clamshell 1",
+      [
+        -10.57713503010348,
+        21.471772497063725,
+        -17.973679354660323
+      ]
+    ]
+  ],
+  "barycentric_weights": [
+    0.3030097229380117,
+    0.12325093994912577,
+    0.3340338986726038,
+    0.23970543844025877
+  ],
+  "center": [
+    -20.96999999999997,
+    -0.012604278946140364,
+    5.318689940584396e-06
+  ],
+  "label": "exploratory",
+  "nominal_upper_diameter": 59.87586580263345,
+  "note": "Common sphere, all listed stock and air reservations; conservative orthogonal translation endpoints. Lower via weighted squared distance of simultaneously installed material vertices at zero yaw. Curved-surface debit conditional, no build tolerances.",
+  "radius": 29.877138893693974,
+  "simultaneous_lower_diameter": 59.754277787387906,
+  "simultaneous_support": [
+    [
+      "clamshell 0",
+      [
+        -41.54439654341054,
+        -6.7972651668882405,
+        -20.574396543410543
+      ]
+    ],
+    [
+      "clamshell 0",
+      [
+        -38.72767815692643,
+        -6.778854715219403,
+        23.054856217833272
+      ]
+    ],
+    [
+      "clamshell 0",
+      [
+        -3.2123218430735676,
+        -6.778854715219403,
+        23.054856217833272
+      ]
+    ],
+    [
+      "clamshell 1",
+      [
+        -10.57713503010348,
+        21.471772497063725,
+        -17.973679354660323
+      ]
+    ]
+  ],
+  "trial_surface_debit": 0.06,
+  "yaw_sagitta": 0.0007940076227499263
+}

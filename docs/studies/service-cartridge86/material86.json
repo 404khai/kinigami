@@ -1,0 +1,24 @@
+{
+  "bridge_fraction": 0.15625,
+  "bridge_segment": 3,
+  "common_sphere_radius_mm": 0.175,
+  "csg_ball_minus_each_part_mm3": [
+    0.0,
+    0.0
+  ],
+  "label": "exploratory",
+  "method": "Point on strut swept centerline; convex hull of endpoint meshes contains that line inflated by inscribed sphere of the endpoint polyhedra. Ring: point radius above hole circumradius and below outer polygon apothem, axially between case end faces. Collar cut separately excluded.",
+  "minimum_material_inset_mm": 0.1759615315262799,
+  "parts": [
+    "stop return fork",
+    "selector ring case"
+  ],
+  "phase": "LOCK transfer",
+  "polygon_overlap_mm3": 0.5700478608309726,
+  "selector_deg": 16,
+  "world_center_mm": [
+    -14.543675890308037,
+    6.5078125,
+    14.0734375
+  ]
+}

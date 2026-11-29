@@ -646,3 +646,25 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
 
 - **Take 85 (mechanics):** Sequenced torque-unload handoff (M18 ring-nut back-drives against a fixed hard-stop before dog withdrawal so dog flank normal drops to zero, plus bounded residual-load verification), larger sleeve toe transition radius + adopted head flats (verifying <1.0 GPa aligned and cheek clearance through 8°), and skewed-assembly trunnion/sleeve clearance bounds.
 - **Take 86 (packaging):** Relocate/clearance-route the ejector screw to eliminate the +15° own-yaw tail-flange collision (R0.610), integrate Take 85's sequenced torque-unload hard-stop and dog withdrawal within ≤25 N·mm continuous motor rating, clear the PCB lid vs foot and make the ring-nut bearing seat serviceable, while preserving Ø≤60.0 mm and registered two-Kin clearance.
+
+### Take 85 — sequenced pilot-stop dog handoff, R3 crowned toe, head flats, and skewed trunnion bounds (exploratory)
+
+- **Graft:** `sequenced-handoff` (from `412c49c`). Archive: `docs/studies/cand-d-sequenced-handoff/` (9/9 JSON outputs reproduced byte-for-byte; 32/32 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; closes aligned toe stress, skewed trunnion clearances, and M18 handoff torque, but direct-drive dry selector torque remains uncertified.**
+  - **Sequenced pilot-stop dog handoff:** A seated pilot gives **≥0.03186 mm** primary-dog clearance for either residual-torque sign. Main M18 gearhead demand is **17.75 / 22.18 / 18.15 N·mm** (service / table / fault; 23.04 N·mm at 45 N) — all under 25 N·mm continuous. A 0.420° shortfall can still leave the dog clear, though actual nut registration (not motor angle) must establish that. Seated dog holds both signs at μ=0; no passive hold once both pins leave.
+  - **Selector torque:** Direct-drive dry upper bound is **50.54 N·mm** (2 N combined dormant load) to **65.19 N·mm** (12.94 N), not certifying a 25 N·mm direct drive; at verified guide μ≤0.10 those drop to 9.05 / 23.70 N·mm.
+  - **Crowned R3 toe & six head flats:** At 54.43 N, aligned toe stress drops to **0.872 GPa** (sub-1 GPa; 2.59 GPa at 0.25° tilt). Six flats + taper + cheek relief give **≥0.00641 mm** local clearance through 8° in every direction under stated tolerances (does not by itself guarantee ejection).
+  - **Skewed trunnion clearances:** All **50/50** pair/phase bounds clear within specified tolerances, including 0.080° journal/sleeve skew and ±0.045 mm endplay.
+
+### Take 86 — shortened ejector, sequenced-stop cartridge, and service-access audit (exploratory)
+
+- **Graft:** `unload-cartridge` (from `412c49c`). Archive: `docs/studies/service-cartridge86/` (16/16 JSON outputs reproduced byte-for-byte in clean directory; 70/70 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; reject this installation.**
+  - **What improved over Take 84:** Covered Kin fits nominal **Ø59.876 mm**; own tail flange clears relocated ejector screw by **≥0.268 mm** through ±15° yaw; crosshead clears yaw shaft by **≥1.94 mm**; registered two-Kin ±15°×±15° + ejection sweep has no unintended inter-Kin overlap; **PCB lid clears all four feet** across its full 12 mm withdrawal.
+  - **Remaining blockers:** (1) Fixed 5:1 selector ring case and moving stop bridge overlap (R0.175 mm common sphere at 16°). (2) Conditional high-dormant primary/pilot selector demand (24.74 / 24.32 N·mm) slightly exceeds optimistic rated 23.96 N·mm gearhead output, and the revised ejector gear ratio needs **57.60 N·mm** in the dry 35 N comparison. (3) Removing the journal keeper frees the captive nut from the isolated bearing seat, **not** from the assembled Kin.
+  - No Gate 1 evaluation, declaration edit, or candidate promotion.
+
+### Next assigned workstreams (Takes 87–88, exploratory)
+
+- **Take 87 (mechanics):** Increase selector reduction/mechanical advantage so dry high-dormant primary/pilot torque drops strictly below **18 N·mm** (≥25% margin under 23.96 N·mm rated output), specify the exact ejector gear/leadscrew ratio keeping the dry 35 N comparison strictly below **23.96 N·mm**, and audit remaining G6 retention/release prerequisites (nut registration sensing, transition hold, tilt tolerance).
+- **Take 88 (packaging):** Clear the R0.175 mm stop-bridge vs fixed selector reducer case overlap with positive margin across full stroke, package the upgraded ejector gear/fine-pitch leadscrew strictly under 23.96 N·mm continuous in the dry 35 N case, and give the captive M18 ring-nut a verified extraction path out of the assembled Kin while preserving Ø≤60.0 mm, ≥0.268 mm own-flange clearance, ≥1.94 mm crosshead clearance, PCB-lid withdrawal, and registered two-Kin clearance.
