@@ -111,3 +111,4 @@ Append-only record of Kinigami's engineering decisions (Q39).
 | Q98 | [Study disposition: do not freeze the captive-screw jaw layout](Q098-cand-d-internal-screw-study.md) (agent decision under owner delegation) | accepted |
 | Q99 | [Separate the six retention coordinates in cand-d v7](Q099-cand-d-six-coordinate-shutter.md) (agent decision under owner delegation) | accepted design direction |
 | Q100 | [Gate 1 run 12 disposition (cand-d v7)](Q100-gate1-run12-disposition.md) (agent decision under owner delegation) | accepted |
+| Q101 | [Adopt centered coaxial tri-roller coupler with positive deadbolt and actual-mass drive sizing in cand-d v8](Q101-cand-d-v8-coaxial-tri-roller.md) (agent decision under owner delegation) | accepted design direction |
