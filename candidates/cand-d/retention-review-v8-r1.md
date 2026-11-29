@@ -1,0 +1,84 @@
+candidate_id: cand-d
+candidate_version: 8
+author: Devin (engineering lead, cand-d v8 author under Q101 delegation)
+reviewer: Devin (independent session 4d5d3e9e19f845549a18bba52513c484; no cand-d authorship)
+outcome: fail
+
+# Independent retention and pre-alignment review — v8, r1
+
+**Decision: fail, Gate 1 protocol §8 check 6.** Although `declaration.json` passes the automated §8 checks 1–5 on its declared fields, neither unpowered passive retention at `μ = 0` nor bounded independent release under the actual `137.57 g` load is physically justified by the frozen geometry and archived studies. Specifically: (1) Take 93/94's crosshead deadbolt lug is `7.547 mm` axially and >6 mm radially separated from the rotary catch and never engages it, while its `-0.90 mm` unlock pre-stroke collides with the bronze bush after `0.090 mm` (`3.756 mm³`) and pilot webs (`0.138 mm³`), leaving Take 91/92's unpowered catch-coasting defect open; (2) Take 95/96's 128-corner 6D post-pilot escape relies on an unphysical ballistic ejector launch (`120.46 m/s²`, `419.4 mm/s`, requiring `718,909 RPM` at the 10:1 gearhead output) and assumes a `30–45°` rear pin taper whereas `head92.py` has an `8.53°` taper that resists exit at `μ = 0.23`; (3) the revised `10:1` ejector, `15:1` selector, and `2×` sleeve trains are unpackaged in 3D inside `Ø59.9896 mm`, omit added mesh losses, and mis-scale the ejector from `7.5556` instead of Take 91's `7.87037`; and (4) Station 1 Variant A's `299.22 MPa` `div=3` contact-pressure lower bound exceeds the bronze mating rib's `221 MPa` yield (`1.35×`), while Variant B (`hx = 1.10 mm`) has no 3D packaging check.
+
+**Frozen input:** commit `e4e13570f186db3600121426917cb1aff3944bbe` (`feat/cand-d-coupler-first`); declaration SHA-256 `376c924d3552e98d4cc73fc4881b6448730f6ddb6f5cf22775d1ec2c36e7235d`; registered `criteria/gates/gate1-v1.json` SHA-256 `ffe135329340ca7d3f630a1f14c0dd91616d8ab91e64f0985585eeabb532ddbf`. The author in the header matches `declaration.json`; I had no authorship in `cand-d`, its scripts, or Takes 80–97. Label: `exploratory`; an independent paper review, not a gate run or hardware test.
+
+## Scope and consistency
+
+Read `AGENTS.md`, `docs/validation/gate1-v1-protocol.md` (§8), `criteria/gates/gate1-v1.json`, `Q036`, `Q085`, `Q100`, `Q101`, `candidates/cand-d/declaration.json`, `candidates/cand-d/dossier-v8.md`, `candidates/cand-d/retention-review-v7-r1.md`, and the archived study reports, JSON outputs, and Python source scripts for Takes 91–97 (`cand-d-captured-cartridge`, `captured-transfer92`, `cand-d-mortise-detent`, `captured-transfer94`, `cand-d-postpilot-escape`, `cand-d-actual-mass-closure`, `cand-d-full-drive-power`). Incorporated and independently verified from source geometry the 3D packaging audit from session `25f599250d1141f7a2e9cdd1666469fb`.
+
+**Automated §8 checks 1–5:** `requires_power_to_hold` is `false`; `bounded_independent_release` is `true` with nonempty `means`; `retention.mechanism` and `alignment[0].justification` are nonempty; all 12 `retention.component_ids` and all 3 `alignment[0].component_ids` resolve among the 16 declared components; no magnetism is declared (`geometric_interlock` and `geometric_guide`). Mass sums exactly to `137,569 mg` (`W = 1.3491 N`); simultaneous peak power is `14,250 mW <= 26,640 mW` (`1.869×`).
+
+**Declaration-to-study discrepancies (non-G6 scope notes):**
+- `declaration.json` summary quotes `Ø59.56 mm` for the declaration envelope, whereas the declared `kin-envelope` box `[19000, 16200, 16200] µm` has diagonal `59.527473 mm` (matching `dossier-v8.md`'s `59.527 mm`).
+- All 11 `derived`-mass components in `declaration.json` set `volume_m3` equal to their packaging proxy box volume and back-calculate effective densities that contradict their cited material datasheets (e.g., `barrel-7075` `6,325 kg/m³` and `rear-frame-7075` `983 kg/m³` vs `2,810 kg/m³` 7075-T6; `front-insert-ring-17-4ph` `2,661 kg/m³` and `tail-tri-flat-pin` `2,185 kg/m³` vs `7,810 kg/m³` 17-4PH). The declaration boxes are therefore non-overlapping packaging proxies, not the 3D coupler geometry audited in Takes 91–96.
+- `declaration.json` quotes `0.488 MPa` for the front insert ring's outer 7075 interface pressure — the unscaled `70 g` value from Take 93 (`mortise93.json`), rather than the `137.57 g` scaled value (`0.959 MPa`). It also cites both Station 1 Variant A (`299.22 MPa`) and Variant B (`97.48 MPa`) without committing to one geometry.
+
+## Independent recomputation
+
+Lengths in mm, forces in N, moments/torques in N·mm, stresses/pressures in MPa.
+
+| Quantity | Independent check | Finding |
+|---|---:|---|
+| Crosshead (`head92.py:118–120`) vs rotary catch (`interlock92.py:28–61`) at PARK | Crosshead `x ∈ [-26.24, -24.46]`, `r ≤ 6.48`; catch `x ∈ [-16.913, -15.942]`, `r ≈ 13.5–14.5` | **7.547 mm axial gap** and >6 mm radial separation. `verify94.py`'s lug at `x ∈ [-25.66, -24.46], y ∈ [6.48, 7.28]` never engages the catch. |
+| `-0.90 mm` unlock pre-stroke clearance (`head92.py:103,113,119`; `eject87.py:14`) | Crosshead aft face `-26.24` vs `eject nose bronze bush` front `-26.33` (`0.090 mm` gap); `annular ejector` `-0.85` vs `pilot web` `-1.17` (`0.32 mm` gap) | Blocked after **`0.090 mm`** (`3.756 mm³` bronze bush overlap; `0.138 mm³` pilot web overlap per 3D audit). `verify94.py` moved only the isolated lug box. |
+| Deadbolt lug radius & proof load (`detent93.py:12` vs `verify94.py:68`) | `75 / 9.50 = 7.89 N` (assumed) vs `75 / 6.88 = 10.90 N` (at `y ∈ [6.48, 7.28]`) | `detent93.py`'s `r_lug = 9.50 mm` matches neither the crosshead (`6.48–7.28 mm`) nor the rotary catch (`~13.5 mm`). |
+| Ejector gear ratio scaling (`closure96.py:125` vs `bearing91.py:16`, `eject87.py:18`) | Take 91 `50T` ratio `(51/18)(50/18) = 7.87037` vs `7.5556` (`48T`) used in `closure96.py` | True-ratio `10:1` torque is **`22.983 N·mm`** (not `22.064`). With one added `η = 0.84` stage: **`27.361 N·mm > 23.96 N·mm`** (fail). |
+| 6D escape ballistic kinematics (`closure96.py:153–176`) | `m = 0.13757 kg`, `F_ring = 36.571 N`, `Fx = -20.0 N` over `0.73 mm` (`6.77 → 7.50`) | `a_x = 120.46 m/s²` (`12.3 g`), `t = 3.48 ms`, `v_x = 419.4 mm/s` → requires **`71,891 RPM` screw / `718,909 RPM` 10:1 gearhead output**. Unphysical. |
+| Lateral wrench vs ring friction at `137.57 g` | `Fy = 33.73 N`, `Fz = 53.96 N`, `|F_lat| = 63.64 N`; `μ·F_ring = 8.41 N` (`μ = 0.23`) | **`55.23 N` net lateral deficit** at `μ = 0.23` (`63.64 N` at `μ = 0`). Unresolved under realistic quasi-static leadscrew speed. |
+| Actual `head92.py` rear pin taper (`head92.py:138–141`) | Trim normal `[0.15, -cos a, -sin a]` → half-angle `atan(0.15) = 8.531°` | Below friction angle `atan(0.23) = 12.953°`: net axial force is **`-0.0791 N/N`** (resists exit), not Take 95's `+0.301..+0.544 N/N` (`30–45°`). |
+| Station 1 mortise at `137.57 g` (`closure96.json`, `head92.py:184`) | Pullout `63.93 N`, tangential `29.11 N`, moment `176.38 N·mm`; Variant A `div=3` `299.22 MPa` | Mating `cage ground station 1` rib is **bronze** (`C95400` min yield `221 MPa`): Variant A lower bound is **`1.35×` above bronze yield**. |
+
+## Power-off passive retention (Q11, CPL-009, Q85)
+
+**Seated load path (Take 91/92/96).** Three radially captured crowned rollers in a 17-4PH H1025 steel cage (`383.25 MPa` rescaled peak at `137.57 g`, `2.61×` H1025 yield; not mesh-converged in an assembled head) are backed by a centered keyed M18 coaxial sleeve (`e = 0`). The sleeve is locked against rotation by dual physical pins (`sleeve index pin` and `stop pilot`) linked by a split transverse key (`transfer primary pill`, `transfer pilot pill`, `transfer spacer`, `transfer keeper`) and guarded by the `transfer rotary catch`.
+
+**Why power-off retention at `μ = 0` fails.** Take 91 (`cand-d-captured-cartridge/README.md` §2) proved that *while the transfer spacer remains captured*, at least one pin retains `≥0.241–0.2785 mm` far-bush engagement and blocks both residual-torque signs at `μ = 0`. However, Take 91 and Take 92 explicitly recorded that this invariant is **not** an unconditional power-off retention proof because the unloaded, unpowered `transfer rotary catch` can rotate negatively (`-90°`), allowing the keeper to lift and the spacer to withdraw without power.
+
+To close that defect without a spring-closed latch, magnet, or SMA (Q85), `cand-d` v8 relies on Take 93/94's zero-slope `0.80 × 1.00 × 1.20 mm` 17-4PH H1025 deadbolt lug on the parked ejector crosshead. That mechanism fails geometric and kinematic verification on three independent grounds:
+
+1. **Zero physical engagement:** At `PARK (dx = 0)`, `eject crosshead` (`x ∈ [-26.24, -24.46] mm`, `r ≤ 6.48 mm`) and `transfer rotary catch` (`x ∈ [-16.913, -15.942] mm`, working lug `x ∈ [-16.540, -16.476] mm`, `r ≈ 13.5–14.5 mm`) are **`7.547 mm` apart axially** and >6 mm apart radially. The archived lug in `verify94.py` (`x ∈ [-25.66, -24.46], y ∈ [6.48, 7.28], z ∈ [-0.50, 0.50]`) floats in open space and does not block the rotary catch.
+2. **Impossible unlock pre-stroke:** `verify94.py` translated only the isolated lug box by `-0.90 mm` and omitted the rest of the rigid `eject` assembly. Moving the crosshead and annular ejector backward by `-0.90 mm` drives the crosshead nut boss (`x = -26.24 mm`) into the `eject nose bronze bush` (`x = -26.33 mm`) after `0.090 mm` (`3.756 mm³` overlap) and drives the `annular ejector` (`x = -0.85 mm`) into the `pilot web` (`x = -1.17 mm`, `0.138 mm³` overlap).
+3. **Inconsistent stress basis:** `detent93.py` evaluated free play (`0.30°`) and stresses at `r_lug = 9.50 mm`, which matches neither body. Even if a redesigned bridge were routed across the `7.547 mm` axial span, it would require a new 3D packaging sweep inside `Ø59.9896 mm` and a valid forward or independent unlock stroke.
+
+With the non-engaging lug excluded, `cand-d` v8 has **no physically working unpowered retention interlock** preventing catch coasting into the withdrawal ramp at `μ = 0`.
+
+**Station 1 frame socket (Take 93/96).** Deepening the Station 1 dovetail into a `7.60 mm` 17-4PH H1025 front insert ring clipped at `r = 10.55 mm` (`0.350 mm` uniform outer steel wall) lowers the `div=3` minimum necessary normal contact pressure at `137.57 g` to `299.22 MPa` (Variant A, `hx = 0.60 mm`) or `97.48 MPa` (Variant B, `hx = 1.10 mm`). However:
+- `cage ground station 1` (`head92.py:184`) is **bronze** (`C95400` min yield `221 MPa`). Comparing `299.22 MPa` only against 17-4PH H1025 (`1000 MPa`) violates Take 91/92's own rule not to apply steel yield to bronze. Variant A's unconverged lower bound exceeds bronze yield by `1.35×`.
+- Variant B (`hx = 1.10 mm`) reduces the lower bound below bronze yield, but `verify94.py` never checked `hx = 1.10 mm` in 3D packaging (only `hx = 0.60 mm`), and `declaration.json` does not commit to Variant B.
+- The `0.350 mm` steel wall has no 3D elastic FEA under `63.93 N` pullout and `176.38 N·mm` overturning moment, and `declaration.json` cites the unscaled `70 g` outer 7075 interface pressure (`0.488 MPa` instead of `0.959 MPa`).
+
+## Bounded independent release under actual 137.57 g load (Q11, CPL-009, Q36)
+
+`declaration.json` sets `bounded_independent_release: true` and claims a four-step head-only release across the full `137.57 g` tabletop wrench box. That claim fails on three independent mechanical grounds:
+
+1. **Ballistic-ejector artifact in 6D post-pilot escape (`postpilot95.py`, `closure96.py`):** Both scripts initialize the guest at `x_guest = 6.77 mm` (already clear of the host pilot plane `x = 0` with zero tilt and zero lateral offset) and integrate free-body motion with `F_ring = 36.57 N` applied as an unconstrained constant thruster up to `x = 7.50 mm`. Even against `Fx = -20.0 N`, this accelerates the `137.57 g` guest at `120.46 m/s²` (`12.3 g`), traversing `0.73 mm` in `3.48 ms` to reach `v_x = 419.4 mm/s`. On an `M3×0.35` leadscrew with `10:1` external reduction, `419.4 mm/s` requires `71,891 RPM` at the screw and `718,909 RPM` at the `0615/06-1` gearhead output. Because the real leadscrew advances quasi-statically (hundreds of milliseconds rather than `3.5 ms`), the `63.64 N` transverse wrench (`Fy = 33.73 N, Fz = 53.96 N`) exceeds `μ·F_ring = 8.41 N` by `55.23 N` (`63.64 N` at `μ = 0`) for orders of magnitude longer than simulated, leaving Take 91's lateral-support deficit unresolved.
+2. **Unmodeled pilot-exit transition and self-resisting actual pin taper:** `closure96.py` omits `x_guest < 6.76 mm`, relying on Take 95's analytic claim of `+0.301` to `+0.544 N/N` outward assist from a `30–45°` rear chamfer. In `head92.py` (lines 138–141), the actual tri-flat pin taper plane normal is `[0.15, -cos a, -sin a]` — a half-angle of `8.531°`, which is *smaller* than the `12.953°` dry friction angle (`μ = 0.23`) and produces `-0.0791 N/N` net axial resistance. Moreover, `postpilot95.json` itself records `r_max = 4.60 mm` constant back to `x = -6.71 mm` (`0.05 mm` from the `-6.76 mm` tail).
+3. **Unpackaged and mis-scaled `137.57 g` drive trains (`closure96.py`, `drives97.py`):**
+   - `closure96.py` scales Take 91's `29.202 N·mm` ejector torque to `10:1` by `7.5556 / 10.0` (`22.064 N·mm`), erroneously using Take 87's `48T` ratio (`7.5556`) instead of Take 91's actual `50T` ratio (`7.87037`). At the true ratio, torque is `22.983 N·mm` *before* any added stage loss; adding one `η = 0.84` mesh raises demand to **`27.361 N·mm > 23.96 N·mm`**.
+   - None of the three upgraded reductions (`2×` sleeve, `15:1` selector, `10:1` ejector) are modeled or packaged in 3D CAD inside `Ø59.9896 mm` (only `0.0104 mm` diameter margin to Q12's `60.000 mm`). `drives97.py` divides scaled `70 g` torques by `2.0` and `15/7.5` with zero efficiency debit, no relay bearing re-check (`51.78 N` in Take 94 was computed for the old `7.87:1` train), and no tooth/web strength check (Take 92 already noted `375 MPa` web stress, `486 MPa` idler pin bending, and `504 MPa` Lewis / `1,816 MPa` Hertz screens at `70 g` before the `1.965×` mass increase).
+   - Step 1 of the declared release sequence (`0.90 mm` ejector pre-stroke) is itself geometrically blocked at `0.090 mm`.
+
+## Pre-alignment (`geometric_guide`)
+
+The sole alignment entry is `geometric_guide` (`barrel-7075`, `steel-cage-17-4ph`, `tail-tri-flat-pin`), using the coaxial chamfered pilot bore (`x ∈ [-2.00, 0.00]` local) and 3-ball / tri-flat kinematic seats against the cage and V-plate. No alignment magnets are declared or assumed (Q36, CPL-005). As a passive geometric principle under controlled quasistatic presentation, the pilot and seats can redirect contact forces without power, and no capture window is claimed or required at Gate 1 (Q85). However, straight/shallow-taper walls cannot draw a mispresented neighbor across a gap, and the justification credits "output-state pickups" (`sensors-harness`) to reject obstructed presentations even though Take 91/92 explicitly left those pickups as uninstrumented allocation reserves with no calibrated fault-discrimination stack.
+
+## Classification and evidence needed for a further version
+
+**Contradictions / failures (blocking G6):**
+- Declared `0.80 × 1.00 × 1.20 mm` crosshead deadbolt lug does not engage the rotary catch (`7.547 mm` axial separation) and its `-0.90 mm` unlock pre-stroke collides with the bronze bush (`0.090 mm`, `3.756 mm³`) and pilot webs (`0.138 mm³`); unpowered catch coasting remains unblocked at `μ = 0`.
+- Bounded `137.57 g` independent release is invalidated by the unphysical ballistic-ejector 6D escape (`~719k RPM`), the `8.53°` self-resisting actual pin taper, unpackaged/zero-loss-scaled drive reductions (`2×` sleeve, `15:1` selector, `10:1` ejector), and the `7.5556` vs `7.87037` ratio error (`27.36 N·mm > 23.96 N·mm` if one `η = 0.84` stage is added).
+- Station 1 Variant A `div=3` contact pressure (`299.22 MPa`) exceeds the bronze mating rib's `221 MPa` yield (`1.35×`), while Variant B (`hx = 1.10 mm`) is unpackaged and uncommitted.
+
+**Required before any v9 re-review:**
+1. A 3D-packaged, physically engaging, Q85-compliant unpowered interlock on the rotary catch (with verified zero-overlap unlock stroke of the full moving assembly and stress check at its actual contact radius).
+2. A speed-limited (realistic leadscrew velocity) 6D release simulation covering the pilot-exit transition (`x_guest ≤ 6.76 mm`) through full separation with the actual pin geometry, or a formal, honest reduction of the declared release operating envelope / mass.
+3. Full 3D CAD packaging inside `≤60.0 mm` of the actual-mass (`137.57 g`) sleeve, selector, and ejector gear trains with true mesh efficiencies, updated relay bearing loads, and `137.57 g` gear/web strength checks.
+4. Explicit commitment to one Station 1 mortise geometry (with 3D packaging check and a bronze-compatible contact pressure bound plus `0.35 mm` steel-wall elastic FEA) and consistent `declaration.json` / `dossier-v8.md` figures.
