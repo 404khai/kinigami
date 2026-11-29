@@ -763,3 +763,11 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
   - **Actual-mass dry ejector drive (`F_ring = 36.57 N`, `F_screw = 67.48 N`):** Raising ejector reduction from `7.56:1` to **`10:1`** brings dry torque from `29.20 N*mm` down to **22.06 N*mm** (`M3x0.35`) / **21.85 N*mm** (`M3x0.25`) — inside the **23.96 N*mm** 0615/06-1 continuous rating.
   - **Actual-mass 6D post-pilot escape (`137.57 g`, `F_ring = 36.57 N`):** **64/64** clean escapes at `mu = 0.00` (`min_gap = 0.1827 mm`) and **64/64** at `mu = 0.23` (`min_gap = 0.2224 mm`), **0 recontacts**.
   - Ready to verify actual-mass selector/yaw drives & prepare the formal Q101 revision decision + `cand-d v8` promotion sequence (run 12 remains the latest official result).
+
+### Take 97 — full actual-mass (137.57 g) drive-ratio & G4 simultaneous peak-power closure (exploratory)
+
+- **Graft:** `take97-full-drive-power-closure` (from `291b477`). Archive: `docs/studies/cand-d-full-drive-power/` (1/1 JSON byte-identical in clean replay via `bash reproduce97.sh`; 4/4 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; closes all four actual-mass (`137.57 g`) drive torque budgets (2x sleeve, 15:1 selector, 10:1 ejector, 11.33:1 yaw) and the G4 simultaneous peak-power budget (`14,250 <= 26,640 mW`, 1.87x margin).**
+  - **Drive ratios at `137.57 g` (`W = 1.3491 N`, vs `23.96 N*mm` 0615/06-1 rating):** Sleeve (2x ratio): `17.44 / 21.80 / 17.83 N*mm` (service/table/fault); Selector (`15:1`): `13.24 / 17.41 / 19.28 N*mm` (rolling/plain/all-mesh); Ejector (`10:1`): `22.06 / 21.85 N*mm`; Yaw (`102:9`): `217.24 N*mm` output vs `51.27 N*mm` 1-unit cantilever lift (`4.24x` margin).
+  - **G4 peak power:** `14,250 mW` all-simultaneous peak vs `26,640 mW` rated continuous discharge (`1S 240 mAh 30C` LiPo, `1.87x` margin).
+  - All major exploratory blockers from Takes 81–97 now have verified quantitative closures at the true `137.57 g` mass inside `Ø59.9896 mm`; ready for the formal Q101 revision decision and `cand-d v8` promotion sequence (run 12 remains the latest official result).
