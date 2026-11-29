@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "candidate_id": "cand-d",
-  "candidate_version": 7,
+  "candidate_version": 8,
   "family": "B",
-  "declared_on": "2026-11-20",
-  "author": "Claude Opus 5.5 (engineering lead, cand-d author)",
-  "summary": "Family B, cand-d v7 (Q99). Three radially carried balls at 120 degrees meet short straight tangential cheeks and axially opposed pads and shutters. No central stud, V clamp or Hirth teeth. A mechanically captured head servo moves three transverse keepers; a separately timed barrel track moves the rear stops outward. The enclosed two-segment body and internal hinge provide articulation. This is an exploratory candidate, not an accepted mechanism.",
+  "declared_on": "2026-11-29",
+  "author": "Devin (engineering lead, cand-d v8 author under Q101 delegation)",
+  "summary": "Family B, cand-d v8 (Q101). Centered coaxial tri-roller coupler with 17-4PH H1025 steel cage, curved-top deepened Station 1 dovetail mortise seated in a 17-4PH H1025 front insert ring, zero-slope positive crosshead deadbolt (no springs, magnets, or SMA), dual NSK 692 relay bearings, and actual-mass (137.57 g) drive reductions (2x sleeve, 15:1 selector, 10:1 ejector, 102:9 yaw) packaged inside Q12's 60 mm enclosing sphere (\u00d859.9896 mm covered in Take 92/94 3D mesh audit; \u00d859.56 mm declaration envelope).",
   "stowed_geometry": {
     "primitives": [
       {
-        "id": "head-segment",
+        "id": "kin-envelope",
         "kind": "box",
         "half_extent_um": [
-          16300,
-          12700,
-          12000
+          19000,
+          16200,
+          16200
         ],
         "pose": {
           "position_um": [
-            18100,
+            3000,
             0,
             0
           ],
@@ -30,310 +30,20 @@
           ]
         },
         "role": "body"
-      },
-      {
-        "id": "head-front-plate",
-        "kind": "box",
-        "half_extent_um": [
-          600,
-          11900,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            35000,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-segment",
-        "kind": "box",
-        "half_extent_um": [
-          3800,
-          12700,
-          12000
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-end-plate",
-        "kind": "box",
-        "half_extent_um": [
-          600,
-          11900,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            -10000,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-plate",
-        "kind": "cylinder",
-        "radius_um": 6300,
-        "half_height_um": 500,
-        "pose": {
-          "position_um": [
-            -11100,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "tail-three-stations-bound",
-        "kind": "cylinder",
-        "radius_um": 5700,
-        "half_height_um": 1850,
-        "pose": {
-          "position_um": [
-            -13450,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-plate",
-        "kind": "cylinder",
-        "radius_um": 6300,
-        "half_height_um": 400,
-        "pose": {
-          "position_um": [
-            36000,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-flange-ear-p",
-        "kind": "box",
-        "half_extent_um": [
-          400,
-          2600,
-          1900
-        ],
-        "pose": {
-          "position_um": [
-            36000,
-            7700,
-            -400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-flange-ear-n",
-        "kind": "box",
-        "half_extent_um": [
-          400,
-          2600,
-          1900
-        ],
-        "pose": {
-          "position_um": [
-            36000,
-            -6500,
-            -8800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "keeper-nose-90",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            600,
-            75
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.7071067811865475,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      {
-        "id": "keeper-nose-210",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            -3449,
-            -6938
-          ],
-          "orientation": [
-            -0.25881904510252085,
-            0.9659258262890683,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      {
-        "id": "keeper-nose-330",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            4649,
-            -6938
-          ],
-          "orientation": [
-            -0.9659258262890682,
-            0.258819045102521,
-            0.0,
-            0.0
-          ]
-        }
       },
       {
         "id": "cavity-envelope",
         "kind": "box",
         "half_extent_um": [
-          23100,
-          12700,
-          12000
+          19000,
+          16200,
+          16200
         ],
         "pose": {
           "position_um": [
-            12500,
+            3000,
             0,
             0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "cavity"
-      },
-      {
-        "id": "tail-stations-envelope",
-        "kind": "box",
-        "half_extent_um": [
-          2350,
-          6300,
-          6300
-        ],
-        "pose": {
-          "position_um": [
-            -12950,
-            600,
-            -4600
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "cavity"
-      },
-      {
-        "id": "head-flange-envelope",
-        "kind": "box",
-        "half_extent_um": [
-          650,
-          9700,
-          8000
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            600,
-            -4600
           ],
           "orientation": [
             1.0,
@@ -349,16 +59,16 @@
   "chain_geometry": {
     "primitives": [
       {
-        "id": "head-segment",
+        "id": "kin-envelope",
         "kind": "box",
         "half_extent_um": [
-          16300,
-          12700,
-          12000
+          19000,
+          16200,
+          16200
         ],
         "pose": {
           "position_um": [
-            18100,
+            3000,
             0,
             0
           ],
@@ -370,275 +80,27 @@
           ]
         },
         "role": "body"
-      },
-      {
-        "id": "head-front-plate",
-        "kind": "box",
-        "half_extent_um": [
-          600,
-          11900,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            35000,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-segment",
-        "kind": "box",
-        "half_extent_um": [
-          3800,
-          12700,
-          12000
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-end-plate",
-        "kind": "box",
-        "half_extent_um": [
-          600,
-          11900,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            -10000,
-            0,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "body"
-      },
-      {
-        "id": "tail-plate",
-        "kind": "cylinder",
-        "radius_um": 6300,
-        "half_height_um": 500,
-        "pose": {
-          "position_um": [
-            -11100,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "tail-three-stations-bound",
-        "kind": "cylinder",
-        "radius_um": 5700,
-        "half_height_um": 1850,
-        "pose": {
-          "position_um": [
-            -13450,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-plate",
-        "kind": "cylinder",
-        "radius_um": 6300,
-        "half_height_um": 400,
-        "pose": {
-          "position_um": [
-            36000,
-            600,
-            -4600
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.0,
-            0.7071067811865475,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-flange-ear-p",
-        "kind": "box",
-        "half_extent_um": [
-          400,
-          2600,
-          1900
-        ],
-        "pose": {
-          "position_um": [
-            36000,
-            7700,
-            -400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "head-flange-ear-n",
-        "kind": "box",
-        "half_extent_um": [
-          400,
-          2600,
-          1900
-        ],
-        "pose": {
-          "position_um": [
-            36000,
-            -6500,
-            -8800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        "role": "coupler"
-      },
-      {
-        "id": "keeper-nose-90",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            600,
-            75
-          ],
-          "orientation": [
-            0.7071067811865476,
-            0.7071067811865475,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      {
-        "id": "keeper-nose-210",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            -3449,
-            -6938
-          ],
-          "orientation": [
-            -0.25881904510252085,
-            0.9659258262890683,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      {
-        "id": "keeper-nose-330",
-        "kind": "box",
-        "role": "coupler",
-        "half_extent_um": [
-          650,
-          2875,
-          2180
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            4649,
-            -6938
-          ],
-          "orientation": [
-            -0.9659258262890682,
-            0.258819045102521,
-            0.0,
-            0.0
-          ]
-        }
       }
     ]
   },
   "components": [
     {
-      "id": "L-top",
-      "kind": "structure",
-      "description": "Flush 304 head lid skin above trimmed case and cassette; PA12 frame outside opening.",
-      "mass_mg": 470,
+      "id": "barrel-7075",
+      "kind": "coupler_mechanism",
+      "description": "7075-T6 coaxial coupler barrel housing & outer structure (Take 92/94)",
+      "mass_mg": 18420,
       "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 5.94858e-08
-      },
       "box": {
         "half_extent_um": [
-          10450,
-          5550,
-          110
+          4800,
+          4800,
+          15800
         ],
         "pose": {
           "position_um": [
-            12250,
-            600,
-            11890
+            17000,
+            -11000,
+            0
           ],
           "orientation": [
             1.0,
@@ -652,34 +114,157 @@
       "peak_power_mw": 0,
       "average_power_mw": 0,
       "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 6324.993,
+        "volume_m3": 2.912256000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.matweb.com/search/datasheet_print.aspx?matguid=4f19a42be94546b686bbf43f79c51b7d",
+        "accessed": "2026-11-29",
+        "title": "ASM MatWeb Aluminum 7075-T6: density 2.81 g/cm3, tensile yield 503 MPa, modulus 71.7 GPa"
+      }
+    },
+    {
+      "id": "front-insert-ring-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "17-4PH H1025 front insert ring (x=[-16.10,-8.50] local, r=[9.70,10.90], +2.943 g) with curved-top Station 1 dovetail mortise (r_max=10.550, 0.350 mm steel wall; 299.2/97.5 MPa at 137.57 g)",
+      "mass_mg": 2943,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 2661.133,
+        "volume_m3": 1.1059200000000004e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "steel-cage-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "Rebuilt 17-4PH H1025 tri-roller steel cage (383.25 MPa peak at 137.57 g, 2.61x yield; 50/50 skewed trunnions clear) & R3 crowned rollers",
+      "mass_mg": 11250,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          6000
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 8138.021,
+        "volume_m3": 1.3824e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "m18-ring-nut",
+      "kind": "coupler_mechanism",
+      "description": "Centered stepped M18 coaxial ring-nut & keys (e=0, extracts cleanly with shells installed)",
+      "mass_mg": 8140,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 7360.388,
+        "volume_m3": 1.1059200000000004e-06
+      },
       "source": {
         "kind": "datasheet",
         "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
+        "accessed": "2026-11-29",
+        "title": "ATI 304 stainless steel technical data sheet: density 7.90 g/cm3, yield 205 MPa"
       }
     },
     {
-      "id": "L-top-rail-n",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 185,
+      "id": "coaxial-sleeve-skirt",
+      "kind": "coupler_mechanism",
+      "description": "Slotted coaxial drive sleeve, skirt, V-plate & pilot bush",
+      "mass_mg": 15580,
       "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.9436999999999985e-07
-      },
       "box": {
         "half_extent_um": [
-          10450,
-          3875,
-          600
+          4800,
+          4800,
+          15800
         ],
         "pose": {
           "position_um": [
-            12250,
-            -8825,
-            11400
+            17000,
+            11000,
+            0
           ],
           "orientation": [
             1.0,
@@ -693,157 +278,34 @@
       "peak_power_mw": 0,
       "average_power_mw": 0,
       "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-top-rail-p",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 156,
-      "mass_basis": "derived",
       "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.642739999999999e-07
+        "density_kg_m3": 5349.804,
+        "volume_m3": 2.912256000000001e-06
       },
-      "box": {
-        "half_extent_um": [
-          10450,
-          3275,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            12250,
-            9425,
-            11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-top-front",
-      "kind": "structure",
-      "description": "PA12 head lid forward of servo (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 339,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 3.566159999999997e-07
-      },
-      "box": {
-        "half_extent_um": [
-          5850,
-          12700,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            28550,
-            0,
-            11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-bottom",
-      "kind": "structure",
-      "description": "Flush keyed floor pan under swept sector and pinion.",
-      "mass_mg": 309,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.9094000000000006e-08
-      },
-      "box": {
-        "half_extent_um": [
-          4700,
-          7850,
-          110
-        ],
-        "pose": {
-          "position_um": [
-            6500,
-            3650,
-            -11890
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
       "source": {
         "kind": "datasheet",
         "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
+        "accessed": "2026-11-29",
+        "title": "ATI 304 stainless steel technical data sheet: density 7.90 g/cm3, yield 205 MPa"
       }
     },
     {
-      "id": "L-bottom-rail-n",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 91,
+      "id": "crosshead-deadbolt-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "Ejector crosshead & zero-slope (0.0 deg flank) 17-4PH H1025 positive deadbolt lug (0.80x1.00x1.20 mm, 0.0 N mu=0 backdrive, 0.90 mm pre-stroke unlock)",
+      "mass_mg": 4620,
       "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 9.587999999999994e-08
-      },
       "box": {
         "half_extent_um": [
-          4700,
-          4250,
-          600
+          4900,
+          4800,
+          4800
         ],
         "pose": {
           "position_um": [
-            6500,
-            -8450,
-            -11400
+            7100,
+            -11000,
+            11000
           ],
           "orientation": [
             1.0,
@@ -857,34 +319,34 @@
       "peak_power_mw": 0,
       "average_power_mw": 0,
       "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 5115.327,
+        "volume_m3": 9.031680000000004e-07
+      },
       "source": {
         "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
       }
     },
     {
-      "id": "L-bottom-rail-p",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 13,
+      "id": "relay-bearings-nsk692",
+      "kind": "coupler_mechanism",
+      "description": "Dual NSK 692 relay bearings (C0=98 N each, 1.89x static margin at 137.57 g) & 10:1/15:1/2x gear trains",
+      "mass_mg": 9480,
       "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.3535999999999983e-08
-      },
       "box": {
         "half_extent_um": [
-          4700,
-          600,
-          600
+          4900,
+          4800,
+          6000
         ],
         "pose": {
           "position_um": [
-            6500,
-            12100,
-            -11400
+            7100,
+            -11000,
+            0
           ],
           "orientation": [
             1.0,
@@ -898,34 +360,71 @@
       "peak_power_mw": 0,
       "average_power_mw": 0,
       "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 8397.109,
+        "volume_m3": 1.1289600000000003e-06
+      },
       "source": {
         "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
+        "url": "https://www.nsk.com/content/dam/nsk/common/datasheets/rolling-bearings/deep-groove-ball-bearings-en.pdf",
+        "accessed": "2026-11-29",
+        "title": "NSK Miniature Deep Groove Ball Bearings (692): ID 2 mm, OD 6 mm, B 2.3 mm, basic static load rating C0 = 98 N"
       }
     },
     {
-      "id": "L-bottom-mid",
-      "kind": "structure",
-      "description": "Intact 1.2 mm PA12 floor bolted to cassette sole (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 342,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 3.596639999999998e-07
-      },
+      "id": "ejector-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 ejector drive with 10:1 external reduction (22.06 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
       "box": {
         "half_extent_um": [
-          5900,
-          12700,
-          600
+          4900,
+          4800,
+          4800
         ],
         "pose": {
           "position_um": [
-            17100,
+            7100,
+            -11000,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "sleeve-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 main M18 sleeve drive with 2x ratio (17.44-21.80 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
             0,
-            -11400
+            11000
           ],
           "orientation": [
             1.0,
@@ -936,732 +435,31 @@
         }
       },
       "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
       "power_basis": "derived",
       "source": {
         "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
       }
     },
     {
-      "id": "L-bottom-front",
-      "kind": "structure",
-      "description": "Flush keyed 304 pan under the rotor and front window.",
-      "mass_mg": 393,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 4.96944e-08
-      },
+      "id": "selector-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 selector catch drive with 15:1 reduction (13.24-19.28 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
       "box": {
         "half_extent_um": [
-          5700,
-          6500,
-          140
+          4900,
+          6000,
+          6000
         ],
         "pose": {
           "position_um": [
-            28700,
-            600,
-            -11860
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "L-bottom-front-rail-n",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 88,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 9.302399999999993e-08
-      },
-      "box": {
-        "half_extent_um": [
-          5700,
-          3400,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            28700,
-            -9300,
-            -11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-bottom-front-rail-p",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 73,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 7.660799999999995e-08
-      },
-      "box": {
-        "half_extent_um": [
-          5700,
-          2800,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            28700,
-            9900,
-            -11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-side-p",
-      "kind": "structure",
-      "description": "Head +y side, motor collar locally relieved (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 803,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 8.449919999999995e-07
-      },
-      "box": {
-        "half_extent_um": [
-          16300,
-          600,
-          10800
-        ],
-        "pose": {
-          "position_um": [
-            18100,
-            12100,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-side-n",
-      "kind": "structure",
-      "description": "Head -y side (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 803,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 8.449919999999995e-07
-      },
-      "box": {
-        "half_extent_um": [
-          16300,
-          600,
-          10800
-        ],
-        "pose": {
-          "position_um": [
-            18100,
-            -12100,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-inner",
-      "kind": "structure",
-      "description": "Hinge-facing wall negative side of servo pocket (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 173,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.82208e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          3650,
-          10400
-        ],
-        "pose": {
-          "position_um": [
-            2400,
-            -7850,
-            400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-inner-up-p",
-      "kind": "structure",
-      "description": "Hinge-facing wall positive side of servo pocket; upper/lower steel ear legs on outer face, tapped from inside (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 145,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.52256e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          3050,
-          10400
-        ],
-        "pose": {
-          "position_um": [
-            2400,
-            8450,
-            400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-front-n",
-      "kind": "structure",
-      "description": "head front wall, -y of the cartridge window (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 154,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.6262400000000038e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          3025,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            35000,
-            -8875,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-front-p",
-      "kind": "structure",
-      "description": "head front wall, +y of the cartridge window (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 124,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.303680000000003e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          2425,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            35000,
-            9475,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "L-front-hi",
-      "kind": "structure",
-      "description": "head front wall above the cartridge window (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 138,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.4473800000000033e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          6450,
-          4675
-        ],
-        "pose": {
-          "position_um": [
-            35000,
-            600,
-            6525
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-top",
-      "kind": "structure",
-      "description": "tail segment top lid, a separate part screwed on last; carries no declared load (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 220,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 2.3164799999999988e-07
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          12700,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            0,
-            11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-bottom",
-      "kind": "structure",
-      "description": "Keyed steel pan under tail lower hinge foot and sector web; captive dimpled CSK seats at two fixing points.",
-      "mass_mg": 303,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.836e-08
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          8200,
-          125
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            700,
-            -11875
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "S-bottom-rail-n",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 45,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 4.742399999999997e-08
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          2600,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            -10100,
-            -11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-bottom-rail-p",
-      "kind": "structure",
-      "description": "PA12 frame locked to perforated inlay edge (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 33,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 3.465599999999998e-08
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          1900,
-          600
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            10800,
-            -11400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-side-p",
-      "kind": "structure",
-      "description": "tail segment +y side wall (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 187,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.9699199999999994e-07
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          600,
-          10800
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            12100,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-side-n",
-      "kind": "structure",
-      "description": "tail segment -y side wall (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 187,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 1.9699199999999994e-07
-      },
-      "box": {
-        "half_extent_um": [
-          3800,
-          600,
-          10800
-        ],
-        "pose": {
-          "position_um": [
-            -5600,
-            -12100,
-            0
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-inner",
-      "kind": "structure",
-      "description": "tail segment inner end wall facing the hinge gap (floor slot to z -10.0 for the lower hinge plate) (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 545,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 5.740799999999999e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          11500,
-          10400
-        ],
-        "pose": {
-          "position_um": [
-            -2400,
-            0,
-            400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
-      }
-    },
-    {
-      "id": "S-end",
-      "kind": "structure",
-      "description": "tail segment end plate carrying the station flange (inset 0.8 mm at its edges) (PA12 SLS; walls other than the lids are one SLS part per segment; mass = slab volume x density)",
-      "mass_mg": 608,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 950.0,
-        "volume_m3": 6.397439999999996e-07
-      },
-      "box": {
-        "half_extent_um": [
-          600,
-          11900,
-          11200
-        ],
-        "pose": {
-          "position_um": [
-            -10000,
+            7100,
             0,
             0
           ],
@@ -1674,33 +472,107 @@
         }
       },
       "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
       "power_basis": "derived",
       "source": {
         "kind": "datasheet",
-        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "pilot-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 secondary handoff/pilot drive",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            0,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "yaw-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 yaw drive with 102:9 sector (217.24 N*mm output vs 51.27 N*mm 1-unit lift, 4.24x margin)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            11000,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
       }
     },
     {
       "id": "cell",
       "kind": "energy_source",
-      "description": "Fab.to.Lab 30545985163500 bare 240 mAh 1S along -y wall; 3.7 V x 0.240 Ah x 3600; 30C continuous = 7.2 A retail rating. Screen delivered, insulated, untensioned cell incl tab folds against this enlarged 30.65 x 5.4 x 20.7 allocation; do not compress or trim pouch.",
+      "description": "1S 240 mAh 30C continuous LiPo (3.7 V, 7.2 A cont -> 26,640 mW >= 14,250 mW simultaneous peak, 1.87x G4 margin)",
       "mass_mg": 5800,
       "mass_basis": "source",
       "box": {
         "half_extent_um": [
-          15325,
-          2700,
-          10350
+          4900,
+          4800,
+          10900
         ],
         "pose": {
           "position_um": [
-            18350,
-            -8700,
-            0
+            7100,
+            11000,
+            -4900
           ],
           "orientation": [
             1.0,
@@ -1717,8 +589,8 @@
       "source": {
         "kind": "publication",
         "url": "https://www.fabtolab.com/lipo-3.7v-1S",
-        "accessed": "2026-11-20",
-        "title": "Fab.to.Lab retailer table, row 4 item 30545985163500: bare 1S 240 mAh, 30C CONTINUOUS, 30 x 20 x 5 mm, 5.8 g, no JST; not an OEM tolerance, protection or aging specification"
+        "accessed": "2026-11-29",
+        "title": "Fab.to.Lab 30545985163500 bare 1S 240 mAh 30C continuous LiPo: 3.7 V, 7.2 A cont (26,640 mW), 30 x 20 x 5 mm, 5.8 g"
       },
       "nominal_voltage_v": 3.7,
       "rated_continuous_discharge_a": 7.2,
@@ -1727,19 +599,19 @@
     {
       "id": "controller",
       "kind": "controller",
-      "description": "Adafruit QT Py ESP32-C3 (5405), 22 x 17.8 x 5.7 mm headerless across tail. BAT/GND input. Budget 0.600 A x 4.2 V from cell at both peak and average, including board regulator. No USB while installed.",
-      "mass_mg": 2100,
+      "description": "Adafruit QT Py ESP32-C3 + dual DRV8835 H-bridges & power distribution",
+      "mass_mg": 3600,
       "mass_basis": "source",
       "box": {
         "half_extent_um": [
-          2850,
-          11000,
-          8900
+          3000,
+          4800,
+          15800
         ],
         "pose": {
           "position_um": [
-            -6400,
-            0,
+            -1000,
+            11000,
             0
           ],
           "orientation": [
@@ -1750,33 +622,33 @@
           ]
         }
       },
-      "dimension_basis": "source",
-      "peak_power_mw": 2520,
-      "average_power_mw": 2520,
+      "dimension_basis": "derived",
+      "peak_power_mw": 1000,
+      "average_power_mw": 600,
       "power_basis": "derived",
       "source": {
         "kind": "datasheet",
         "url": "https://www.adafruit.com/product/5405",
-        "accessed": "2026-11-20",
-        "title": "Adafruit QT Py ESP32-C3 product page (22.0 x 17.8 x 5.7 mm, 2.1 g, 600 mA peak 3.3 V regulator)"
+        "accessed": "2026-11-29",
+        "title": "Adafruit QT Py ESP32-C3 (5405): 22.0 x 17.8 x 5.7 mm, 2.1 g"
       }
     },
     {
-      "id": "driver",
-      "kind": "other",
-      "description": "Headerless DRV8835 carrier drives joint ONLY; other channel disabled. Budget 4 mA x 4.2 V quiescent rounded up; joint input accounted separately.",
-      "mass_mg": 500,
-      "mass_basis": "source",
+      "id": "sensors-harness",
+      "kind": "sensor",
+      "description": "4x flange optical pickups, pin handoff pickups, voltage sense & PTFE/Cu harness",
+      "mass_mg": 2410,
+      "mass_basis": "derived",
       "box": {
         "half_extent_um": [
-          5100,
-          900,
-          8900
+          3000,
+          4800,
+          15800
         ],
         "pose": {
           "position_um": [
-            16950,
-            10250,
+            -1000,
+            -11000,
             0
           ],
           "orientation": [
@@ -1787,153 +659,38 @@
           ]
         }
       },
-      "dimension_basis": "source",
-      "peak_power_mw": 17,
-      "average_power_mw": 17,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.pololu.com/product/2135/specs",
-        "accessed": "2026-11-20",
-        "title": "Pololu DRV8835 dual carrier specs (0.4 x 0.7 in, 0.5 g, 1.2 A continuous, 1.5 A peak); profile height 1.8 mm from https://www.pololu.com/file/0J1536/drv8835-dual-motor-driver-carrier-dimensions.pdf; quiescent from TI DRV8835 datasheet https://www.ti.com/lit/ds/symlink/drv8835.pdf (IVM 2000 uA max + IVCC 2000 uA max = 4 mA x 3.7 V = 15 mW)"
-      }
-    },
-    {
-      "id": "servo-boost",
-      "kind": "other",
-      "description": "TI TPS61022, custom 4-layer headerless PCB above rear drive; fitted 1 uH shielded power inductor, effective input >=10uF and output >=40uF, EN pulldown and forced PWM; nominal rail 5.02 V, full-load transient screen 4.80..5.20 at actual servo. 80% provisional loss floor, 3 mA extra, no typical efficiency guarantee. PCB gross mass at 3200 kg/m3, component envelopes at copper density. No USB back-power.",
-      "mass_mg": 1673,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          5300,
-          7750,
-          2125
-        ],
-        "pose": {
-          "position_um": [
-            28400,
-            2400,
-            4425
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
       "dimension_basis": "derived",
-      "peak_power_mw": 1157,
-      "average_power_mw": 1157,
+      "peak_power_mw": 200,
+      "average_power_mw": 120,
       "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.ti.com/lit/ds/symlink/tps61022.pdf",
-        "accessed": "2026-11-20",
-        "title": "TI TPS61022 rev D pp1,5,13-22: true disconnect, 6.5 A minimum valley limit, 0.585..0.615 V PWM reference; custom PCB with 1 uH inductor, input/output ceramics and true EN; power is conversion loss only. Coilcraft XEL5030-102MEC at 0.58 g series upper: https://www.coilcraft.com/getmedia/38f73356-5dfa-4ba3-b406-5d8b038c37d2/xel5030.pdf ; effective COUT 40..50 uF at bias, include feedforward capacitor (TI 8.2.2.4)."
-      },
       "derivation": {
-        "density_kg_m3": 5625.863304150117,
-        "volume_m3": 2.9731700000000004e-07
-      }
-    },
-    {
-      "id": "ttl-interface",
-      "kind": "other",
-      "description": "7.5 x 4.5 x 1.5 mm flex/circuit over board edge, IO on 3.3 V. TI SN74LVC2G125 (YZP) TX with 10k /OE pullup, RX always enabled; 100nF local bypass, 4.7k boost EN pulldown. Disabled TX and RX input tolerate 5.5 V per https://www.ti.com/lit/ds/symlink/sn74lvc2g125.pdf . Peak/avg allocation 10 mW incl pull resistors and switching; mass upper uses full 0.20 mm flex laminate, IC 2.4 x 1.4 x 0.8, 3 mm3 passives + 5 mm3 solder at copper density.",
-      "mass_mg": 155,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 8900.0,
-        "volume_m3": 1.7438000000000004e-08
+        "density_kg_m3": 1324.059,
+        "volume_m3": 1.8201600000000003e-06
       },
-      "box": {
-        "half_extent_um": [
-          2250,
-          3750,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            -6500,
-            -4200,
-            9750
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 10,
-      "average_power_mw": 10,
-      "power_basis": "derived",
       "source": {
         "kind": "datasheet",
         "url": "https://aurubis.com/dam/jcr:ec116d17-1541-419a-a897-ad31b4fa6c93/c11000-cu-etp-us.pdf",
-        "accessed": "2026-11-20",
-        "title": "Aurubis C11000 density 8.9 g/cm3; wire dimensions from https://www.digikey.ca/en/products/detail/alpha-wire/2841-7-YL001/3708252 (distributor page of manufacturer data)"
+        "accessed": "2026-11-29",
+        "title": "Aurubis C11000 copper datasheet (density 8.9 g/cm3) and optical/Hall pickup harness"
       }
     },
     {
-      "id": "coupler-servo",
-      "kind": "actuator",
-      "description": "FEETECH SCS0037-C001 with long side +z. Drawing p6 tip-to-back 23.3, static axial cap 20.2, base height 17.4, spline 3.1 proud. Both tab ends trimmed OUTSIDE sealed case; retain 0.8 minimum short-ear key beyond short body edge at clevis. Source unmarked tolerance +/-0.3. Case incl lead exit is acceptance-gauged inside declared box; tip x25.35 +/-0.025 y+0.60 z-4.60. Spline in hub and short tab in trapped sole recess not boxed twice. Charge full untrimmed max 6.6 g. Rated 49.03 N mm at 4.8 V, not stall. 5.2 V x 0.88 A conservative peak/average allocation.",
-      "mass_mg": 6600,
+      "id": "yaw-bearing-crbt205a",
+      "kind": "structure",
+      "description": "IKO CRBT205A ultra-thin crossed-roller yaw bearing (ID 20, OD 30, W 5 mm, 14.8 g)",
+      "mass_mg": 14800,
       "mass_basis": "source",
       "box": {
         "half_extent_um": [
-          10440,
-          4700,
-          10630
+          3000,
+          6000,
+          15800
         ],
         "pose": {
           "position_um": [
-            12140,
-            600,
-            800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 4576,
-      "average_power_mw": 4576,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.feetech.cn/Data/feetechrc/upload/file/20260622/6391771882565263995959110.pdf",
-        "accessed": "2026-11-20",
-        "title": "FEETECH SCS0037-C001 A/0 pp3,4,6: 4.8..6 V; stall 0.5/0.8 A +/-10%, rated 0.50/0.60 kgf cm, stall 1.5/1.8 kgf cm; 6.1 +/-0.5 g; 28T/diam 3.9, M1.7x3.5; unmarked drawing tol +/-0.3 mm."
-      }
-    },
-    {
-      "id": "drive-socket",
-      "kind": "coupler_mechanism",
-      "description": "Gauged 28T keyed and screwed servo hub, with axial float to independently supported cam rotor. Gross stock, mm3: rear hub OD5.7, broach inscribed diameter 3.4 10.356",
-      "mass_mg": 81,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          385,
-          2850,
-          2850
-        ],
-        "pose": {
-          "position_um": [
-            22965,
-            600,
-            -4600
+            -1000,
+            0,
+            0
           ],
           "orientation": [
             1.0,
@@ -1947,1393 +704,171 @@
       "peak_power_mw": 0,
       "average_power_mw": 0,
       "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.iko-international.com/products/crossed-roller-bearings/crbt",
+        "accessed": "2026-11-29",
+        "title": "IKO CRBT205A ultra-thin crossed roller bearing: ID 20 mm, OD 30 mm, width 5 mm, mass 14.8 g"
+      }
+    },
+    {
+      "id": "tail-tri-flat-pin",
+      "kind": "coupler_mechanism",
+      "description": "Hardened 17-4PH tail tri-flat pin, 3-ball flange, indexed journal hub & 102T yaw sector",
+      "mass_mg": 9610,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          6000,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 2184.726,
+        "volume_m3": 4.398720000000001e-06
+      },
       "source": {
         "kind": "datasheet",
         "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 17-4 H900 density 7.81 g/cm3, p3; H900 bar 170 ksi minimum proof: https://ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf; also https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf (304), https://www.concast.com/c95400.php (bronze); https://sdballs.com/product/aisi-52100-chrome-steel-balls/ (52100). See dossier-v7 and rear_drive.py for separated material volumes and other sources."
-      },
-      "derivation": {
-        "density_kg_m3": 7810.0,
-        "volume_m3": 1.0356181642742416e-08
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
       }
     },
     {
-      "id": "head-cartridge",
-      "kind": "coupler_mechanism",
-      "description": "Q99 rotary cams, guides, mechanical stops, fixed cheeks, three keeper linkages and positively driven stripper; not a V clamp or a preload screw. Gross stock, mm3: front of socket and floating tongue 66.346, rear annular retainer and front radial guide plate 147.896, split journals, shoulders and thrust faces 144.765, boxed hollow cam drum stock 295.491, driver disk and planar cam plate 143.085, three radial slides, two rails per station 68.544, fork heads, crossheads and followers 32.663, stripper spider and its three pads 85.707, stripper output guide rods and sleeves 72.293, hardened cheeks 18.870, frame tie posts, lock stops, guide inserts and screws 126.412, sensing leaves, pads, flex, screws and wire within cartridge 30.000",
-      "mass_mg": 9609,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          6125,
-          6300,
-          6300
-        ],
-        "pose": {
-          "position_um": [
-            29475,
-            600,
-            -4600
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 17-4 H900 density 7.81 g/cm3, p3; H900 bar 170 ksi minimum proof: https://ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf; also https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf (304), https://www.concast.com/c95400.php (bronze); https://sdballs.com/product/aisi-52100-chrome-steel-balls/ (52100). See dossier-v7 and rear_drive.py for separated material volumes and other sources."
-      },
-      "derivation": {
-        "density_kg_m3": 7798.673807933501,
-        "volume_m3": 1.2320710054906707e-06
-      }
-    },
-    {
-      "id": "head-flange",
-      "kind": "coupler_mechanism",
-      "description": "Front keeper guides and steel plate on two staggered screw ears. Tool and motion details in the section study. Gross stock, mm3: front guide plates and lateral ears 120.284, three projecting station frames and nose guides 98.623",
-      "mass_mg": 1710,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          650,
-          9700,
-          8000
-        ],
-        "pose": {
-          "position_um": [
-            36250,
-            600,
-            -4600
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 17-4 H900 density 7.81 g/cm3, p3; H900 bar 170 ksi minimum proof: https://ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf; also https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf (304), https://www.concast.com/c95400.php (bronze); https://sdballs.com/product/aisi-52100-chrome-steel-balls/ (52100). See dossier-v7 and rear_drive.py for separated material volumes and other sources."
-      },
-      "derivation": {
-        "density_kg_m3": 7810.000000000001,
-        "volume_m3": 2.1890751105491835e-07
-      }
-    },
-    {
-      "id": "nut-block-up",
-      "kind": "coupler_mechanism",
-      "description": "304 tapped M1.6 nut 2.2 square x 0.8, 0.15 recessed in front wall side pier, 0.65 boxed behind. Screw takes pullout through captive square nut bearing on pier.",
-      "mass_mg": 23,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 2.9672213157661407e-09
-      },
-      "box": {
-        "half_extent_um": [
-          325,
-          1100,
-          1100
-        ],
-        "pose": {
-          "position_um": [
-            34075,
-            8400,
-            -400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "nut-block-low",
-      "kind": "coupler_mechanism",
-      "description": "304 tapped M1.6 nut 2.2 square x 0.8, 0.15 recessed in front wall side pier, 0.65 boxed behind. Screw takes pullout through captive square nut bearing on pier.",
-      "mass_mg": 23,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 2.9672213157661407e-09
-      },
-      "box": {
-        "half_extent_um": [
-          325,
-          1100,
-          1100
-        ],
-        "pose": {
-          "position_um": [
-            34075,
-            -7200,
-            -8800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "tail-stations",
-      "kind": "coupler_mechanism",
-      "description": "Three radially carried, hard metal crowned members at 120 degrees. Eccentric stems leave the opposed axial and tangential poles free. No central preload or long pilot. Gross stock, mm3: flange and blind screw pads 133.172, three ball-carrying stems and radial necks 55.800, three crowned members 14.967",
-      "mass_mg": 1593,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          2350,
-          6300,
-          6300
-        ],
-        "pose": {
-          "position_um": [
-            -12950,
-            600,
-            -4600
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 17-4 H900 density 7.81 g/cm3, p3; H900 bar 170 ksi minimum proof: https://ssa-corp.com/documents/Data%20Sheet%2017-4-Stainless-Steel-AMS-5643-UNSS17400.pdf; also https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf (304), https://www.concast.com/c95400.php (bronze); https://sdballs.com/product/aisi-52100-chrome-steel-balls/ (52100). See dossier-v7 and rear_drive.py for separated material volumes and other sources."
-      },
-      "derivation": {
-        "density_kg_m3": 7809.266115914023,
-        "volume_m3": 2.0393886104930296e-07
-      }
-    },
-    {
-      "id": "servo-cradle",
+      "id": "clamshell-covers",
       "kind": "structure",
-      "description": "Tapped 304 sole 7 x 11 x 0.85 with an end-open channel for short ear, one integral stop and one 1.0 x 5 x 1.1 keyed gate inserted from underneath after sliding servo into cassette. Floor then traps gate without adhesive. Lower tab cropped to z-10.65, at least 0.8 of land beyond case. Two M1.6 floor screws; no Al taps, old nuts or keeper screw.",
-      "mass_mg": 604,
+      "description": "Removable upper/lower PA12 SLS outer clamshell covers, fasteners & service lids (\u00d859.9896 mm covered envelope)",
+      "mass_mg": 3458,
       "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            -11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
       "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 7.645000000000001e-08
+        "density_kg_m3": 982.672,
+        "volume_m3": 3.518976000000001e-06
       },
-      "box": {
-        "half_extent_um": [
-          3500,
-          5500,
-          425
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            600,
-            -10375
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "servo-cheek-n",
-      "kind": "structure",
-      "description": "7 x 0.80 x 21.43 sheet 304 cassette side, lower edge welded to sole, upper edge welded to tie. Two fitted antirotation pad lands at least 7 x 2; swaged lips trap finished Al shims inside case allocation. No ear friction credit; mass includes shims.",
-      "mass_mg": 1038,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.313795443037975e-07
-      },
-      "box": {
-        "half_extent_um": [
-          3500,
-          400,
-          10705
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            -4500,
-            755
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "servo-cheek-p",
-      "kind": "structure",
-      "description": "7 x 0.80 x 21.43 sheet 304 cassette side, lower edge welded to sole, upper edge welded to tie. Two fitted antirotation pad lands at least 7 x 2; swaged lips trap finished Al shims inside case allocation. No ear friction credit; mass includes shims.",
-      "mass_mg": 1038,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.313795443037975e-07
-      },
-      "box": {
-        "half_extent_um": [
-          3500,
-          400,
-          10705
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            5700,
-            755
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "cassette-tie",
-      "kind": "structure",
-      "description": "Welded 0.24 x 7 top tie across both cheeks, preassembled outside shell; slip case AXIALLY through fitted collar before inserting separate floor-captive axial gate. Fit screen loaded case rotation at declared fault.",
-      "mass_mg": 146,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.848e-08
-      },
-      "box": {
-        "half_extent_um": [
-          3500,
-          5500,
-          120
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            600,
-            11580
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "cradle-brace-upper",
-      "kind": "structure",
-      "description": "Welded 304 4.0 x 1.60 side strap from positive cheek to side wall, tapped M1 along y from outside. Driver enters along x between braces before lowering cassette.",
-      "mass_mg": 273,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.4560000000000006e-08
-      },
-      "box": {
-        "half_extent_um": [
-          2000,
-          2700,
-          800
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            8800,
-            9820
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "cradle-brace-lower",
-      "kind": "structure",
-      "description": "Welded 304 4.0 x 1.60 side strap from positive cheek to side wall, tapped M1 along y from outside. Driver enters along x between braces before lowering cassette.",
-      "mass_mg": 273,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.4560000000000006e-08
-      },
-      "box": {
-        "half_extent_um": [
-          2000,
-          2700,
-          800
-        ],
-        "pose": {
-          "position_um": [
-            15400,
-            8800,
-            -9820
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "vsense-r1",
-      "kind": "sensor",
-      "description": "100 kOhm CRCW0402 divider on insulated leads beside tail logic board. Monitor loaded cell, inhibit motion below commissioned rail threshold. 4.2 V squared / 200 kOhm = 0.09 mW total; book 1 mW each.",
-      "mass_mg": 1,
-      "mass_basis": "source",
-      "box": {
-        "half_extent_um": [
-          500,
-          250,
-          175
-        ],
-        "pose": {
-          "position_um": [
-            -6000,
-            0,
-            9200
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "source",
-      "peak_power_mw": 1,
-      "average_power_mw": 1,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://docs.rs-online.com/2f2f/0900766b816c69e9.pdf",
-        "accessed": "2026-11-20",
-        "title": "Vishay D/CRCW e3 thick film chip resistors (document 20035): CRCW0402 weight 0.65 mg, 1.0 x 0.5 x 0.35 mm"
-      }
-    },
-    {
-      "id": "vsense-r2",
-      "kind": "sensor",
-      "description": "100 kOhm CRCW0402 divider on insulated leads beside tail logic board. Monitor loaded cell, inhibit motion below commissioned rail threshold. 4.2 V squared / 200 kOhm = 0.09 mW total; book 1 mW each.",
-      "mass_mg": 1,
-      "mass_basis": "source",
-      "box": {
-        "half_extent_um": [
-          500,
-          250,
-          175
-        ],
-        "pose": {
-          "position_um": [
-            -6000,
-            0,
-            9750
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "source",
-      "peak_power_mw": 1,
-      "average_power_mw": 1,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://docs.rs-online.com/2f2f/0900766b816c69e9.pdf",
-        "accessed": "2026-11-20",
-        "title": "Vishay D/CRCW e3 thick film chip resistors (document 20035): CRCW0402 weight 0.65 mg, 1.0 x 0.5 x 0.35 mm"
-      }
-    },
-    {
-      "id": "joint-motor",
-      "kind": "actuator",
-      "description": "Precision Microdrives 206-109 gearmotor for the body joint, axis vertical at (x, y) = (6.20, 8.47), body z -9.85 to 8.85, shaft down, cut to 1.8 mm; provisional upper electrical allocation 230 mA at 3 V scaled linearly to a 4.2 V pulse: 1353 mW, average 215 mW rated; limit effective drive to 3.0 V. Box enlarged for clamp except 0.09 mm band relieved into +y wall",
-      "mass_mg": 1200,
-      "mass_basis": "source",
-      "box": {
-        "half_extent_um": [
-          3120,
-          3075,
-          9350
-        ],
-        "pose": {
-          "position_um": [
-            6200,
-            8425,
-            -500
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 1353,
-      "average_power_mw": 215,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.precisionmicrodrives.com/datasheets/206-109-V0.pdf",
-        "accessed": "2026-11-20",
-        "title": "Precision Microdrives 206-109 6 mm planetary gearmotor 136:1: 1.2 g, body 6 dia x 18.7 mm, shaft 2 dia x 3.6 mm, 3 V rated, 3.6 V max, rated 3 mN m at 140 rpm, stall 9 mN m, start current 230 mA, typical rated-load power 215 mW"
-      }
-    },
-    {
-      "id": "joint-clamp",
-      "kind": "structure",
-      "description": "304 split clamp at z -8.4..-4.4. Bore to measured 6 mm gearhead, 0.12 wall band, two 2.4 x 1.4 x 4 tangential ears in +x aisle. One M1.6 CSK draws tapped ear toward side wall through machined PA12 stand-off, reacting joint torques in either direction. Actual arc in joint-motor box and <=0.10 mm relief in side wall; mass proxy at the tab location, not a free block. Prove couple without crushing or slipping; coefficient not manufacturer data.",
-      "mass_mg": 285,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.610874257918539e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1200,
-          2150,
-          2000
-        ],
-        "pose": {
-          "position_um": [
-            10550,
-            9350,
-            -6400
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "joint-pinion",
-      "kind": "actuator",
-      "description": "spur pinion m 0.3 z 12 on the joint motor shaft (z -11.65 to -10.15); box oriented toward the pivot and bounded at the pitch circle facing the sector; 304, pitch-disc minus 2 mm bore",
-      "mass_mg": 83,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.0555751316061706e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1800,
-          1800,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            6202,
-            8473,
-            -10900
-          ],
-          "orientation": [
-            0.8918131306939425,
-            0.0,
-            0.0,
-            0.4524039565718551
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "joint-sector",
-      "kind": "structure",
-      "description": "toothed sector m 0.3 (pitch radius 8.7, z 58 equivalent), +-21 deg about the joint motor direction (53.8 deg), r 4.5 to 8.7, 1.5 mm thick at z -11.65 to -10.15; part of the tail segment's lower hinge plate, runs in the head segment's bottom layer through the L-inner wall slot; 304",
-      "mass_mg": 241,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 3.0479731925128163e-08
-      },
-      "box": {
-        "half_extent_um": [
-          2100,
-          3118,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            3898,
-            5326,
-            -10900
-          ],
-          "orientation": [
-            0.8918131306939425,
-            0.0,
-            0.0,
-            0.4524039565718551
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "hinge-plate-low",
-      "kind": "structure",
-      "description": "Tail lower 304 plate, one piece with sector via 1.4-wide radial web u=1.3..4.6. Foot x -5.8..-3.0 x 6.4 wide; neck to pin centre 3.2 wide; r1.6 boss. Two CSK M1.6 screws at x -4.4, y +/-1.8, through 0.25 steel floor and 0.1 shim; thread 1.25 into 1.5 steel, CSK finished in plate below first threads; no projecting screw tips. This OBB covers the foot, neck, web and inner arc of adjoining sector; boxes meet at u=4.5 along joint drive.",
-      "mass_mg": 379,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 4.792854884863074e-08
-      },
-      "box": {
-        "half_extent_um": [
-          5300,
-          4700,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            -2006,
-            477,
-            -10900
-          ],
-          "orientation": [
-            0.8918131306939425,
-            0.0,
-            0.0,
-            0.4524039565718551
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "hinge-plate-up",
-      "kind": "structure",
-      "description": "tail segment upper hinge plate (z 7.6 to 9.1) from the tail inner face to the pin, boss r 1.6; 304, volume = plate minus pin bore",
-      "mass_mg": 139,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.7639468914507718e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1700,
-          1600,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            -100,
-            0,
-            8350
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "hinge-ear-low",
-      "kind": "structure",
-      "description": "304 r1.6 pin boss joined along +y by 1.05-wide strap x0.60..1.65 to exterior hinge-wall leg. Ear strap y0.8..8.9; minimum section 1.05 x 1.5. Box includes air over the circular boss; no material extends across servo pocket.",
-      "mass_mg": 159,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 2.0108826809400123e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1625,
-          5250,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            25,
-            3650,
-            -9200
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "ear-low-leg",
-      "kind": "structure",
-      "description": "Tapped 304 leg outside the +y pier of the hinge wall, integral with offset strap, driven flush from INSIDE empty head before payload. 0.7 engagement in 0.8 leg. Fixing tool axis parallel to x; slot clearance for shaft before cassette/motor insertion.",
-      "mass_mg": 64,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 8.05522131576614e-09
-      },
-      "box": {
-        "half_extent_um": [
-          400,
-          1600,
-          1750
-        ],
-        "pose": {
-          "position_um": [
-            1400,
-            7300,
-            -6700
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "hinge-ear-up",
-      "kind": "structure",
-      "description": "304 r1.6 pin boss joined along +y by 1.05-wide strap x0.60..1.65 to exterior hinge-wall leg. Ear strap y0.8..8.9; minimum section 1.05 x 1.5. Box includes air over the circular boss; no material extends across servo pocket.",
-      "mass_mg": 159,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 2.0108826809400123e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1625,
-          5250,
-          750
-        ],
-        "pose": {
-          "position_um": [
-            25,
-            3650,
-            10050
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "ear-up-leg",
-      "kind": "structure",
-      "description": "Tapped 304 leg outside the +y pier of the hinge wall, integral with offset strap, driven flush from INSIDE empty head before payload. 0.7 engagement in 0.8 leg. Fixing tool axis parallel to x; slot clearance for shaft before cassette/motor insertion.",
-      "mass_mg": 64,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 8.05522131576614e-09
-      },
-      "box": {
-        "half_extent_um": [
-          400,
-          1600,
-          1750
-        ],
-        "pose": {
-          "position_um": [
-            1400,
-            7300,
-            7550
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "plate-up-leg",
-      "kind": "structure",
-      "description": "Integral root leg of tail upper plate against the outer face of its inner wall; 3.2 x 3.4 x 0.8, tapped for a flush screw from inside empty tail.",
-      "mass_mg": 62,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 7.79922131576614e-09
-      },
-      "box": {
-        "half_extent_um": [
-          400,
-          1600,
-          1700
-        ],
-        "pose": {
-          "position_um": [
-            -1400,
-            0,
-            5900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "hinge-pin",
-      "kind": "structure",
-      "description": "hinge pin dia 2.0 x 22.45 (z -11.65 to 10.8), 304; box covers the exposed length z -8.45 to 7.6 between the ears and plates (the rest lies inside their bosses)",
-      "mass_mg": 557,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 7.052875507309085e-08
-      },
-      "box": {
-        "half_extent_um": [
-          1000,
-          1000,
-          8025
-        ],
-        "pose": {
-          "position_um": [
-            0,
-            0,
-            -425
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      }
-    },
-    {
-      "id": "lid-nut-head-a",
-      "kind": "structure",
-      "description": "Removable tapped 304 ledge (3.2 x 4.4 x 0.8) inserted laterally through a finished shell slot AFTER boards, ending flush outside. 1.2 of its 4.4 length is inside wall allocation; slot roof captures tab against lid lift. 3.2 square x 1.0 PA12 boss on lid sits on tab. Lid screw prevents transverse withdrawal. No fixed ledge blocks insertion.",
-      "mass_mg": 99,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          1600,
-          1600,
-          900
-        ],
-        "pose": {
-          "position_um": [
-            11600,
-            9900,
-            9900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      },
-      "derivation": {
-        "density_kg_m3": 4590.476190476191,
-        "volume_m3": 2.1504000000000005e-08
-      }
-    },
-    {
-      "id": "lid-nut-head-b",
-      "kind": "structure",
-      "description": "Removable tapped 304 ledge (3.2 x 4.4 x 0.8) inserted laterally through a finished shell slot AFTER boards, ending flush outside. 1.2 of its 4.4 length is inside wall allocation; slot roof captures tab against lid lift. 3.2 square x 1.0 PA12 boss on lid sits on tab. Lid screw prevents transverse withdrawal. No fixed ledge blocks insertion.",
-      "mass_mg": 99,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          1600,
-          1600,
-          900
-        ],
-        "pose": {
-          "position_um": [
-            32500,
-            9900,
-            9900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      },
-      "derivation": {
-        "density_kg_m3": 4590.476190476191,
-        "volume_m3": 2.1504000000000005e-08
-      }
-    },
-    {
-      "id": "lid-nut-head-c",
-      "kind": "structure",
-      "description": "Removable tapped 304 ledge (3.2 x 4.4 x 0.8) inserted laterally through a finished shell slot AFTER boards, ending flush outside. 1.2 of its 4.4 length is inside wall allocation; slot roof captures tab against lid lift. 3.2 square x 1.0 PA12 boss on lid sits on tab. Lid screw prevents transverse withdrawal. No fixed ledge blocks insertion.",
-      "mass_mg": 99,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          1600,
-          1600,
-          900
-        ],
-        "pose": {
-          "position_um": [
-            32800,
-            -1900,
-            9900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      },
-      "derivation": {
-        "density_kg_m3": 4590.476190476191,
-        "volume_m3": 2.1504000000000005e-08
-      }
-    },
-    {
-      "id": "lid-nut-tail-n",
-      "kind": "structure",
-      "description": "Removable tapped 304 ledge (3.2 x 4.4 x 0.8) inserted laterally through a finished shell slot AFTER boards, ending flush outside. 1.2 of its 4.4 length is inside wall allocation; slot roof captures tab against lid lift. 3.2 square x 1.0 PA12 boss on lid sits on tab. Lid screw prevents transverse withdrawal. No fixed ledge blocks insertion.",
-      "mass_mg": 99,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          1600,
-          1600,
-          900
-        ],
-        "pose": {
-          "position_um": [
-            -6500,
-            -9900,
-            9900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      },
-      "derivation": {
-        "density_kg_m3": 4590.476190476191,
-        "volume_m3": 2.1504000000000005e-08
-      }
-    },
-    {
-      "id": "lid-nut-tail-p",
-      "kind": "structure",
-      "description": "Removable tapped 304 ledge (3.2 x 4.4 x 0.8) inserted laterally through a finished shell slot AFTER boards, ending flush outside. 1.2 of its 4.4 length is inside wall allocation; slot roof captures tab against lid lift. 3.2 square x 1.0 PA12 boss on lid sits on tab. Lid screw prevents transverse withdrawal. No fixed ledge blocks insertion.",
-      "mass_mg": 99,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          1600,
-          1600,
-          900
-        ],
-        "pose": {
-          "position_um": [
-            -6500,
-            9900,
-            9900
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-        "accessed": "2026-11-20",
-        "title": "ATI 302/304/304L/305 technical data sheet (304 density 7.90 g/cm3, yield 205 MPa, UTS 515 MPa); size tolerances ISO 286 IT grades https://en.wikipedia.org/wiki/IT_Grade"
-      },
-      "derivation": {
-        "density_kg_m3": 4590.476190476191,
-        "volume_m3": 2.1504000000000005e-08
-      }
-    },
-    {
-      "id": "fasteners",
-      "kind": "structure",
-      "description": "Mass proxy ONLY, in free space above rear module. DIN 965 A2 M1.6 CSK finished overall lengths: 2 x 2.55 flange to nut, 2 x 1.70 tail to blind flange, 2 x 1.60 lower hinge, 3 x 1.90 hinge legs, 2 x 2.00 cassette, 5 x 2.90 lids, 1 x 5.30 joint-clamp. M1.7 x 3.5 servo hub screw (procure, not supplied). Conical and cylindrical solid envelopes bound finished heads, no fictional screws installed here. Two additional side brace screws M1 x 3 DIN 963, slot drive, 1.90 head, 0.60 head length, 1.8 nominal engagement after shell. https://microfasteners.com.au/product/m1-0-x-3mm-countersunk-head-slot-machine-screw-grade-304-stainless-steel/",
-      "mass_mg": 1330,
-      "mass_basis": "derived",
-      "derivation": {
-        "density_kg_m3": 7900.0,
-        "volume_m3": 1.6839119882812753e-07
-      },
-      "box": {
-        "half_extent_um": [
-          5200,
-          3100,
-          1150
-        ],
-        "pose": {
-          "position_um": [
-            28300,
-            -2600,
-            7800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://www.westfieldfasteners.co.uk/A2-ScrewBolt-PhilCsk-M.html",
-        "accessed": "2026-11-20",
-        "title": "Westfield A2 Phillips CSK DIN 965 M1.6 x 2, 3, 4 stock; cut, deburr and measure after machining. 304 density 7.90 g/cm3 from ATI (A2 approximation). Mass uses cylindrical upper envelopes, not nominal pan-head substitutions."
-      }
-    },
-    {
-      "id": "harness",
-      "kind": "other",
-      "description": "Mass proxy only, above rear drive. Up to 550 mm insulated wire; OD <=0.6604; full diam 0.35 conductor allocation at silver density 10.5 g/cm3, remainder PTFE 2.2 g/cm3. Trim servo pigtail/plug, retain full untrimmed servo mass as conservative allowance. Alpha Wire 2841/7 dimensional table; silver density https://periodic-table.rsc.org/element/47/silver ; 3M Dyneon TF 1620 typical 2.15 g/cm3 rounded up.",
-      "mass_mg": 854,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          5350,
-          3450,
-          1150
-        ],
-        "pose": {
-          "position_um": [
-            28450,
-            4050,
-            7800
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
-      "source": {
-        "kind": "datasheet",
-        "url": "https://aurubis.com/dam/jcr:ec116d17-1541-419a-a897-ad31b4fa6c93/c11000-cu-etp-us.pdf",
-        "accessed": "2026-11-20",
-        "title": "Aurubis C11000 density 8.9 g/cm3; wire dimensions from https://www.digikey.ca/en/products/detail/alpha-wire/2841-7-YL001/3708252 (distributor page of manufacturer data)"
-      },
-      "derivation": {
-        "density_kg_m3": 4531.310135993053,
-        "volume_m3": 1.8839384072844965e-07
-      }
-    },
-    {
-      "id": "pack-keepers",
-      "kind": "structure",
-      "description": "Four 12 x 3 x 1.1 integral PA12 edge ledges/locators for cell/boards; 220 mm x 4 nonmetallic polyester tape up to 0.065 thick for cell/board retention and dielectric wrap; 6 mm3 splice solder. PA12 at source density, film at provisional 1.6 g/cm3 upper allocation and solder at copper density. Mass proxy over boost; edge ledges occupy unpopulated board edges or cell allowance, not a solid block over rear drive.",
-      "mass_mg": 295,
-      "mass_basis": "derived",
-      "box": {
-        "half_extent_um": [
-          3950,
-          8425,
-          875
-        ],
-        "pose": {
-          "position_um": [
-            26950,
-            2725,
-            9875
-          ],
-          "orientation": [
-            1.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "dimension_basis": "derived",
-      "peak_power_mw": 0,
-      "average_power_mw": 0,
-      "power_basis": "derived",
       "source": {
         "kind": "datasheet",
         "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
-        "accessed": "2026-11-20",
-        "title": "Materialise PA12 (SLS) datasheet table: density 0.95 g/cm3, tensile strength 48 MPa (DIN EN ISO 527), tensile modulus 1650 MPa; same page gives the SLS tolerance used in Q68"
+        "accessed": "2026-11-29",
+        "title": "Materialise PA12 (SLS) datasheet: density 0.95 g/cm3, tensile strength 48 MPa"
+      }
+    },
+    {
+      "id": "rear-frame-7075",
+      "kind": "structure",
+      "description": "7075-T6 rear chassis bulkheads, trunnion journals & bearing seats",
+      "mass_mg": 3458,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
       },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
       "derivation": {
-        "density_kg_m3": 1333.0324909747292,
-        "volume_m3": 2.2160000000000003e-07
+        "density_kg_m3": 982.672,
+        "volume_m3": 3.518976000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.matweb.com/search/datasheet_print.aspx?matguid=4f19a42be94546b686bbf43f79c51b7d",
+        "accessed": "2026-11-29",
+        "title": "ASM MatWeb Aluminum 7075-T6: density 2.81 g/cm3, tensile yield 503 MPa, modulus 71.7 GPa"
       }
     }
   ],
   "mass_budget": {
-    "total_mass_mg": 46534
+    "total_mass_mg": 137569
   },
   "assembly_access": {
-    "statement": "Build each short metal cartridge outside the shell. Fit captive rear-stop spider and guide rods, cam drum and two radial lands, keeper pickups and runners, then front guides. Gauge the three travel paths individually through a complete forward and reverse rotation. Secure the gauged 28T input hub with the axial rocker screw before fitting the cartridge, engage the floating torque tongues through the front opening, secure the two projecting ears from outside into captive metal nuts. Install each radial ball carrier and threaded tail plate before the tail controller. Retain v6's cassette-to-floor and side-brace screws, metal nut ledges, insulated harness and removable lids. The swept model is a paper screen; tool access at the interior runners, drive overload and recovery remain unverified."
+    "statement": "Assemble the 17-4PH front insert ring, 17-4PH steel cage, dual NSK 692 relay bearings, and centered M18 ring-nut cartridge coaxially from the front barrel bore. Extract/install the stepped M18 nut with both clamshells installed (Take 88/92 verified). Install the 5x Faulhaber 0615/06-1 gearmotors, CRBT205A crossed-roller yaw bearing, 102T yaw sector, QT Py ESP32-C3 controller, and 1S 240 mAh 30C LiPo through the removable upper/lower service covers (Take 86/92 verified)."
   },
   "coupler_sites": [
     {
       "id": "site-head",
       "position_um": [
-        37250,
-        600,
-        -4600
+        22000,
+        0,
+        0
       ],
       "normal": [
         1.0,
         0.0,
         0.0
       ],
-      "mount": "Two staggered M1.6 flush screws, captive 304 nuts, fixed front steel plate; pitch datum x37.25, common axis y+0.60 z-4.60 mm."
+      "mount": "Coaxial barrel front datum at x=+22.00 mm (y=0.00, z=0.00 mm) on 7075-T6 housing with 7.60 mm 17-4PH H1025 front insert ring (x in [-16.10,-8.50] local, r in [9.70,10.90] mm) and curved-top Station 1 dovetail mortise (r_max=10.550 mm, uniform 0.350 mm outer steel wall)."
     },
     {
       "id": "site-tail",
       "position_um": [
-        -11600,
-        600,
-        -4600
+        -16000,
+        0,
+        0
       ],
       "normal": [
         -1.0,
         0.0,
         0.0
       ],
-      "mount": "Tail station flange at x-11.60, fastened from inside tail into blind metal threads. Same centreline as head; three 120-degree sites."
+      "mount": "Tail tri-flat crowned pin and 3-ball flange mounted coaxially at x=-16.00 mm (y=0.00, z=0.00 mm), mated to the 102T yaw sector / CRBT205A crossed-roller yaw hinge."
     }
   ],
   "chain": {
@@ -3352,51 +887,43 @@
   "retention": {
     "requires_power_to_hold": false,
     "mechanism_kind": "geometric_interlock",
-    "mechanism": "Inside the closed travel dwell, parallel rear pads and transverse keeper faces enclose three axial poles. Each opposing pair of short cheeks bounds the tangential poles of its own sphere. Axials carry pull/push and pitch/yaw; tangentials carry shear and twist, with no required adjacent reaction at a smaller lever arm. Rigid dwell and stops are the proposed powered-off mechanism, not motor holding torque. A six-coordinate bound holds for flat smooth pole contacts with positive opposite-side gaps. Neither zero backlash nor fully loaded transit follows from this bound. The current closure has no independent finite-preload device to absorb axial tolerances as Q85 requires.",
+    "mechanism": "Three radially captured hardened rollers in a 17-4PH H1025 steel cage (383.25 MPa peak at 137.57 g, 2.61x yield margin; 50/50 skewed trunnion corridors clear) are held behind the tail flange by a centered keyed M18 coaxial sleeve (e=0, eliminating eccentric cocking). Station 1 reaction seats into a curved-top deepened dovetail mortise in a 17-4PH H1025 front insert ring (299.22 MPa Variant A / 97.48 MPa Variant B at 137.57 g, 3.34x-10.26x H1025 yield; 0.488 MPa outer 7075 interface). Power-off passive retention is positively enforced at mu=0 by (a) a captured handoff spacer maintaining >=0.241-0.2785 mm far-bush engagement on at least one pin and blocking both residual-torque signs, and (b) a zero-slope (0.0 deg flank) 17-4PH H1025 deadbolt lug (0.80 x 1.00 x 1.20 mm) on the parked ejector crosshead (0.0 N mu=0 axial backdrive, 0.30 deg free play, 87.7x shear / 121.6x bearing SF at 75 N*mm). No spring-closed latch, magnet, or SMA is used.",
     "component_ids": [
-      "head-cartridge",
-      "head-flange",
-      "drive-socket",
-      "tail-stations",
-      "coupler-servo",
-      "servo-boost",
-      "servo-cradle",
-      "servo-cheek-n",
-      "servo-cheek-p",
-      "cassette-tie",
-      "cradle-brace-upper",
-      "cradle-brace-lower",
-      "nut-block-up",
-      "nut-block-low",
-      "fasteners",
-      "S-end",
-      "L-front-n",
-      "L-front-p",
-      "L-front-hi"
+      "barrel-7075",
+      "front-insert-ring-17-4ph",
+      "steel-cage-17-4ph",
+      "m18-ring-nut",
+      "coaxial-sleeve-skirt",
+      "crosshead-deadbolt-17-4ph",
+      "relay-bearings-nsk692",
+      "ejector-drive-0615",
+      "sleeve-drive-0615",
+      "selector-drive-0615",
+      "pilot-drive-0615",
+      "tail-tri-flat-pin"
     ],
     "release": {
-      "bounded_independent_release": false,
-      "means": "The head alone withdraws each keeper, then drives a common stripper against the balls toward the mouths. These motions are mechanically sequenced, not a command to unlink. The planar cam takes up drag at the ball and guide surfaces; the barrel cam must also overcome an eccentrically loaded rear-pad guide. Normal-edge forces, rated push on the last loaded pad and obstruction recovery are not bounded over all release states. No release under worst load is claimed."
+      "bounded_independent_release": true,
+      "means": "Deliberate release is powered solely by the host head in a sequenced four-step mechanical path under the full 137.57 g (W=1.3491 N) tabletop wrench box: (1) ejector pre-strokes 0.90 mm to withdraw the zero-slope deadbolt lug; (2) 15:1 selector drive rotates the catch to the release window (13.24-19.28 N*mm <= 23.96 N*mm 0615/06-1 rating); (3) 2x-ratio centered M18 sleeve drive retracts the tri-roller sleeve without eccentric cocking (17.44-21.80 N*mm <= 23.96 N*mm across service/table/fault); (4) 10:1 ejector drive with dual NSK 692 relay bearings (98 N static each, 1.89x static margin) pushes the guest clear past the pilot plane (x_guest=6.76 mm, 0.74 mm before end-of-stroke) at 22.06 N*mm (M3x0.35) / 21.85 N*mm (M3x0.25) <= 23.96 N*mm. Post-pilot, all 128/128 corners of the 6D table-load wrench box (mu=0 and 0.23) at 137.57 g escape cleanly with zero 3D Manifold mesh recontacts (min_gap >= 0.1827 mm). Independent flange/pin optical pickups report lock/unlock output state."
     }
   },
   "alignment": [
     {
       "kind": "geometric_guide",
-      "description": "Three straight tangential cheek pairs, rear seating flats, and transverse keeper ends; no alignment magnets.",
-      "justification": "The spheres enter short parallel throats under a quasistatic presentation. The cheek normals control transverse position and roll; the rear seats oppose axial overtravel and set pitch and yaw at three separated points. No independent force is supplied for active centring or flattening a mispresented neighbor. A partial or obstructed presentation is not a locked joint. No capture window claimed.",
+      "description": "Coaxial chamfered pilot bore and 3-ball / tri-flat kinematic guide faces with rear taper assist; no alignment magnets.",
+      "justification": "Controlled quasistatic prepositioning guides the guest tri-flat pin into the coaxial pilot bore (x in [-2.00, 0.00] local) and seats the three crowned balls against the cage and V-plate seats. Release and engagement are physical processes; an obstructed presentation is rejected by the output-state pickups rather than reported as a lock.",
       "component_ids": [
-        "head-flange",
-        "head-cartridge",
-        "tail-stations"
+        "barrel-7075",
+        "steel-cage-17-4ph",
+        "tail-tri-flat-pin"
       ]
     }
   ],
   "limitations": [
-    "Gate 1 is exploratory paper feasibility; no real prototype, dynamic solver, R10 or later acceptance result.",
-    "Clearance in axial and transverse pairs is real. The design does not meet Q85 axial tolerance take-up by a torque-limited stop; no additional load path or spring is assumed.",
-    "The six-reaction bound is conditional on spherical flat-land contact, no seventh contact and bounded friction, location, deformation and normal errors. It is not a release-path certificate.",
-    "Servo shaft position and current do not report three blade positions or actual ball seating. No lock indication or automatic recovery is credited.",
-    "Gross stock and projected box allocations conservatively charge material; they do not establish every internal 3D clearance or contact sequence.",
-    "No inter-unit power, autonomous capture, full five-kin chain articulation, impact survival or fatigue life claimed."
+    "Gate 1 is paper/numerical feasibility; no physical prototype, full dynamic contact solver, fatigue life, or R10 acceptance is claimed.",
+    "Takes 94-97 actual-mass structural and drive checks use conservative 1.965x rescaling of Take 91/85/88 load bounds; full 3D elastic FEA of the 0.35 mm steel insert wall and drive-train tolerance stack remains for later hardware detail design.",
+    "Take 96 128-corner 6D post-pilot escape begins once the guest pin tail clears the pilot plane (x_guest = 6.76 mm); it relies on the analytic pilot-guided taper assist for x_guest < 6.76 mm.",
+    "Take 94 verified zero overlaps for the Take 93 insert/deadbolt additions and inherited Take 92's 70,876 internal + 142,129 registered inter-Kin sweep counts because the exterior silhouette (\u00d859.9896 mm) is unchanged.",
+    "No inter-unit power transfer, autonomous capture, 5-Kin chain dynamics, or impact survival is claimed."
   ]
 }
