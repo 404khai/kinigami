@@ -788,3 +788,10 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
   - **Power-off retention:** Pilot keeps `0.315 mm` nominal far-bush overlap at `125.74°`, but at `μ = 0` **2.697 free screw turns** clear the forward key before ring contact, permitting catch and pin release without a positive authorization stop.
   - **Actual-mass (`137.7 g`) drives:** Against `23.96 N*mm`, table sleeve bound is `26.95 N*mm`, selector primary/pilot `21.39/19.56 N*mm`, packaged ejector `23.28/23.03 N*mm` (`24.78/24.52 N*mm` with added nut load).
   - **Variant B joint FE:** Best-case bronze/steel pressure `40.32–43.02 MPa` (`7.82 MPa` steel/7075 tenons), but assigned-load FE peaks hit **690 MPa** H1025 steel, **361 MPa** C95400 bronze, and **81 MPa** 7075 aluminum (steel and bronze miss `2×` yield comparison).
+
+### Take 100 — 2-motor desmodromic concentric-dwell 3-dog + 45° open-funnel coupler (exploratory)
+
+- **Graft:** `take100-desmodromic-package` (from `411b640`). Archive: `docs/studies/cand-d-desmodromic-3dog/` (`take100.py`, `take100.json`, `README.md`, `reproduce100.sh`, `SHA256SUMS`; `TAKE100_REPLAY_OK`).
+- **Outcome:** **Exploratory architectural pivot passes all first-order 3D packaging, mass, retention, drive, stress-screen, and G4 power checks with wide margins; handing to independent Take 101 adversarial mechanics and 3D packaging audits.**
+  - **Package & collisions:** `66.841 g` (`0.6555 N`), max enclosing sphere **`Ø49.053 mm`** across `±15°` yaw (`10.95 mm` below Q12 `60 mm`), **`0.000000 mm³`** across all `816` internal/coupler pairs (`θ = 0..90°`) and registered two-Kin yaw (`-15°, 0°, +15°`).
+  - **Retention & release:** Exact `θ ∈ [0°, 15°]` concentric dwell (`dr/dθ = 0`, `0.0 N·mm` guest-wrench cam torque at `μ = 0`, 3-fold balanced CoM), `108:1` single-start `4.764°` self-locking worm (`μ = 0.12` & `0.23`), zero springs/magnets/SMA (Q85). Dry loaded dog retraction margin **`7.23×`** (`607.52 / 84.07 N·mm`), loaded ejection margin **`2.01×`** (`54.40 / 27.11 N`), `45°` open-funnel self-release `+0.5445 N/N`, yaw margin **`9.11×`**, G4 power `6,420 ≤ 26,640 mW` (`4.15×`), stress screens `≥4.4×` yield.

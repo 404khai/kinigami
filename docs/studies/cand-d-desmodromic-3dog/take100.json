@@ -1,0 +1,139 @@
+{
+  "drives_actual_mass": {
+    "F_ax_worst_dog_N": 10.28,
+    "F_ej_avail_N": 54.4,
+    "F_ej_req_20N_plus_dry_bore_drag_N": 27.11,
+    "F_lat_table_N": 30.92,
+    "F_rad_retract_total_N": 12.52,
+    "M_bend_table_Nmm": 33.3,
+    "T_cam_avail_dry_Nmm": 607.52,
+    "T_cam_retract_req_Nmm": 84.07,
+    "T_yaw_avail_Nmm": 230.02,
+    "T_yaw_req_1unit_Nmm": 25.24,
+    "alpha_cam_deg": 17.88,
+    "alpha_eject_deg": 32.48,
+    "cone_45deg_self_release_N_per_N": 0.5445,
+    "eject_force_margin": 2.01,
+    "eta_miter_dry": 0.9,
+    "eta_worm_dry": 0.2609,
+    "retract_torque_margin": 7.23,
+    "worm_ratio": 108.0,
+    "yaw_margin": 9.11
+  },
+  "enclosing_sphere_by_yaw_deg": {
+    "-15": {
+      "center_mm": [
+        4.6893,
+        0.0019,
+        0.9711
+      ],
+      "diameter_mm": 49.052
+    },
+    "0": {
+      "center_mm": [
+        4.501,
+        0.0008,
+        0.9924
+      ],
+      "diameter_mm": 48.7578
+    },
+    "15": {
+      "center_mm": [
+        4.6893,
+        0.0019,
+        0.9721
+      ],
+      "diameter_mm": 49.053
+    }
+  },
+  "g4_power_mW": {
+    "cell_continuous": 26640,
+    "electronics": 1200,
+    "margin": 4.15,
+    "motors_2x": 5220,
+    "total": 6420
+  },
+  "masses_g": {
+    "barrel_174ph": 12.322,
+    "cam_ring_c954": 7.978,
+    "cell_lipo_250mah": 6.5,
+    "chassis_7075": 10.062,
+    "dogs_3x_174ph": 0.662,
+    "ejector_174ph": 1.319,
+    "fasteners_gears_misc": 3.5,
+    "motors_2x_0615": 5.0,
+    "own_tail_174ph": 5.844,
+    "pcb_sensors_harness": 4.2,
+    "rear_yoke_7075": 3.471,
+    "worm_miter_174ph": 0.583,
+    "yaw_bearing_6802": 5.4
+  },
+  "max_any_overlap_mm3": 0.0,
+  "max_enclosing_diameter_mm": 49.053,
+  "phase_all_pairs": {
+    "theta_0.0": {
+      "dog_r_tip_mm": 5.5,
+      "eject_stroke_mm": 0.0,
+      "nonzero_overlaps_mm3": {}
+    },
+    "theta_15.0": {
+      "dog_r_tip_mm": 5.5,
+      "eject_stroke_mm": 0.0,
+      "nonzero_overlaps_mm3": {}
+    },
+    "theta_30.0": {
+      "dog_r_tip_mm": 6.45,
+      "eject_stroke_mm": 0.0,
+      "nonzero_overlaps_mm3": {}
+    },
+    "theta_45.0": {
+      "dog_r_tip_mm": 7.4,
+      "eject_stroke_mm": 0.0,
+      "nonzero_overlaps_mm3": {}
+    },
+    "theta_67.5": {
+      "dog_r_tip_mm": 7.4,
+      "eject_stroke_mm": 2.75,
+      "nonzero_overlaps_mm3": {}
+    },
+    "theta_90.0": {
+      "dog_r_tip_mm": 7.4,
+      "eject_stroke_mm": 5.5,
+      "nonzero_overlaps_mm3": {}
+    }
+  },
+  "retention": {
+    "cam_ring_3fold_balanced_com_mm": 0.0,
+    "concentric_dwell_deg": [
+      0.0,
+      15.0
+    ],
+    "dr_dtheta_on_dwell": 0.0,
+    "friction_angle_dry_deg": 12.953,
+    "friction_angle_lub_deg": 6.843,
+    "mu0_guest_wrench_torque_Nmm": 0.0,
+    "q85_no_springs_magnets_sma": true,
+    "worm_lead_angle_deg": 4.764,
+    "worm_self_locking_dry": true,
+    "worm_self_locking_lub": true
+  },
+  "status": "exploratory",
+  "stress_screens_MPa": {
+    "cam_pin_bronze_c954": 2.71,
+    "cam_pin_margin_vs_221": 81.5,
+    "dog_bearing_174ph": 2.08,
+    "dog_bearing_margin_vs_1000": 480.7,
+    "dog_shear_174ph": 1.55,
+    "worm_tooth_bronze_c954": 49.84,
+    "worm_tooth_margin_vs_221": 4.4
+  },
+  "take": 100,
+  "total_3d_pairs_checked": 816,
+  "total_mass_g": 66.841,
+  "two_kin_yaw_overlaps_mm3": {
+    "yaw_-15": 0.0,
+    "yaw_0": 0.0,
+    "yaw_15": 0.0
+  },
+  "weight_N": 0.6555
+}
