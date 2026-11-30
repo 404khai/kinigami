@@ -1,0 +1,121 @@
+{
+  "code_revision": "c2682a520b5fe1a1a276b7412bc05e86659fcd37",
+  "working_tree_dirty": false,
+  "optimize_mode": "safe",
+  "target": "x86_64-linux.6.8...6.8-gnu.2.35",
+  "zig_version": "0.17.0",
+  "label": "exploratory",
+  "criteria_path": "criteria/gates/gate1-v1.json",
+  "criteria_sha256": "ffe135329340ca7d3f630a1f14c0dd91616d8ab91e64f0985585eeabb532ddbf",
+  "protocol_path": "docs/validation/gate1-v1-protocol.md",
+  "protocol_revision": 1,
+  "candidates": [
+    {
+      "directory": "candidates/cand-d",
+      "declaration_sha256": "61a6928fc22aa73a0428aa9ec0df94996df7551c8939efad55b520a1d38e456a",
+      "status": "evaluated",
+      "rejection": null,
+      "report": {
+        "candidate_id": "cand-d",
+        "candidate_version": 9,
+        "family": "B",
+        "label": "exploratory",
+        "declaration_sha256": "61a6928fc22aa73a0428aa9ec0df94996df7551c8939efad55b520a1d38e456a",
+        "outcome": "pass",
+        "failed_items": [],
+        "unresolved_items": [],
+        "items": [
+          {
+            "id": "G1",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G2",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G3",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G4",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G5",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G6",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G7",
+            "outcome": "pass",
+            "reasons": []
+          },
+          {
+            "id": "G8",
+            "outcome": "pass",
+            "reasons": []
+          }
+        ],
+        "g1": {
+          "primitives_considered": 1,
+          "seed_points": 8,
+          "welzl_centre_um": [
+            3000,
+            0,
+            0
+          ],
+          "welzl_radius_um": 29763.736324594734,
+          "certified_radius_um": 29763.736324594734,
+          "diameter_um": 59527.47264918947,
+          "limit_um": 60000,
+          "band_um": 0.001
+        },
+        "g2": {
+          "pairs_tested": 105,
+          "interfering_pairs": [],
+          "capped_pairs": [],
+          "boxes_outside_shell": [],
+          "cavity_primitives": 1,
+          "assembly_access_statement_present": true
+        },
+        "g4": {
+          "declared_total_mass_mg": 66582,
+          "summed_mass_mg": 66582,
+          "p_peak_mw": 6420,
+          "p_lim_mw": 26640,
+          "p_avg_mw": 3060,
+          "endurance_status": "reported",
+          "endurance_s": 1044.7058823529412,
+          "endurance_s_protocol_literal": 1044705.8823529412,
+          "endurance_enters_outcome": false,
+          "endurance_threshold": "unresolved"
+        },
+        "g5": {
+          "coupler_sites": 2,
+          "rolls": [
+            {
+              "roll_deg": 0,
+              "status": "pass",
+              "table_contact": true,
+              "static_support": true,
+              "no_interference": true,
+              "sites_meet": true,
+              "detail": ""
+            }
+          ],
+          "roll_deg_used": 0
+        }
+      }
+    }
+  ]
+}

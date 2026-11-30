@@ -1,0 +1,265 @@
+{
+  "actual_contact_witness": {
+    "cage_axial_N": 45.00000000000001,
+    "cage_wrench": [
+      45.0,
+      0.9997473394259193,
+      -7.139280480029338,
+      -14.013413195713941,
+      86.95029393460794,
+      -23.653192134152384
+    ],
+    "direction_deg": 270,
+    "directional_N": 41.25036547522255,
+    "front_master_F": [
+      0.0,
+      -0.06271635955819121,
+      -41.250365475222544
+    ],
+    "guest_wrench": [
+      1.3503757050000047,
+      5.058254904447907,
+      54.01502819999999,
+      -62.11728243,
+      68.59908581399986,
+      92.5439968393678
+    ],
+    "offset_index": 17
+  },
+  "bore_minimax_pressure_MPa": [
+    109.73242163901851,
+    111.41851783064331
+  ],
+  "inner_interface_minimax_pressure_MPa": [
+    40.3216967005984,
+    43.02146839721422
+  ],
+  "installed_2x": false,
+  "label": "exploratory",
+  "mass_g": 137.7,
+  "meshes": [
+    {
+      "cells": 10657,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 3.552713678800501e-12,
+      "material": "bronze",
+      "max_individual_constraint_reaction_N": 2.811774493793884e-10,
+      "max_projection_error_mm": 5.22378981529557e-09,
+      "max_vm_MPa": 287.0765039911645,
+      "nodes": 3343,
+      "peak_xyz_mm": [
+        -9.13712649543859,
+        10.50671881871129,
+        0.70224591
+      ],
+      "steiner_cap": 2500,
+      "sum_support_reaction_N": [
+        -1.0833197644244224e-11,
+        6.312685048839404e-12,
+        1.0255621038395361e-11
+      ],
+      "target_max_volume_mm3": 0.14,
+      "yield_to_peak": 0.7698296340086468
+    },
+    {
+      "cells": 12415,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 7.825349257473135e-10,
+      "material": "H1025",
+      "max_individual_constraint_reaction_N": 1.1974137237302784e-09,
+      "max_projection_error_mm": 5.748842666479201e-09,
+      "max_vm_MPa": 599.7893346808673,
+      "nodes": 4598,
+      "peak_xyz_mm": [
+        -10.83364041875,
+        9.619486796249998,
+        1.6779421437499997
+      ],
+      "steiner_cap": 2500,
+      "sum_support_reaction_N": [
+        1.7336689360322137e-11,
+        8.950297598002391e-10,
+        2.3026519280460565e-10
+      ],
+      "target_max_volume_mm3": 0.14,
+      "yield_to_peak": 1.667252053643259
+    },
+    {
+      "cells": 15093,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 3.3452351999585517e-11,
+      "material": "7075",
+      "max_individual_constraint_reaction_N": 21.22295216858056,
+      "max_projection_error_mm": 5.748843294511965e-09,
+      "max_vm_MPa": 80.858354178584,
+      "nodes": 5037,
+      "peak_xyz_mm": [
+        -6.09075,
+        2.3830041025,
+        10.630477248750001
+      ],
+      "steiner_cap": 2500,
+      "sum_support_reaction_N": [
+        -1.3306216688104058e-11,
+        0.062716359522484,
+        41.250365475214146
+      ],
+      "target_max_volume_mm3": 0.14,
+      "yield_to_peak": 6.220754863363565
+    },
+    {
+      "cells": 16282,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 6.0254023992456496e-12,
+      "material": "bronze",
+      "max_individual_constraint_reaction_N": 3.8821466874505717e-10,
+      "max_projection_error_mm": 5.989459860546858e-09,
+      "max_vm_MPa": 360.66931118099535,
+      "nodes": 4992,
+      "peak_xyz_mm": [
+        -10.804707855160014,
+        9.578605887216154,
+        1.6421274422928969
+      ],
+      "steiner_cap": 6500,
+      "sum_support_reaction_N": [
+        7.645950382378755e-12,
+        4.4829285583017e-12,
+        1.658984257191112e-11
+      ],
+      "target_max_volume_mm3": 0.065,
+      "yield_to_peak": 0.6127496661036823
+    },
+    {
+      "cells": 23996,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 4.656612873077393e-10,
+      "material": "H1025",
+      "max_individual_constraint_reaction_N": 3.2769857938319547e-09,
+      "max_projection_error_mm": 5.7488432945122385e-09,
+      "max_vm_MPa": 644.0634107862791,
+      "nodes": 8598,
+      "peak_xyz_mm": [
+        -9.598179790625,
+        9.601459856515554,
+        1.6580673948215516
+      ],
+      "steiner_cap": 6500,
+      "sum_support_reaction_N": [
+        -4.600289629424658e-11,
+        2.2118753913875318e-10,
+        1.3128396554157675e-10
+      ],
+      "target_max_volume_mm3": 0.065,
+      "yield_to_peak": 1.5526421517707238
+    },
+    {
+      "cells": 26271,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 1.822364481540717e-11,
+      "material": "7075",
+      "max_individual_constraint_reaction_N": 21.68764633459811,
+      "max_projection_error_mm": 5.748843294511965e-09,
+      "max_vm_MPa": 61.738056355342444,
+      "nodes": 9037,
+      "peak_xyz_mm": [
+        -5.223125,
+        7.0061544975,
+        7.1183034625
+      ],
+      "steiner_cap": 6500,
+      "sum_support_reaction_N": [
+        -3.574918614749741e-11,
+        0.06271635954574885,
+        41.250365475211744
+      ],
+      "target_max_volume_mm3": 0.065,
+      "yield_to_peak": 8.147324838101635
+    },
+    {
+      "cells": 16635,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 3.865352482534945e-12,
+      "material": "bronze",
+      "max_individual_constraint_reaction_N": 2.1316401421778153e-10,
+      "max_projection_error_mm": 5.243426420673933e-09,
+      "max_vm_MPa": 330.65619220953033,
+      "nodes": 5009,
+      "peak_xyz_mm": [
+        -9.61528948798711,
+        9.578651269134328,
+        1.6421339049078276
+      ],
+      "steiner_cap": 12500,
+      "sum_support_reaction_N": [
+        -2.358385297120483e-11,
+        4.097195628134998e-12,
+        1.9597129624517355e-11
+      ],
+      "target_max_volume_mm3": 0.025,
+      "yield_to_peak": 0.6683679459417371
+    },
+    {
+      "cells": 40772,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 2.525268882891396e-10,
+      "material": "H1025",
+      "max_individual_constraint_reaction_N": 1.8575405658083355e-09,
+      "max_projection_error_mm": 5.7488432945122385e-09,
+      "max_vm_MPa": 689.7900077243708,
+      "nodes": 14598,
+      "peak_xyz_mm": [
+        -9.607929892440621,
+        9.5829346628081,
+        1.641102217610815
+      ],
+      "steiner_cap": 12500,
+      "sum_support_reaction_N": [
+        -1.362364759750288e-10,
+        -2.948085474837808e-10,
+        2.986549339267686e-10
+      ],
+      "target_max_volume_mm3": 0.025,
+      "yield_to_peak": 1.449716564174389
+    },
+    {
+      "cells": 43675,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 1.5845103007450234e-11,
+      "material": "7075",
+      "max_individual_constraint_reaction_N": 17.86649327683147,
+      "max_projection_error_mm": 5.7488426664821504e-09,
+      "max_vm_MPa": 61.68864254321105,
+      "nodes": 15037,
+      "peak_xyz_mm": [
+        -3.9493750000000003,
+        4.64758265,
+        9.0218295575
+      ],
+      "steiner_cap": 12500,
+      "sum_support_reaction_N": [
+        1.3545690141203328e-11,
+        0.06271635952324917,
+        41.250365475234844
+      ],
+      "target_max_volume_mm3": 0.025,
+      "yield_to_peak": 8.153851005031656
+    }
+  ],
+  "note": "Take 98 actual windowed stock. LP brackets the best static pressure allocation, not the elastic solution or a material VM. The FE uses one independently equilibrated normal-only allocation, linear tetrahedra, a centered half-bore land and a provisional fixed Al mounting fixture. Neither sample nor high local field is an installed allowable. Single free-guide load branch; other stations, fit, gap and calibrated edge radii unresolved.",
+  "tenon_uniform_feasible_peak_MPa": 7.818809624292862,
+  "yield_comparison_MPa": {
+    "7075_T6": 503.0,
+    "H1025": 1000.0,
+    "bronze_C95400": 221.0
+  }
+}

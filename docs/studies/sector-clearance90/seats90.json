@@ -1,0 +1,174 @@
+{
+  "contact_brackets": {
+    "sleeve index pin": {
+      "bracket_width_mm": 3.906250000018652e-06,
+      "penetrating": [
+        -0.35947265625,
+        0.0,
+        5.900628543662172e-10
+      ],
+      "separated": [
+        -0.35946875,
+        7.756026407145511e-07,
+        0.0
+      ]
+    },
+    "stop pilot": {
+      "bracket_width_mm": 0.004,
+      "penetrating": [
+        0.002,
+        0.0,
+        0.0006339493685205675
+      ],
+      "separated": [
+        -0.002,
+        0.001993323910201163,
+        0.0
+      ]
+    }
+  },
+  "label": "exploratory",
+  "note": "Finite, rigid polygonal solids, approach from the free side. Endpoints bracket a local contact transition, not its stress, repeatability, or the flange angle at arbitrary loading. The alternative holds the flange OFF both stops; it intentionally does not establish load transfer, sensing accuracy, or power-off retention. Original commanded seat remains in handoff90/residual90.",
+  "standoff_corridor": [
+    {
+      "actual_q": [
+        -0.358,
+        -0.358
+      ],
+      "cells": 1,
+      "lower_mm": 0.0014703078958205956,
+      "pin": "sleeve index pin",
+      "selector": [
+        0,
+        59
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.358,
+        -0.358
+      ],
+      "cells": 1,
+      "lower_mm": 0.24413881535671575,
+      "pin": "stop pilot",
+      "selector": [
+        0,
+        59
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.358,
+        -0.002
+      ],
+      "cells": 5,
+      "lower_mm": 0.00029806454720193026,
+      "pin": "sleeve index pin",
+      "selector": [
+        59,
+        59
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.358,
+        -0.002
+      ],
+      "cells": 5,
+      "lower_mm": 0.0007823785904351194,
+      "pin": "stop pilot",
+      "selector": [
+        59,
+        59
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.002,
+        -0.002
+      ],
+      "cells": 1,
+      "lower_mm": 0.19998427750452466,
+      "pin": "sleeve index pin",
+      "selector": [
+        59,
+        117
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.002,
+        -0.002
+      ],
+      "cells": 1,
+      "lower_mm": 0.001993323910201163,
+      "pin": "stop pilot",
+      "selector": [
+        59,
+        117
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.002,
+        -0.2
+      ],
+      "cells": 1,
+      "lower_mm": 0.17318092936847945,
+      "pin": "sleeve index pin",
+      "selector": [
+        117,
+        117
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.002,
+        -0.2
+      ],
+      "cells": 4,
+      "lower_mm": 0.0006464940352240087,
+      "pin": "stop pilot",
+      "selector": [
+        117,
+        117
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.2,
+        -0.2
+      ],
+      "cells": 1,
+      "lower_mm": 0.2558547024043701,
+      "pin": "sleeve index pin",
+      "selector": [
+        117,
+        176
+      ],
+      "unclosed": []
+    },
+    {
+      "actual_q": [
+        -0.2,
+        -0.2
+      ],
+      "cells": 1,
+      "lower_mm": 0.19942026426483594,
+      "pin": "stop pilot",
+      "selector": [
+        117,
+        176
+      ],
+      "unclosed": []
+    }
+  ]
+}

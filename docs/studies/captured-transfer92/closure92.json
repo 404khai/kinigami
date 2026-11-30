@@ -1,0 +1,180 @@
+{
+  "cage_mortises_gap_and_overlap_mm3": [
+    [
+      "cage ground station 0",
+      0.0,
+      0.0
+    ],
+    [
+      "cage ground station 1",
+      0.0,
+      0.0
+    ],
+    [
+      "cage ground station 2",
+      0.0,
+      0.0
+    ]
+  ],
+  "dog_axial_stake_stop_negative_positive_mm": [
+    [
+      [
+        0.01599998474121094,
+        1.525878801089675e-08,
+        0.0
+      ],
+      [
+        0.016000013351440433,
+        0.0,
+        2.338078732612727e-10
+      ]
+    ],
+    [
+      [
+        0.01599998474121094,
+        1.525878801089675e-08,
+        0.0
+      ],
+      [
+        0.016000013351440433,
+        0.0,
+        2.338078624361716e-10
+      ]
+    ]
+  ],
+  "first_intentional_release": "Independent negative rotation of captured dog, then .45 keeper lift; spacer loses pill engagement after .100 axial retreat; at full .49 retreat both pins can leave.",
+  "ground_block_positive_volume_components": [
+    1.2343850010246635
+  ],
+  "initial_frictionless_lift_arm_mm": [
+    0.08199999999999999,
+    0.13999999999999999
+  ],
+  "initial_keeper_lift_to_stopped_toe_mm": [
+    [
+      0.0653271484375,
+      3.666684947749971e-05,
+      0.0
+    ],
+    [
+      0.06541015624999999,
+      0.0,
+      6.340350207150631e-10
+    ]
+  ],
+  "label": "exploratory",
+  "limits": "Capture and frictionless force direction only; no installed spring, authorization drive, shock, or force witness. Journal heads are geometric stops only, not strength or captivation under wear. No tooth rating or continuous loaded release. Gross rod chord clearance is not loaded roller skew.",
+  "path_residuals": [
+    {
+      "cells": 219,
+      "first_unclosed": [],
+      "lower_mm": 4.018503655826844e-06,
+      "parts": [
+        "stop pilot",
+        "transfer pilot pill"
+      ]
+    },
+    {
+      "cells": 152,
+      "first_unclosed": [],
+      "lower_mm": 2.9598896992697604e-05,
+      "parts": [
+        "sleeve index pin",
+        "transfer primary pill"
+      ]
+    },
+    {
+      "cells": 12,
+      "first_unclosed": [],
+      "lower_mm": 0.062260973707179035,
+      "parts": [
+        "spin return fork",
+        "transfer rotary catch"
+      ]
+    },
+    {
+      "cells": 13,
+      "first_unclosed": [],
+      "lower_mm": 0.09999999999999998,
+      "parts": [
+        "spin return fork",
+        "transfer guide block"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_mm": 0.1,
+      "parts": [
+        "dpin return fork",
+        "transfer primary pill"
+      ]
+    },
+    {
+      "cells": 166,
+      "first_unclosed": [],
+      "lower_mm": 0.0006758065591860331,
+      "parts": [
+        "transfer primary pill",
+        "transfer spacer"
+      ]
+    },
+    {
+      "cells": 166,
+      "first_unclosed": [],
+      "lower_mm": 0.0006758065591861728,
+      "parts": [
+        "transfer pilot pill",
+        "transfer spacer"
+      ]
+    },
+    {
+      "cells": 29,
+      "first_unclosed": [],
+      "lower_mm": 0.005937499899999563,
+      "parts": [
+        "transfer spacer",
+        "transfer keeper"
+      ]
+    },
+    {
+      "cells": 16,
+      "first_unclosed": [],
+      "lower_mm": 0.004683029081036155,
+      "parts": [
+        "transfer keeper",
+        "transfer rotary catch"
+      ]
+    },
+    {
+      "cells": 73,
+      "first_unclosed": [],
+      "lower_mm": 0.0056873895195272885,
+      "parts": [
+        "transfer rotary catch",
+        "transfer guide block"
+      ]
+    }
+  ],
+  "positive_stop_contact_angle_deg": [
+    [
+      6.4453125,
+      7.172290754152766e-06,
+      0.0
+    ],
+    [
+      6.4599609375,
+      0.0,
+      4.1537807104371267e-10
+    ]
+  ],
+  "relay_blank_volume_components_mm3": [
+    47.351950565762515
+  ],
+  "sensitivity": {
+    "comparison_pill_end_area_mm2": 0.017279999999999997,
+    "max_cumulative_centerline_slack_before_both_lands_fit_mm": 0.1771701105883663,
+    "max_free_master_rod_chord_tilt_deg": 0.8076403120335557,
+    "uniform_compression_MPa_per_N": 57.87037037037038
+  }
+}

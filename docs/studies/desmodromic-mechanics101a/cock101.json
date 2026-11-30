@@ -1,0 +1,150 @@
+{
+  "label": "exploratory",
+  "limited_to": "one plane, positive angle, 1deg grid to 45 then local bisection; 1e-9 mm3 threshold, not installed jam force",
+  "rows": [
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 1.3267689011991024,
+      "guest_vs_open_dogs_at_10deg_mm3": 2.3982586960357737,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 0.25,
+      "seat_vs_barrel_at_10deg_mm3": 26.32237652296631,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 1.9970254562795162,
+      "guest_vs_open_dogs_at_10deg_mm3": 1.8227862101772436,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 0.25,
+      "seat_vs_barrel_at_10deg_mm3": 21.659318282375015,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 4.8588282242417336,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.06785537581204527,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 1.0,
+      "seat_vs_barrel_at_10deg_mm3": 12.7260433964704,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 5.870010942220688,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.03246848711141527,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 1.0,
+      "seat_vs_barrel_at_10deg_mm3": 8.510872581082157,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 9.50400885939598,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 1.9,
+      "seat_vs_barrel_at_10deg_mm3": 0.05661263766242957,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 10.442161984741688,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 1.9,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 12.838671077042818,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 2.5,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 13.71156271547079,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 2.5,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 18.16277240216732,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 3.4,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 18.913424853235483,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 3.4,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 20.012620478868484,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 3.7,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 20.716574892401695,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 3.7,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 27.690296590328217,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 4.9,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 28.18456181138754,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 4.9,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.8977479748427868,
+      "first_detected_stock_overlap_deg": 31.30473430454731,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 5.45,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.0
+    },
+    {
+      "disk_backoff_for_10deg_mm": 0.9418297195807099,
+      "first_detected_stock_overlap_deg": 31.694945268332958,
+      "guest_vs_open_dogs_at_10deg_mm3": 0.0,
+      "neck_head_tip_vs_barrel_at_10deg_mm3": 0.0,
+      "s_mm": 5.45,
+      "seat_vs_barrel_at_10deg_mm3": 0.0,
+      "y_mm": 0.25
+    }
+  ]
+}

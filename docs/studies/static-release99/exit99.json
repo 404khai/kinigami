@@ -1,0 +1,168 @@
+{
+  "adverse_release_proved": false,
+  "axial_only_service": {
+    "axial_force_equals_net_compression": true,
+    "center_in_hull": true,
+    "compression_range_N": [
+      0,
+      5.401502819999999
+    ]
+  },
+  "boss_face_x_mm": 0.7,
+  "box_scale_at_20N_compression_dry": [
+    {
+      "box_fraction": 0.07036769511688591,
+      "count": 32,
+      "facets": 32,
+      "outer": false,
+      "worst_signs": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "box_fraction": 0.07070388077298123,
+      "count": 32,
+      "facets": 32,
+      "outer": true,
+      "worst_signs": [
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    }
+  ],
+  "box_scale_including_zero_compression": 0,
+  "counterexample": [
+    -20,
+    33.759392625,
+    54.01502819999999,
+    0,
+    0,
+    0
+  ],
+  "face_area_mm2": 30.516769719832944,
+  "first_face_contact_mm": 1.15,
+  "full_service_lateral_at_max_compression_N": {
+    "available": 1.2423456486,
+    "deficit": 0.6673739877101297,
+    "required": 1.9097196363101296
+  },
+  "hull_area_mm2": 125.39006308734808,
+  "label": "exploratory",
+  "last_axial_overlap_with_pilot_mm": 6.76,
+  "level_pose_checks": [
+    {
+      "advance_mm": 0.0,
+      "nonboss_gap_lower_mm": 0.0003569593801356526,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 3.5,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 6.75,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 6.76,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 6.761,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 6.8549999999999995,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    },
+    {
+      "advance_mm": 6.949999999999999,
+      "nonboss_gap_lower_mm": 0.020000000000000462,
+      "other_touches": []
+    }
+  ],
+  "mass_g": 137.7,
+  "max_guest_travel_mm": 6.949999999999999,
+  "max_radius_mm": 6.32,
+  "net_table_box": [
+    -20,
+    1.3503757049999998,
+    33.759392625,
+    54.01502819999999,
+    62.11728242999999,
+    68.59908581399999,
+    92.54399683936782
+  ],
+  "remaining_driven_travel_mm": 0.1899999999999995,
+  "ring_at_max_compression": {
+    "centered_zero_compression_wrench_support": "zero",
+    "compression_N": 20,
+    "dry_capacity_N": 4.6000000000000005,
+    "dry_deficit_N": 59.09709461078816,
+    "dry_roll_capacity_Nmm": 29.072000000000006,
+    "normal_load_needed_for_force_only_N": 276.94388961212246,
+    "old_witness_deficit_N": 26.9,
+    "pure_tip_bound_Nmm": 126.4,
+    "required_lateral_N": 63.69709461078816,
+    "required_mu_for_force_only": 3.184854730539408,
+    "required_roll_Nmm": 62.11728242999999,
+    "zero_mu_deficit_N": 63.69709461078816
+  },
+  "ring_front_x_home": -0.45000000000000007,
+  "scope": "Equilibrium is necessary; feasible pressure rays do not ensure an elastic path, friction sharing or stability. Only the centered axial case is statically admissible throughout a separated straight corridor with ideal alignment; no lateral reaction from a noncontacting taper. No assertion that another pose jams, that an unsupported external load persists after service ends, or that every 60 mm design fails.",
+  "service_box": [
+    -5.401502819999999,
+    5.401502819999999,
+    1.3503757049999998,
+    1.3503757049999998,
+    62.11728242999999,
+    68.59908581399999,
+    52.2
+  ],
+  "taper_comparison": [
+    {
+      "axial_per_normal": -0.07911490822946363,
+      "axial_per_radial": -0.0773320444659254,
+      "deg": 8.530765609948144
+    },
+    {
+      "axial_per_normal": 0.12589084054490976,
+      "axial_per_radial": 0.1236214894932292,
+      "deg": 20.0
+    },
+    {
+      "axial_per_normal": 0.21416747072226994,
+      "axial_per_radial": 0.21341837495005164,
+      "deg": 25.0
+    },
+    {
+      "axial_per_normal": 0.30081415712957904,
+      "axial_per_radial": 0.30663238277943433,
+      "deg": 30.0
+    }
+  ],
+  "tip_flank_mesh": {
+    "inclined_facets": 23,
+    "sample_axial_band_mm": [
+      -6.75,
+      -6.7
+    ],
+    "straight_axial_per_normal": -0.23,
+    "straight_facets": 51
+  },
+  "torque_and_force_origins": "guest ball-pattern origin; terminal face +0.70 mm",
+  "velocity_credit": 0,
+  "weight_N": 1.3503757049999998
+}

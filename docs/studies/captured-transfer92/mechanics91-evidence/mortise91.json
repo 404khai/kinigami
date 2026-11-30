@@ -1,0 +1,146 @@
+{
+  "label": "exploratory",
+  "stations": [
+    {
+      "station": 0,
+      "seat_volume": 1.3555996887813582,
+      "rows": [
+        {
+          "div": 0,
+          "face_cells": 32,
+          "feasible": true,
+          "min_necessary_MPa": 175.66098862341718,
+          "virtual_twist": [
+            -0.0,
+            3.9716563327600936,
+            15.83797771624224,
+            -2.336268431035349,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 175.66098862341713,
+          "eq_max_residual": 5.894396082339881e-11
+        },
+        {
+          "div": 1,
+          "face_cells": 128,
+          "feasible": true,
+          "min_necessary_MPa": 219.9106636044071,
+          "virtual_twist": [
+            -0.0,
+            5.200014397265585,
+            20.142352724792385,
+            -3.0588319983915206,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 219.91066360440684,
+          "eq_max_residual": 1.1368683772161603e-13
+        },
+        {
+          "div": 2,
+          "face_cells": 512,
+          "feasible": true,
+          "min_necessary_MPa": 254.17730584510053,
+          "virtual_twist": [
+            -0.0,
+            6.151246386155055,
+            23.475630959064933,
+            -3.618380227150034,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 254.1773058450996,
+          "eq_max_residual": 1.0801515931690986e-13
+        },
+        {
+          "div": 3,
+          "face_cells": 2048,
+          "feasible": true,
+          "min_necessary_MPa": 276.4851788562901,
+          "virtual_twist": [
+            -0.0,
+            6.770506431048738,
+            25.64562319346045,
+            -3.9826508417933737,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 276.4851788562844,
+          "eq_max_residual": 6.661338147750939e-13
+        }
+      ]
+    },
+    {
+      "station": 1,
+      "seat_volume": 1.355599688781358,
+      "rows": [
+        {
+          "div": 0,
+          "face_cells": 32,
+          "feasible": true,
+          "min_necessary_MPa": 371.34116788504843,
+          "virtual_twist": [
+            -0.0,
+            4.229041153664909,
+            -15.784274188237656,
+            2.4876712668617285,
+            -0.0,
+            -1.5082701279508234e-13
+          ],
+          "dual_ratio_MPa": 371.34116788446426,
+          "eq_max_residual": 1.90013338396966e-10
+        },
+        {
+          "div": 1,
+          "face_cells": 128,
+          "feasible": true,
+          "min_necessary_MPa": 477.6367661449086,
+          "virtual_twist": [
+            -0.0,
+            5.439594947241527,
+            -20.30248820014558,
+            3.199761733671486,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 477.6367661449085,
+          "eq_max_residual": 2.7711166694643907e-13
+        },
+        {
+          "div": 2,
+          "face_cells": 512,
+          "feasible": true,
+          "min_necessary_MPa": 557.8969353104444,
+          "virtual_twist": [
+            -0.0,
+            6.361532201875508,
+            -23.696707451986214,
+            3.742077765809114,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 557.8969353104429,
+          "eq_max_residual": 1.548903938441981e-08
+        },
+        {
+          "div": 3,
+          "face_cells": 2048,
+          "feasible": true,
+          "min_necessary_MPa": 608.8522225702569,
+          "virtual_twist": [
+            -0.0,
+            6.942560130589145,
+            -25.86103648644453,
+            4.08385890034655,
+            -0.0,
+            -0.0
+          ],
+          "dual_ratio_MPa": 608.8522225702541,
+          "eq_max_residual": 1.4921397450962104e-13
+        }
+      ]
+    }
+  ],
+  "scope": "As-meshed exact matching closed mortise, six static equations at frictionless rod and joint, rigid materials, no adhesive or mechanical ties. Each triangle may concentrate all its admissible pressure arbitrarily at its vertices. This grants more support than real unilateral contacts; not a predicted peak or material Von Mises. Free-station friction/load splits, elastic socket flexibility, yield and joint fatigue remain open."
+}

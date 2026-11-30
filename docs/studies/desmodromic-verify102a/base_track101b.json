@@ -1,0 +1,82 @@
+{
+  "baseline_pin_diameter_mm": 1.2,
+  "label": "exploratory",
+  "mass_g": 56.817526856131884,
+  "material": "bronze",
+  "rows": [
+    {
+      "clock": 0,
+      "theta_deg": 0,
+      "wall_in_mm": 0.04500078754499556,
+      "wall_out_mm": 0.04500065939500928
+    },
+    {
+      "clock": 0,
+      "theta_deg": 7.25,
+      "wall_in_mm": 0.0438700252212584,
+      "wall_out_mm": 0.04324749736115337
+    },
+    {
+      "clock": 0,
+      "theta_deg": 14.5,
+      "wall_in_mm": 0.04428891465067865,
+      "wall_out_mm": 0.046028972975909715
+    },
+    {
+      "clock": 0,
+      "theta_deg": 15,
+      "wall_in_mm": 0.042787437327206135,
+      "wall_out_mm": 0.05735862944275141
+    },
+    {
+      "clock": 120,
+      "theta_deg": 0,
+      "wall_in_mm": 0.043987864255905146,
+      "wall_out_mm": 0.04325157701969147
+    },
+    {
+      "clock": 120,
+      "theta_deg": 7.25,
+      "wall_in_mm": 0.045251036062836654,
+      "wall_out_mm": 0.04476269176229835
+    },
+    {
+      "clock": 120,
+      "theta_deg": 14.5,
+      "wall_in_mm": 0.04355265451595188,
+      "wall_out_mm": 0.045024965889751925
+    },
+    {
+      "clock": 120,
+      "theta_deg": 15,
+      "wall_in_mm": 0.042238553706556554,
+      "wall_out_mm": 0.057045231852680456
+    },
+    {
+      "clock": 240,
+      "theta_deg": 0,
+      "wall_in_mm": 0.043987864255905146,
+      "wall_out_mm": 0.04325157701969147
+    },
+    {
+      "clock": 240,
+      "theta_deg": 7.25,
+      "wall_in_mm": 0.04390613101422788,
+      "wall_out_mm": 0.04338168613612652
+    },
+    {
+      "clock": 240,
+      "theta_deg": 14.5,
+      "wall_in_mm": 0.04530172469094396,
+      "wall_out_mm": 0.04712476721033454
+    },
+    {
+      "clock": 240,
+      "theta_deg": 15,
+      "wall_in_mm": 0.04209758583456279,
+      "wall_out_mm": 0.05878200568258763
+    }
+  ],
+  "shoulder_angle_deg": 0,
+  "unchanged_root": "7b08990"
+}

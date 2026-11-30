@@ -1,0 +1,6 @@
+numpy==2.2.6
+scipy==1.15.3
+manifold3d==3.2.1
+meshpy==2025.1.1
+scikit-fem==11.0.0
+shapely==2.0.7

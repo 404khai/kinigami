@@ -1,0 +1,503 @@
+{
+  "label": "exploratory",
+  "limited_to": "aligned guest, one real unslotted +Y bore facet, unrotated sliding, sticking disk; no claim every alternate cocked configuration jams",
+  "moment_datum": "moving pusher face center",
+  "side_contact": [
+    {
+      "bore_interval_x_mm": [
+        -13.6,
+        -12.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.0,
+      "mass_g": 66.841,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 20.000000000000004,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -13.6,
+        -12.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.0,
+      "mass_g": 66.841,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 22.5947233702178,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.225614764663927,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.22561476466447,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.0
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.9,
+      "mass_g": 66.841,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 20.000000000000004,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.0
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.9,
+      "mass_g": 66.841,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 22.5947233702178,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.225614764663927,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.22561476466447,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.6
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 2.5,
+      "mass_g": 66.841,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 20.000000000000004,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.6
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 2.5,
+      "mass_g": 66.841,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 22.594723370217803,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.228931672106533,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.231580206546568,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -14.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 3.0,
+      "mass_g": 66.841,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 20.000000000000004,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": false,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": null,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -14.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 3.0,
+      "mass_g": 66.841,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 22.594723370217803,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.24153182412428,
+          "roll_Nmm": 30.152369461899998
+        },
+        {
+          "feasible": true,
+          "lateral_N": 16.422318761318103,
+          "min_disk_force_N": 23.238498135765724,
+          "roll_Nmm": -30.152369461899998
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -13.6,
+        -12.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.0,
+      "mass_g": 80.0,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 20.0,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -13.6,
+        -12.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.0,
+      "mass_g": 80.0,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 23.301349670536595,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.329252444910693,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.329252444910686,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.0
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.9,
+      "mass_g": 80.0,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 20.0,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.0
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 1.9,
+      "mass_g": 80.0,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 23.301349670536595,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.329252444910693,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.329252444910686,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.6
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 2.5,
+      "mass_g": 80.0,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 20.0,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -13.6
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 2.5,
+      "mass_g": 80.0,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 23.301349670536588,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.34478161959595,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.34449673788967,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -14.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 3.0,
+      "mass_g": 80.0,
+      "mu": 0.0,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 20.0,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": false,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": null,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    },
+    {
+      "bore_interval_x_mm": [
+        -14.5,
+        -14.1
+      ],
+      "full_box_corners_feasible_of_64": 0,
+      "guest_displacement_mm": 3.0,
+      "mass_g": 80.0,
+      "mu": 0.23,
+      "radial_offset_mm": 0.4989294616193017,
+      "selected_witnesses": [
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 23.301349670536588,
+          "roll_Nmm": 0.0
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.398946914827313,
+          "roll_Nmm": 36.088472
+        },
+        {
+          "feasible": true,
+          "lateral_N": 19.655383685244807,
+          "min_disk_force_N": 24.39854550602688,
+          "roll_Nmm": -36.088472
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1730 @@
+{
+  "bore_full_radius_trailing_edge_exit_mm": 3.4,
+  "cases": [
+    {
+      "F_lateral_N": 30.91922658590916,
+      "M_bend_resultant_Nmm": 55.91755284274933,
+      "dry_45deg_lateral_minus_bound": -1.0288253621427934,
+      "dry_45deg_max_transverse_at_20N": 31.948051948051955,
+      "faceted_dry_funnel_max_transverse_at_20N": 32.024308506025484,
+      "hypothetical_external_fixture": {
+        "max_plane_radial_N": 20.765086635895877,
+        "net_axial_range_N": [
+          -20.0,
+          0.6554862926499999
+        ],
+        "opposed_roll_pad_5mm_radius_force_each_N": 3.01523694619,
+        "radial_plane_spacing_mm": 10.0
+      },
+      "ideal_ejector_N": 54.3978964980529,
+      "mass_g": 66.841,
+      "pusher_only_cone": [
+        {
+          "all_signs_satisfiable_of_32_by_compression_N": {
+            "-0.6554862926499999": 0,
+            "0.0": 0,
+            "20.0": 0
+          },
+          "friction_polygon": "inner",
+          "limiting_signs": [
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "worst_5D_box_fraction_at_20N": 0.14193337589064509
+        },
+        {
+          "all_signs_satisfiable_of_32_by_compression_N": {
+            "-0.6554862926499999": 0,
+            "0.0": 0,
+            "20.0": 0
+          },
+          "friction_polygon": "outer",
+          "limiting_signs": [
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "worst_5D_box_fraction_at_20N": 0.14463202306725276
+        }
+      ],
+      "pusher_terminal_dry_deficit_N": 26.31922658590916,
+      "single_side_bore_drag_only_total_axial_N": 27.111422114759108,
+      "table_box": [
+        -20.0,
+        0.6554862926499999,
+        16.387157316249997,
+        26.219451705999997,
+        30.152369461899998,
+        33.29870366661999,
+        44.92181040479437
+      ],
+      "terminal_roll_dry_bound_Nmm": 23.000000000000004,
+      "terminal_roll_required_Nmm": 30.152369461899998,
+      "zero_compression_max_cone_normal_N": 0.0
+    },
+    {
+      "F_lateral_N": 37.00630042747316,
+      "M_bend_resultant_Nmm": 66.92605178587914,
+      "dry_45deg_lateral_minus_bound": 5.058248479421202,
+      "dry_45deg_max_transverse_at_20N": 31.948051948051955,
+      "faceted_dry_funnel_max_transverse_at_20N": 32.024308506025484,
+      "hypothetical_external_fixture": {
+        "max_plane_radial_N": 24.85311307239075,
+        "net_axial_range_N": [
+          -20.0,
+          0.784532
+        ],
+        "opposed_roll_pad_5mm_radius_force_each_N": 3.6088472000000005,
+        "radial_plane_spacing_mm": 10.0
+      },
+      "ideal_ejector_N": 54.3978964980529,
+      "mass_g": 80.0,
+      "pusher_only_cone": [
+        {
+          "all_signs_satisfiable_of_32_by_compression_N": {
+            "-0.784532": 0,
+            "0.0": 0,
+            "20.0": 0
+          },
+          "friction_polygon": "inner",
+          "limiting_signs": [
+            1,
+            1,
+            -1,
+            -1,
+            -1
+          ],
+          "worst_5D_box_fraction_at_20N": 0.1185871097238326
+        },
+        {
+          "all_signs_satisfiable_of_32_by_compression_N": {
+            "-0.784532": 0,
+            "0.0": 0,
+            "20.0": 0
+          },
+          "friction_polygon": "outer",
+          "limiting_signs": [
+            1,
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "worst_5D_box_fraction_at_20N": 0.12084186317297885
+        }
+      ],
+      "pusher_terminal_dry_deficit_N": 32.406300427473155,
+      "single_side_bore_drag_only_total_axial_N": 28.511449098318828,
+      "table_box": [
+        -20.0,
+        0.784532,
+        19.6133,
+        31.38128,
+        36.088472,
+        39.8542256,
+        53.76557550580557
+      ],
+      "terminal_roll_dry_bound_Nmm": 23.000000000000004,
+      "terminal_roll_required_Nmm": 36.088472,
+      "zero_compression_max_cone_normal_N": 0.0
+    }
+  ],
+  "datum_for_disc_lp": "pusher face center; pure-force deficit independent of moment datum",
+  "full_box_escape": false,
+  "head_bounding_sphere_radius_mm": 6.841235268575406,
+  "label": "exploratory",
+  "max_centered_guest_travel_from_5p5_pusher_mm": 5.45,
+  "minimum_bore_apothem_mm": 7.284370139641805,
+  "nominal_disk_to_tip_gap_mm": 0.05,
+  "one_side_dry_no_selfstress_slack": 0.007690453136986658,
+  "one_side_normals_cone_half_angle_deg": 73.66202269736435,
+  "open_gap_at_end_mm": 0.25,
+  "opposite_flat_bore_diametral_spare_mm": 0.8862697421327983,
+  "short_funnel": {
+    "closed_dog_vs_guest_gap_mm": 0.050000000000000044,
+    "crown_edge_R_mm": 6.758513150094479,
+    "crown_equatorial_R_mm": 6.8,
+    "length_mm": 1.0,
+    "open_dog_vs_stock_overlap_mm3": 0.0,
+    "retract_mm": 2.85,
+    "root_axial_thickness_mm": 0.2,
+    "section_modulus_ratio": 0.01306122448979592
+  },
+  "single_side_bore_quasistatic_full_box": false,
+  "tip_final_bore_exit_mm": 3.7,
+  "tip_final_mouth_exit_mm": 5.2,
+  "variant_pose_tests": {
+    "baseline": {
+      "0": [
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.09999999999999964,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 10.20653601381061,
+          "dog_gap_mm": 0.09999999999999964,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 7.917701549867615,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.0512307513607666,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946744,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 13.915834025259963,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.3678353529234907,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494576,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 29.71111080059073,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 3.8324015053510885,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375649,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 26.2262599193919,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 5.007611266976049,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803905,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 20.736634690528472,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 2.3314982164874927,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941433,
+          "tilt_deg": -10
+        }
+      ],
+      "0.25": [
+        {
+          "barrel_gap_mm": 0.2119045738091915,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.34999999999999964,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 2.3510837633724075,
+          "dog_gap_mm": 0.17564755214562588,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 1.2166572683169632,
+          "dog_gap_mm": 0.10439994998654241,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946735,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 7.6403888403687885,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.06313760663502747,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494572,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 26.32237652296629,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 2.3982586960357724,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375647,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 23.752007245100522,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 4.642161750415032,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.2299829078039,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 17.226849205541143,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 1.2680601696330354,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414335,
+          "tilt_deg": -10
+        }
+      ],
+      "1.0": [
+        {
+          "barrel_gap_mm": 0.49892946161930096,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6000000000000002,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.00997858923238527,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.17564755214562588,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.43966948986987947,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5804388941598696,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467432,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.13850997228123324,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.34786193998976606,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494576,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 12.726043396470383,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.06785537581204529,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375635,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 16.4562150815498,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 1.1739972914192274,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803898,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 4.803252872789226,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.0007558111040494725,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941433,
+          "tilt_deg": -10
+        }
+      ],
+      "1.9": [
+        {
+          "barrel_gap_mm": 0.498929461619301,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6000000000000005,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.00997858923238564,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.17564755214562558,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.47690902536657304,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5804388941598688,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946751,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.20983763021764631,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.3462913733071092,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749457,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.05661263766242584,
+          "dog_gap_mm": 0.5646926597524137,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375643,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 3.811865821107232,
+          "dog_gap_mm": 0.13661361319346427,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803905,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.002652737593651496,
+          "dog_gap_mm": 0.14034021189803905,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414335,
+          "tilt_deg": -10
+        }
+      ],
+      "2.5": [
+        {
+          "barrel_gap_mm": 0.49892946161930096,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6000000000000005,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.009978589232385742,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.17564755214562588,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.47690902536657304,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5804388941598688,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467455,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.20983763021764631,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.3462913733071092,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749458,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.4161805095246963,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5646926597524137,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375645,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.04085003654430434,
+          "dog_gap_mm": 0.5232370628600747,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803905,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0700166220802073,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.24249909019809718,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941435,
+          "tilt_deg": -10
+        }
+      ],
+      "3.4": [
+        {
+          "barrel_gap_mm": 0.4989294616193011,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6082762530298225,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.009978589232386032,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.20211893175739423,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.49474545010544324,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6083515305201664,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467446,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.4291636228956516,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6087519531530957,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494574,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.4905439589144651,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6102529512468351,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375647,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.4452450198771117,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.612996098108146,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803908,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.41499574581317283,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6102529512468351,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414335,
+          "tilt_deg": -10
+        }
+      ],
+      "3.7": [
+        {
+          "barrel_gap_mm": 0.5821774709414013,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7211102550927985,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.21896805960283305,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.40704428769560913,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.5320704391839569,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6554338053253173,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467077,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.5661225621367475,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7226972577272055,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494528,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.5294391994159431,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6889471852282213,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375631,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.5516008803076118,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6866913568876681,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803873,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.5541335274782154,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7066689530460928,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941428,
+          "tilt_deg": -10
+        }
+      ],
+      "4.9": [
+        {
+          "barrel_gap_mm": 1.441271090267067,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5811388300841902,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.2078560707124026,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3842834225194374,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.2852491075394827,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.4466847017853244,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467437,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.2378461741655435,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.4081064783682773,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494572,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.8029757862889056,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.9854904678716981,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375647,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.0596267181621084,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3537920087048396,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.22998290780391,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.1711480995604662,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3498040609830892,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941434,
+          "tilt_deg": -10
+        }
+      ],
+      "5.2": [
+        {
+          "barrel_gap_mm": 1.6991946197065293,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8357559750685817,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.4197606445215953,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6692035807121082,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.5251691743112472,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6868335387747668,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467095,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.4663431666029203,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.63574470195252,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749453,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.9661385354813573,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.1839920320259172,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375627,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.2070862060721241,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.4239774458752077,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.22998290780387,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.3446779195728662,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5050720523665209,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414274,
+          "tilt_deg": -10
+        }
+      ],
+      "5.45": [
+        {
+          "barrel_gap_mm": 1.9234766324651873,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 2.057304061144098,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.596347789362589,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.910167687367296,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.7394072156344236,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8999999180259175,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946714,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.6575173629779245,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8254432216060552,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494537,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 1.1450838215147923,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3691501868043756,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375617,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.3369082935188148,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.513572076301632,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803876,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.497351758108018,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6649478650544234,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941429,
+          "tilt_deg": -10
+        }
+      ],
+      "5.5": [
+        {
+          "barrel_gap_mm": 1.9690765235611387,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 2.102379604162864,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.6316652183307885,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.9586323273810544,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.7833722976729982,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.9436867413992158,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946743,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.6957522022529257,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8633829255367609,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494556,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 1.1839660535697354,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.4085876807822713,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375647,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.3629936095275055,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5357532884287715,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803908,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.5286086646279422,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6989461997505917,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941433,
+          "tilt_deg": -10
+        }
+      ]
+    },
+    "crown": {
+      "0": [
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.09999999999999964,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 10.20653601381061,
+          "dog_gap_mm": 0.09999999999999964,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 7.917701549867615,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.0512307513607666,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467512,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 13.915834025259963,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 0.3678353529234907,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494578,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 29.71111080059073,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 3.8324015053510885,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375649,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 26.2262599193919,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 5.007611266976049,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.22998290780389,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 20.7339819342204,
+          "dog_gap_mm": 0.0,
+          "dog_overlap_mm3": 2.3314982164874927,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941433,
+          "tilt_deg": -10
+        }
+      ],
+      "1.9": [
+        {
+          "barrel_gap_mm": 0.49892946161930013,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5999999999999996,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.009978589232386047,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.1756475521456261,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.4987910333866025,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.5999999999999996,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409467574,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.24931181044003514,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.38364930569158223,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749458,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 0.05661263766242584,
+          "dog_gap_mm": 0.5999999999999996,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375643,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.0,
+          "barrel_overlap_mm3": 3.811865821107232,
+          "dog_gap_mm": 0.13661361319346427,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.2299829078039,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.022999951399835947,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.18135435295067698,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414335,
+          "tilt_deg": -10
+        }
+      ],
+      "3.4": [
+        {
+          "barrel_gap_mm": 0.5374433608084949,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6492344558029164,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.05110237793492757,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.2390551161429284,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.5357981837080628,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6487142088234071,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946754,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.46507259334078266,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6496801667508538,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749458,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.530549292268355,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6488388184541911,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375647,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.4819318296899579,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6536586225986163,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803905,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.45290177878029303,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6510868168740483,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414335,
+          "tilt_deg": -10
+        }
+      ],
+      "3.7": [
+        {
+          "barrel_gap_mm": 0.6180241023136349,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7559797474811805,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.23454977138027097,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.4256024461905121,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.5731840628955028,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6954873134371885,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9227366409466957,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.6015065996752504,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7574936995963275,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.31129518749452,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.5664427216372631,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.6890944250061327,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375631,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.5886759377556453,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7265891262043158,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803873,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.588836561548409,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 0.7454345538402146,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941428,
+          "tilt_deg": -10
+        }
+      ],
+      "5.2": [
+        {
+          "barrel_gap_mm": 1.6991946197065293,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8357559750685815,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.4197606445215953,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.669203580712108,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.5251691743112472,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6868335387747668,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946701,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.48290100619978,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6457867853347916,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494514,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 1.0019516281893104,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.2181183383889551,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375627,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.2465166267218042,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.4636728963429002,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803862,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.3816276495462323,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.541974831263848,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.946316599414274,
+          "tilt_deg": -10
+        }
+      ],
+      "5.45": [
+        {
+          "barrel_gap_mm": 1.9234766324651873,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 2.057304061144098,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.5963477893625904,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.9101676873672957,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.7394072156344236,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8999999180259175,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.922736640946705,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.6616170193872295,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.8257487425141599,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.311295187494528,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 1.1769887050119416,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3998478999827138,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 15.272774524375617,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.376230465530199,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5540915030674032,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 27.229982907803866,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.5333426958980083,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6993228809562526,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.94631659941429,
+          "tilt_deg": -10
+        }
+      ]
+    },
+    "direct_short_funnel": {
+      "0": [
+        {
+          "barrel_gap_mm": 0.5209900264608956,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5508062419270818,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.11301577269823546,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.126757476856239,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.5050741448557606,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5508116521102058,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.907769822704298,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.5012077399469335,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3348974633137434,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.211085012210134,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.5029017432385726,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.550946563029344,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621998,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.48893003586129,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.417300598275844,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289024,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.48871562486258724,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.1837008767606974,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.41522196515857,
+          "tilt_deg": -10
+        }
+      ],
+      "0.25": [
+        {
+          "barrel_gap_mm": 0.6394768234046679,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5499999999999996,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.28960291753922984,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.125647552145625,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.5378847237228067,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5448057012318692,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9077698227042985,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.6065472148312794,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3321439397770658,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.211085012210134,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.5228362338611647,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5499999999999998,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621998,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.5668316512847454,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5403956617483292,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289024,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.5905350520927451,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.2558030866415106,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.41522196515857,
+          "tilt_deg": -10
+        }
+      ],
+      "0.5": [
+        {
+          "barrel_gap_mm": 0.812300866268573,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5499999999999996,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.4661900623802242,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.125647552145625,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.6582138319047475,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5447952232536062,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9077698227042985,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.7193612641705418,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3492715770301529,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.211085012210134,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.5466289441475538,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5499999999999998,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621996,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.6527576074454696,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5499999999999998,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289028,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.7017444015299455,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.37017952570462,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.41522196515857,
+          "tilt_deg": -10
+        }
+      ],
+      "0.99": [
+        {
+          "barrel_gap_mm": 1.158411670156922,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.561601741802307,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.8123008662685736,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.141570151874793,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.000606816375639,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5602406500866193,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9077698227042985,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.9668707358562932,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5068682607472315,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.21108501221013,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.624961563839118,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5621155669125746,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621996,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.8425941707284463,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.56276951451811,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289035,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.9349819411081348,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5621155669125746,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.415221965158565,
+          "tilt_deg": -10
+        }
+      ],
+      "1.0": [
+        {
+          "barrel_gap_mm": 1.1654751559505616,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5628499608087778,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.8193643520622134,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.1432770493854225,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.0076703021692783,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5605429346192305,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.907769822704299,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 0.9726295150820982,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5115680733203465,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.21108501221013,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.6269835132777652,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5633900990312772,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621996,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.8458443411373023,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.564076712780604,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289024,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.939573405870193,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5633900990312772,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.415221965158565,
+          "tilt_deg": -10
+        }
+      ],
+      "1.05": [
+        {
+          "barrel_gap_mm": 1.2007925849187608,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5700318468107577,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 0.8546817810304126,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.153075197743598,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.0429877311374771,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5620543572822851,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.907769822704299,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.0024240332197616,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5358282669137782,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.21108501221013,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.6374993240362508,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5707025143359234,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621996,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 0.8636499371135219,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.571551145600941,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289035,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 0.9637598036437336,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.5707025143359234,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.415221965158565,
+          "tilt_deg": -10
+        }
+      ],
+      "1.5": [
+        {
+          "barrel_gap_mm": 1.5186494456325508,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.7007351351694944,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.1725386417442025,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.3255498525711653,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 0.0,
+          "tilt_deg": 0
+        },
+        {
+          "barrel_gap_mm": 1.3608445918512675,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6378953709387063,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 2.9077698227042976,
+          "tilt_deg": 2
+        },
+        {
+          "barrel_gap_mm": 1.3123628664515146,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.7011661107337739,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.25,
+          "pusher_overlap_at_flat_nominal_mm3": 8.211085012210132,
+          "tilt_deg": 5
+        },
+        {
+          "barrel_gap_mm": 0.8038320963884323,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6017541113742297,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0,
+          "pusher_overlap_at_flat_nominal_mm3": 14.889010582621998,
+          "tilt_deg": 10
+        },
+        {
+          "barrel_gap_mm": 1.061409189517012,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6781802997154303,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": 0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 26.104127197289024,
+          "tilt_deg": 15
+        },
+        {
+          "barrel_gap_mm": 1.2000767989135925,
+          "barrel_overlap_mm3": 0.0,
+          "dog_gap_mm": 1.6988066771963435,
+          "dog_overlap_mm3": 0.0,
+          "offset_mm": -0.49,
+          "pusher_overlap_at_flat_nominal_mm3": 18.41522196515857,
+          "tilt_deg": -10
+        }
+      ]
+    }
+  },
+  "zero_velocity_credit": true
+}

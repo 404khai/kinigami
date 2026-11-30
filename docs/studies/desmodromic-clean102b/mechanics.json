@@ -1,0 +1,176 @@
+{
+ "label": "exploratory",
+ "limits": "Hertz homogeneous centerline line-contact sensitivities only, assigned effective radius, length and force; no edge loading, Hertz surface tangential traction, true tooth patch, pressure fit, tilt, fatigue or shock. Negative normal projection is a local frictionless sign, not a six-DOF installed retention guarantee.",
+ "slot": [
+  {
+   "E_MPa": 197000,
+   "cap": 2500,
+   "free_residual_N": 5.140332604014475e-14,
+   "global_force_balance_N": [
+    1.7763568394002505e-14,
+    6.240954467830856e-14,
+    -2.4867870891849553e-16
+   ],
+   "hot_tet_edge_matrix_condition": 6.899758280865254,
+   "hotspot_xyz_mm": [
+    -14.049999999999999,
+    -1.70427282,
+    7.38840788671875
+   ],
+   "linear_tets": 9137,
+   "mat": "H1025",
+   "max_vm_MPa": 31.453839179099788,
+   "nodes": 3062,
+   "nu": 0.3,
+   "patches": [
+    {
+     "area_mm2": 0.7600000000000007,
+     "average_traction_MPa": [
+      -42.705523600298925,
+      0.0,
+      0.0
+     ],
+     "x": -13.9
+    },
+    {
+     "area_mm2": 0.3380000000000018,
+     "average_traction_MPa": [
+      38.29548995289469,
+      0.0,
+      0.0
+     ],
+     "x": -12.05
+    }
+   ],
+   "volume_p999_vm_MPa": 14.854457654434642,
+   "volume_ratio": 1.0000000004857534,
+   "volume_target": 0.65
+  },
+  {
+   "E_MPa": 197000,
+   "cap": 5200,
+   "free_residual_N": 6.70019595361282e-14,
+   "global_force_balance_N": [
+    -4.263256414560601e-14,
+    1.5531721576585627e-14,
+    -5.765658385741084e-14
+   ],
+   "hot_tet_edge_matrix_condition": 7.846364826432436,
+   "hotspot_xyz_mm": [
+    -14.2,
+    -1.672345475,
+    7.30443403640625
+   ],
+   "linear_tets": 15314,
+   "mat": "H1025",
+   "max_vm_MPa": 30.624604452281574,
+   "nodes": 4626,
+   "nu": 0.3,
+   "patches": [
+    {
+     "area_mm2": 0.7600000000000007,
+     "average_traction_MPa": [
+      -42.705523600298925,
+      0.0,
+      0.0
+     ],
+     "x": -13.9
+    },
+    {
+     "area_mm2": 0.33800000000000185,
+     "average_traction_MPa": [
+      38.295489952894684,
+      0.0,
+      0.0
+     ],
+     "x": -12.05
+    }
+   ],
+   "volume_p999_vm_MPa": 16.6506656141013,
+   "volume_ratio": 1.0000000004883725,
+   "volume_target": 0.2925
+  },
+  {
+   "E_MPa": 197000,
+   "cap": 8500,
+   "free_residual_N": 8.153200337090993e-14,
+   "global_force_balance_N": [
+    9.237055564881302e-14,
+    -2.5120133768571976e-14,
+    9.527523610399544e-14
+   ],
+   "hot_tet_edge_matrix_condition": 6.413665216751726,
+   "hotspot_xyz_mm": [
+    -13.975,
+    1.6250995937500001,
+    7.18756190640625
+   ],
+   "linear_tets": 26284,
+   "mat": "H1025",
+   "max_vm_MPa": 38.164787510985,
+   "nodes": 7206,
+   "nu": 0.3,
+   "patches": [
+    {
+     "area_mm2": 0.7600000000000005,
+     "average_traction_MPa": [
+      -42.70552360029894,
+      0.0,
+      0.0
+     ],
+     "x": -13.9
+    },
+    {
+     "area_mm2": 0.3380000000000017,
+     "average_traction_MPa": [
+      38.295489952894705,
+      0.0,
+      0.0
+     ],
+     "x": -12.05
+    }
+   ],
+   "volume_p999_vm_MPa": 17.039342800919925,
+   "volume_ratio": 1.0000000004880996,
+   "volume_target": 0.13
+  }
+ ],
+ "slot_setup": "Actual entire H1025 female head; fixed aft x=-11.80 face. Original 101a assigned 80 g witness, not installed barrel fit/load or mesh convergence. Enlarged pin passage removes center stock at rear patch.",
+ "steel_pin": {
+  "N": 17.979771931621144,
+  "Rprime_mm": 1.0,
+  "centerline_vm_MPa": 308.742482301954,
+  "length_mm": 2.02,
+  "p0_MPa": 553.7820661139131
+ },
+ "steel_pin_yield_ratio": 3.2389452612549365,
+ "undercut": {
+  "adverse_plus_one_degree": -1.8283262940587472,
+  "max_deg": -2.8283262940587472,
+  "min_deg": -2.9999999147434284,
+  "samples": 15
+ },
+ "wheel": {
+  "LR_required_mm2": 29.45698569651612,
+  "conditional_if_L_equals_projected_span": {
+   "N": 48.055557578507624,
+   "Rprime_mm": 1.5,
+   "centerline_vm_MPa": 312.87653105334243,
+   "length_mm": 2.449489742783178,
+   "p0_MPa": 572.0928088234347
+  },
+  "material": "C95400",
+  "nominal_Lewis_MPa": 66.668841607565,
+  "optimistic_full_face": {
+   "N": 48.055557578507624,
+   "Rprime_mm": 1.5,
+   "centerline_vm_MPa": 199.91030199702786,
+   "length_mm": 6,
+   "p0_MPa": 365.53475518661463
+  },
+  "optimistic_full_width_torque_at_110p5_Nmm": 185.61567801511643,
+  "physical_face_mm": 6.0,
+  "rated_torque_Nmm": 607.5198191489361,
+  "worm_OD_limited_projected_width_mm": 2.449489742783178
+ }
+}

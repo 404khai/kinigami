@@ -1,0 +1,101 @@
+{
+  "admissible_free_coordinate_path": [
+    {
+      "catch_deg": 0,
+      "crosshead_mm": 0,
+      "pilot_withdrawal_mm": 2.62,
+      "primary_withdrawal_mm": 0.0,
+      "selector_deg": 0,
+      "spacer_out": false
+    },
+    {
+      "catch_deg": 0,
+      "crosshead_mm": 0,
+      "pilot_withdrawal_mm": 0.0,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 117,
+      "spacer_out": false
+    },
+    {
+      "catch_deg": 0,
+      "crosshead_mm": 1,
+      "pilot_withdrawal_mm": 0.0,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 117,
+      "spacer_out": false
+    },
+    {
+      "catch_deg": -90,
+      "crosshead_mm": 1,
+      "pilot_withdrawal_mm": 0.0,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 117,
+      "spacer_out": false
+    },
+    {
+      "catch_deg": -90,
+      "crosshead_mm": 1,
+      "pilot_withdrawal_mm": 0.0,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 117,
+      "spacer_out": true
+    },
+    {
+      "catch_deg": -90,
+      "crosshead_mm": 1,
+      "pilot_withdrawal_mm": 0.0,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 121,
+      "spacer_out": true
+    },
+    {
+      "catch_deg": -90,
+      "crosshead_mm": 1,
+      "pilot_withdrawal_mm": 2.62,
+      "primary_withdrawal_mm": 2.62,
+      "selector_deg": 176,
+      "spacer_out": true
+    }
+  ],
+  "first_pill_deg": [
+    125.7395314835012,
+    125.73953168839216
+  ],
+  "free_ramp_deg": 4.739531688392162,
+  "free_screw_turns": 2.6971428571428597,
+  "label": "exploratory",
+  "min_conditional_engagement_mm": 0.24102835176472778,
+  "no_load_ring_travel_left_after_key_clears_mm": 0.20599999999999907,
+  "nominal_far_bush_at_block_mm": 0.3149860347798894,
+  "note": "Ramp entry is NOT loss of both stops. With spacer mechanically captured the far-bush invariant holds. At mu=0 a free screw has zero holding torque on the translational release coordinate; unloaded slot produces zero axial force, not a positive axial stop. The collision-screened unlock path can be traversed without distinguishing commands from disturbances/coast; not a claim of spontaneous motion at exact rest. No spring latch or friction credit. No certified external catch torque; 75 Nmm illustrative only.",
+  "pilot_withdrawal_at_block_mm": 0.0550139652201106,
+  "selector_ramp_start_deg": 121,
+  "stop_contact_deg": 1.5112806133550822,
+  "tooth_sensitivity": [
+    {
+      "axial_overlap_mm": 0.13399999999999856,
+      "e": 0.0,
+      "optimistic_2x_torque_ceiling_Nmm": 6.338951674633065,
+      "pure_shear_VM_for_75Nmm_at_least": 5915.804682667929
+    },
+    {
+      "axial_overlap_mm": 0.09400000000000086,
+      "e": 0.85,
+      "optimistic_2x_torque_ceiling_Nmm": 5.4319069395563595,
+      "pure_shear_VM_for_75Nmm_at_least": 5915.804682667929
+    },
+    {
+      "axial_overlap_mm": 0.01400000000000079,
+      "e": 0.93,
+      "optimistic_2x_torque_ceiling_Nmm": 0.8090074165297088,
+      "pure_shear_VM_for_75Nmm_at_least": 5915.804682667929
+    },
+    {
+      "axial_overlap_mm": 0.001000000000000889,
+      "e": 0.943,
+      "optimistic_2x_torque_ceiling_Nmm": 0.05778624403788446,
+      "pure_shear_VM_for_75Nmm_at_least": 5915.804682667929
+    }
+  ],
+  "two_sign_unconditional": false
+}

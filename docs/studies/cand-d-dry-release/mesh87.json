@@ -1,0 +1,119 @@
+{
+  "label": "exploratory",
+  "external": [
+    {
+      "module": 0.14,
+      "teeth": [
+        16,
+        26
+      ],
+      "center": 2.9400000000000004,
+      "nominal_path_ratio": 1.559812919155439,
+      "min_base_tangent_mm": [
+        0.04810661627862722,
+        0.31276442010667993
+      ],
+      "pinion_max_allowed_form_radius": 1.0535546123737498,
+      "standard_rack_min_x_for_no_undercut": [
+        0.06417777247591228,
+        -0.5207111197266425
+      ]
+    },
+    {
+      "module": 0.16,
+      "teeth": [
+        18,
+        27
+      ],
+      "center": 3.6,
+      "nominal_path_ratio": 1.57971478222616,
+      "min_base_tangent_mm": [
+        0.1076304363527234,
+        0.377477973137749
+      ],
+      "pinion_max_allowed_form_radius": 1.3574310993399386,
+      "standard_rack_min_x_for_no_undercut": [
+        -0.05280000596459877,
+        -0.579200008946898
+      ]
+    },
+    {
+      "module": 0.16,
+      "teeth": [
+        27,
+        51
+      ],
+      "center": 6.24,
+      "nominal_path_ratio": 1.6938776127325421,
+      "min_base_tangent_mm": [
+        0.32355418425087135,
+        1.0105636147324888
+      ],
+      "pinion_max_allowed_form_radius": 2.055362689905166,
+      "standard_rack_min_x_for_no_undercut": [
+        -0.579200008946898,
+        -1.9829333502330297
+      ]
+    },
+    {
+      "module": 0.16,
+      "teeth": [
+        18,
+        24
+      ],
+      "center": 3.36,
+      "nominal_path_ratio": 1.5658342691640483,
+      "min_base_tangent_mm": [
+        0.11418677218184436,
+        0.2953931387395884
+      ],
+      "pinion_max_allowed_form_radius": 1.357966677635009,
+      "standard_rack_min_x_for_no_undercut": [
+        -0.05280000596459877,
+        -0.4037333412861317
+      ]
+    },
+    {
+      "module": 0.16,
+      "teeth": [
+        24,
+        48
+      ],
+      "center": 5.76,
+      "nominal_path_ratio": 1.6747051481919775,
+      "min_base_tangent_mm": [
+        0.24396895566186916,
+        0.9350351161634494
+      ],
+      "pinion_max_allowed_form_radius": 1.8206301021579434,
+      "standard_rack_min_x_for_no_undercut": [
+        -0.4037333412861317,
+        -1.8074666825722634
+      ]
+    }
+  ],
+  "internal": [
+    {
+      "annulus_tip_R": 3.78,
+      "minimum_pinion_base_tangent_mm": -0.1572896504207435,
+      "standard_tip_attempts_below_base": true,
+      "max_pinion_form_R_if_no_undercut": 0.9208987683701904,
+      "min_annulus_R_no_negative_tangent": 3.8183742340294695,
+      "ratio_if_flanks_exist": 1.922925342744847,
+      "full_conjugate_path_possible": false
+    },
+    {
+      "annulus_tip_R": 3.85,
+      "minimum_pinion_base_tangent_mm": 0.11411578559042401,
+      "standard_tip_attempts_below_base": false,
+      "max_pinion_form_R_if_no_undercut": 0.9279423226185198,
+      "min_annulus_R_no_negative_tangent": 3.8183742340294695,
+      "ratio_if_flanks_exist": 1.2662437889244376,
+      "full_conjugate_path_possible": true
+    }
+  ],
+  "max_large_planet_sweep": 4.9,
+  "ring_root_R": 4.095000000000001,
+  "case_R": 5.01,
+  "note": "Geometric line-of-action only. No claim on root fillet, swept cutter, as-made backlash, modded efficiency, contact or beam strength."
+}

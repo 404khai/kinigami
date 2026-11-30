@@ -1,0 +1,502 @@
+{
+  "label": "exploratory",
+  "meridional_0clock_deg_lower_bound": 8.519969461439397,
+  "meridional_8deg_gap": 0.06285245554476138,
+  "shoulder_box_margin": 0.02381246906134038,
+  "oblique_az_deg": 34.30778784471597,
+  "oblique_rear_rim_reaches_corner_deg": 6.558927115490458,
+  "oblique_corner_x": -4.59091395999122,
+  "common_ball_7deg": {
+    "center": [
+      -4.488097984699656,
+      4.262,
+      2.912
+    ],
+    "radius": 0.011999999999999567
+  },
+  "rows": [
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.8,
+        "pilot": 0.5237550031420966,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.8,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 5,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.33149477348089235,
+        "pilot": 0.28293145608999254,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.30806653648402577,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.23630322037836793,
+        "pilot": 0.22248268941460905,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.19535105993097046,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6.558927115490458,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.18345067527224443,
+        "pilot": 0.18744905273733065,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.14457050169006844,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6.65,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.17486263727347645,
+        "pilot": 0.18165518121213917,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.1368420873454098,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 7.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.14192031318866816,
+        "pilot": 0.1591650309545091,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.11184852676105078,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 0,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 8.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.048341598565748795,
+        "pilot": 0.01671159770370349,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.06280921635801952,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.8,
+        "pilot": 0.5237550031420966,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.8,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 5,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.1891669839779654,
+        "pilot": 0.10857352742791232,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.41784773065946557,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.06739514683806055,
+        "pilot": 0.011170748616533497,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.3159290628632894,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6.558927115490458,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0008464681015402996,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 9.930136612989092e-16,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.26857340282577263,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 6.65,
+      "head_only_volumes": {
+        "rail-free cage": 3.8680395131381745e-06,
+        "pilot": 0.0014843713880226548,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.26118106837230093,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 7.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.00041499342687278083,
+        "pilot": 0.006756717701901024,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.23672366955271643,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 1.75,
+      "rock": 8.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.00796873927023296,
+        "pilot": 0.06907627830464443,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.1835241753613456,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.8,
+        "pilot": 0.5237550031420966,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.8,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 5,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.18916698397796503,
+        "pilot": 0.17638894916341089,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.47985309767109346,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 6,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.06739514683806055,
+        "pilot": 0.09252591202939489,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.3721531564486683,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 6.558927115490458,
+      "head_only_volumes": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 9.930136612989092e-16,
+        "pilot": 0.04355798654762981,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.3109492444753397,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 6.65,
+      "head_only_volumes": {
+        "rail-free cage": 3.8680395131381745e-06,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.035436561524495945,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.30084601458667815,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 7.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0004149934268727843,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0038534421286334475,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.26139261159999916,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    },
+    {
+      "az": 34.30778784471597,
+      "ring_after_takeup_mm": 0.9,
+      "rock": 8.0,
+      "head_only_volumes": {
+        "rail-free cage": 0.0118293103526539,
+        "pilot": 0.005659608785886658,
+        "slotted sleeve and skirt": 0.0,
+        "V plate": 0.0,
+        "roller 0": 0.0,
+        "roller 120": 0.0,
+        "roller 240": 0.0
+      },
+      "head_only_gaps": {
+        "rail-free cage": 0.0,
+        "pilot": 0.0,
+        "slotted sleeve and skirt": 0.8,
+        "V plate": 0.8,
+        "roller 0": 0.14506836064462675,
+        "roller 120": 0.8,
+        "roller 240": 0.8
+      }
+    }
+  ]
+}

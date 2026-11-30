@@ -1,0 +1,1208 @@
+{
+  "conditional_only": "Four external eject meshes at .84 each; M3\u00d7.35, dry screw, full-face load stations and two end bearing bands, two motor senses. Selector has unequal-planet, adverse pressure planes, dry guide/cam, high dormant load. Neither effective rolling mu .023 nor available gearhead efficiency, loaded guide/dwell state, tooth section, pin life or friction limits measured. 35 N is a comparison and not separation proof. Take87 conditional pilot/table-guide equilibrium at 3.5 mm withdrawal needs >=41.692 N with floating nut; >=35.122 N even allowing 8 N lateral reaction.",
+  "drive_comparison_Nmm": 23.96,
+  "eject_35N": [
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 16.1,
+      "collar_effective_r": 2.0,
+      "common_mesh_tangentials_N": [
+        8.02165582555298,
+        6.1537037220308015,
+        14.38864583802539,
+        10.878632973401176
+      ],
+      "extreme_stations": false,
+      "gearhead_Nmm": 12.253678846886746,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        8.536467828005394,
+        6.548634719387468,
+        15.312077076854663,
+        11.576799405217072
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 23.20600800756735,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.3190326986370913,
+          "model_mu": 0.23,
+          "reaction_sum_N": 26.88733563637207,
+          "support_N": [
+            13.443667818186109,
+            13.443667818185961
+          ],
+          "support_and_force_x": [
+            -32.7275,
+            -31.4225,
+            -32.075,
+            -32.075
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 14.554492329883328,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 1.2624922902967952,
+          "model_mu": 0.23,
+          "reaction_sum_N": 14.637591771557044,
+          "support_N": [
+            7.318795885778471,
+            7.318795885778575
+          ],
+          "support_and_force_x": [
+            -35.625,
+            -34.635,
+            -35.129999999999995,
+            -35.129999999999995
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 11.953678846886746,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 0.4024944580904558,
+          "model_mu": 0.023,
+          "reaction_sum_N": 23.333012063214827,
+          "support_N": [
+            7.398272117604717,
+            15.93473994561011
+          ],
+          "support_and_force_x": [
+            -38.21,
+            -36.56,
+            -35.129999999999995
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 21.089973396143964,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.37032338938740644,
+          "model_mu": 0.023,
+          "reaction_sum_N": 21.49668481960913,
+          "support_N": [
+            15.775255845593895,
+            5.721428974015232
+          ],
+          "support_and_force_x": [
+            -33.81,
+            -30.09,
+            -35.129999999999995,
+            -32.075
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 35.090118519002836,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 3.9939957947998908,
+          "model_mu": 0.23,
+          "reaction_sum_N": 11.576799405217074,
+          "support_N": [
+            6.014074020127961,
+            5.562725385089112
+          ],
+          "support_and_force_x": [
+            -36.82,
+            -26.945,
+            -32.075
+          ]
+        }
+      },
+      "sign": -1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 16.1,
+      "collar_effective_r": 2.0,
+      "common_mesh_tangentials_N": [
+        8.479028458658814,
+        6.3576173411039845,
+        14.775648397837317,
+        10.878632973401176
+      ],
+      "extreme_stations": true,
+      "gearhead_Nmm": 14.450238767997085,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        9.023193617895403,
+        6.765635060310269,
+        15.723916598897796,
+        11.576799405217072
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 23.830165736032026,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.943190427101769,
+          "model_mu": 0.23,
+          "reaction_sum_N": 34.123946980890075,
+          "support_N": [
+            3.412394698088999,
+            30.711552282801076
+          ],
+          "support_and_force_x": [
+            -32.655,
+            -31.495,
+            -31.35,
+            -31.35
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 15.384349235390552,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 1.6518957786059438,
+          "model_mu": 0.23,
+          "reaction_sum_N": 19.152414824416738,
+          "support_N": [
+            17.237173341975076,
+            1.9152414824416617
+          ],
+          "support_and_force_x": [
+            -35.57,
+            -34.69,
+            -35.68,
+            -35.68
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 14.150238767997084,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 1.9404377875283942,
+          "model_mu": 0.023,
+          "reaction_sum_N": 112.4891471030953,
+          "support_N": [
+            51.73297674259995,
+            60.756170360495354
+          ],
+          "support_and_force_x": [
+            -37.61,
+            -37.16,
+            -34.58
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 21.788826151431575,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.5118924585458392,
+          "model_mu": 0.023,
+          "reaction_sum_N": 29.714544525793187,
+          "support_N": [
+            24.58363303185788,
+            5.130911493935308
+          ],
+          "support_and_force_x": [
+            -33.21,
+            -30.69,
+            -35.68,
+            -32.8
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 35.090118519002836,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 3.9939957947998908,
+          "model_mu": 0.23,
+          "reaction_sum_N": 11.576799405217074,
+          "support_N": [
+            6.460322564785668,
+            5.116476840431406
+          ],
+          "support_and_force_x": [
+            -36.95,
+            -27.56,
+            -32.8
+          ]
+        }
+      },
+      "sign": -1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 16.1,
+      "collar_effective_r": 2.0,
+      "common_mesh_tangentials_N": [
+        7.5636105330138195,
+        6.0111289553028495,
+        14.053464375861042,
+        10.878632973401176
+      ],
+      "extreme_stations": false,
+      "gearhead_Nmm": 11.571110753289442,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        8.049026208897992,
+        6.3969098217196425,
+        14.955384415073388,
+        11.576799405217072
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 22.665427345388682,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 1.7784520364584262,
+          "model_mu": 0.23,
+          "reaction_sum_N": 20.61973375603972,
+          "support_N": [
+            10.309866878019918,
+            10.309866878019806
+          ],
+          "support_and_force_x": [
+            -32.7275,
+            -31.4225,
+            -32.075,
+            -32.075
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 13.723414951100272,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 0.7393764076461165,
+          "model_mu": 0.23,
+          "reaction_sum_N": 8.572480088650625,
+          "support_N": [
+            4.2862400443252815,
+            4.286240044325344
+          ],
+          "support_and_force_x": [
+            -35.625,
+            -34.635,
+            -35.129999999999995,
+            -35.129999999999995
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 11.271110753289442,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 0.37951158574954175,
+          "model_mu": 0.023,
+          "reaction_sum_N": 22.00067163765459,
+          "support_N": [
+            6.9758227143783,
+            15.024848923276291
+          ],
+          "support_and_force_x": [
+            -38.21,
+            -36.56,
+            -35.129999999999995
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 20.60134115561393,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.3643524543740306,
+          "model_mu": 0.023,
+          "reaction_sum_N": 21.150081521682857,
+          "support_N": [
+            15.856610330818093,
+            5.293471190864764
+          ],
+          "support_and_force_x": [
+            -33.81,
+            -30.09,
+            -35.129999999999995,
+            -32.075
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 35.090118519002836,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 3.9939957947998908,
+          "model_mu": 0.23,
+          "reaction_sum_N": 11.576799405217074,
+          "support_N": [
+            6.014074020127962,
+            5.562725385089112
+          ],
+          "support_and_force_x": [
+            -36.82,
+            -26.945,
+            -32.075
+          ]
+        }
+      },
+      "sign": 1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 16.1,
+      "collar_effective_r": 2.0,
+      "common_mesh_tangentials_N": [
+        8.32127086522631,
+        6.264342560912691,
+        14.554553660937183,
+        10.878632973401176
+      ],
+      "extreme_stations": true,
+      "gearhead_Nmm": 14.186964782608477,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        8.85531149352524,
+        6.666374112498118,
+        15.488632494277262,
+        11.576799405217072
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 23.473584144359375,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.5866088354291183,
+          "model_mu": 0.23,
+          "reaction_sum_N": 29.989667657149198,
+          "support_N": [
+            12.788335300386754,
+            17.201332356762446
+          ],
+          "support_and_force_x": [
+            -32.655,
+            -31.495,
+            -31.35,
+            -32.8
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 15.098113857866618,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 1.5671339262952053,
+          "model_mu": 0.23,
+          "reaction_sum_N": 18.169668710669047,
+          "support_N": [
+            10.253540234779946,
+            7.9161284758891
+          ],
+          "support_and_force_x": [
+            -35.57,
+            -34.69,
+            -35.68,
+            -34.58
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 13.886964782608477,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 1.9043347366825907,
+          "model_mu": 0.023,
+          "reaction_sum_N": 110.39621661928061,
+          "support_N": [
+            50.770452562877686,
+            59.62576405640293
+          ],
+          "support_and_force_x": [
+            -37.61,
+            -37.16,
+            -34.58
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 21.46915482475997,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.5105975530104291,
+          "model_mu": 0.023,
+          "reaction_sum_N": 29.639377315285834,
+          "support_N": [
+            24.924561259526357,
+            4.71481605575948
+          ],
+          "support_and_force_x": [
+            -33.21,
+            -30.69,
+            -35.68,
+            -32.8
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 35.090118519002836,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 3.993995794799891,
+          "model_mu": 0.23,
+          "reaction_sum_N": 11.576799405217075,
+          "support_N": [
+            5.472272411882272,
+            6.104526993334804
+          ],
+          "support_and_force_x": [
+            -36.95,
+            -26.33,
+            -31.35
+          ]
+        }
+      },
+      "sign": 1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 25.156250000000004,
+      "collar_effective_r": 3.125,
+      "common_mesh_tangentials_N": [
+        10.357835201177261,
+        7.945871826939452,
+        18.579109550377417,
+        14.046861396576391
+      ],
+      "extreme_stations": false,
+      "gearhead_Nmm": 15.734997242020953,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        11.022577992061409,
+        8.455820181171532,
+        19.771475415906586,
+        14.948357671286544
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 29.96438788284869,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.9944140014220184,
+          "model_mu": 0.23,
+          "reaction_sum_N": 34.71784349474804,
+          "support_N": [
+            17.358921747374115,
+            17.358921747373927
+          ],
+          "support_and_force_x": [
+            -32.7275,
+            -31.4225,
+            -32.075,
+            -32.075
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 18.79325618901602,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 1.6301730428268022,
+          "model_mu": 0.23,
+          "reaction_sum_N": 18.900557018281763,
+          "support_N": [
+            9.450278509140814,
+            9.450278509140949
+          ],
+          "support_and_force_x": [
+            -35.625,
+            -34.635,
+            -35.129999999999995,
+            -35.129999999999995
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 15.434997242020952,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 0.5197145523256973,
+          "model_mu": 0.023,
+          "reaction_sum_N": 30.12837984496796,
+          "support_N": [
+            9.552900926453274,
+            20.575478918514683
+          ],
+          "support_and_force_x": [
+            -38.21,
+            -36.56,
+            -35.129999999999995
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 27.232091925286888,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.4781741727434099,
+          "model_mu": 0.023,
+          "reaction_sum_N": 27.75725156692459,
+          "support_N": [
+            20.369547616910605,
+            7.387703950013986
+          ],
+          "support_and_force_x": [
+            -33.81,
+            -30.09,
+            -35.129999999999995,
+            -32.075
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 45.309556120796806,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 5.157183396593858,
+          "model_mu": 0.23,
+          "reaction_sum_N": 14.948357671286544,
+          "support_N": [
+            7.765577200374685,
+            7.182780470911859
+          ],
+          "support_and_force_x": [
+            -36.82,
+            -26.945,
+            -32.075
+          ]
+        }
+      },
+      "sign": -1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 25.156250000000004,
+      "collar_effective_r": 3.125,
+      "common_mesh_tangentials_N": [
+        10.948410322107751,
+        8.209172036717533,
+        19.07882043602731,
+        14.046861396576391
+      ],
+      "extreme_stations": true,
+      "gearhead_Nmm": 18.57127022195816,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        11.65105490873291,
+        8.73601841190561,
+        20.303256633079453,
+        14.948357671286544
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 30.770321599224836,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 3.8003477177981657,
+          "model_mu": 0.23,
+          "reaction_sum_N": 44.06200252519612,
+          "support_N": [
+            4.406200252519602,
+            39.65580227267652
+          ],
+          "support_and_force_x": [
+            -32.655,
+            -31.495,
+            -31.35,
+            -31.35
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 19.864795688432302,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.1329840891224303,
+          "model_mu": 0.23,
+          "reaction_sum_N": 24.73025030866586,
+          "support_N": [
+            22.25722527779929,
+            2.4730250308665704
+          ],
+          "support_and_force_x": [
+            -35.57,
+            -34.69,
+            -35.68,
+            -35.68
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 18.271270221958158,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 2.5055593581229965,
+          "model_mu": 0.023,
+          "reaction_sum_N": 145.2498178622027,
+          "support_N": [
+            66.7993814767349,
+            78.4504363854678
+          ],
+          "support_and_force_x": [
+            -37.61,
+            -37.16,
+            -34.58
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 28.134474404238325,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.660972976359,
+          "model_mu": 0.023,
+          "reaction_sum_N": 38.368431901027456,
+          "support_N": [
+            31.743224232965417,
+            6.625207668062041
+          ],
+          "support_and_force_x": [
+            -33.21,
+            -30.69,
+            -35.68,
+            -32.8
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 45.309556120796806,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 5.157183396593859,
+          "model_mu": 0.23,
+          "reaction_sum_N": 14.948357671286546,
+          "support_N": [
+            6.033469177228543,
+            8.914888494058003
+          ],
+          "support_and_force_x": [
+            -36.95,
+            -27.56,
+            -31.35
+          ]
+        }
+      },
+      "sign": -1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 25.156250000000004,
+      "collar_effective_r": 3.125,
+      "common_mesh_tangentials_N": [
+        9.766391519477212,
+        7.761774432370341,
+        18.14631183091796,
+        14.046861396576391
+      ],
+      "extreme_stations": false,
+      "gearhead_Nmm": 14.853642072862307,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        10.393176772324898,
+        8.259907825900356,
+        19.310901702879562,
+        14.948357671286544
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 29.266371720904484,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.296397839477811,
+          "model_mu": 0.23,
+          "reaction_sum_N": 26.624902486699256,
+          "support_N": [
+            13.3124512433497,
+            13.312451243349553
+          ],
+          "support_and_force_x": [
+            -32.7275,
+            -31.4225,
+            -32.075,
+            -32.075
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 17.720140772939452,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 0.9547079990195159,
+          "model_mu": 0.23,
+          "reaction_sum_N": 11.069078249501633,
+          "support_N": [
+            5.534539124750777,
+            5.534539124750856
+          ],
+          "support_and_force_x": [
+            -35.625,
+            -34.635,
+            -35.129999999999995,
+            -35.129999999999995
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 14.553642072862306,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 0.4900382848151208,
+          "model_mu": 0.023,
+          "reaction_sum_N": 28.408016511021493,
+          "support_N": [
+            9.007419869348297,
+            19.400596641673197
+          ],
+          "support_and_force_x": [
+            -38.21,
+            -36.56,
+            -35.129999999999995
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 26.60115333461963,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.4704642980977691,
+          "model_mu": 0.023,
+          "reaction_sum_N": 27.30970558412777,
+          "support_N": [
+            20.474595298979498,
+            6.835110285148271
+          ],
+          "support_and_force_x": [
+            -33.81,
+            -30.09,
+            -35.129999999999995,
+            -32.075
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 45.309556120796806,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 5.157183396593858,
+          "model_mu": 0.23,
+          "reaction_sum_N": 14.948357671286544,
+          "support_N": [
+            7.765577200374686,
+            7.182780470911859
+          ],
+          "support_and_force_x": [
+            -36.82,
+            -26.945,
+            -32.075
+          ]
+        }
+      },
+      "sign": 1,
+      "thread_Nmm": 14.996122724202941
+    },
+    {
+      "aftdelta": -0.2,
+      "axes_YZ": [
+        [
+          -11.850210806808612,
+          15.709681800033696
+        ],
+        [
+          -14.369812749745364,
+          13.13837745220761
+        ],
+        [
+          -11.850210806808612,
+          7.429681800033697
+        ],
+        [
+          -10.255702164358192,
+          4.472125006132533
+        ],
+        [
+          -4.95,
+          2.23
+        ]
+      ],
+      "collar_Nmm": 25.156250000000004,
+      "collar_effective_r": 3.125,
+      "common_mesh_tangentials_N": [
+        10.744708344605417,
+        8.088732463809167,
+        18.79333538176154,
+        14.046861396576391
+      ],
+      "extreme_stations": true,
+      "gearhead_Nmm": 18.23132188551548,
+      "independent_input_drag": 0.3,
+      "mesh_center_errors_mm": [
+        -1.3322676295501878e-15,
+        0.0,
+        1.7763568394002505e-15,
+        8.881784197001252e-16
+      ],
+      "mesh_efficiency": 0.84,
+      "new_train": true,
+      "normal_N": [
+        11.434279792065539,
+        8.607849295490036,
+        19.99944978395574,
+        14.948357671286544
+      ],
+      "screw_thrust_N": 35.0,
+      "shaft": {
+        "idler16": {
+          "incoming_balance_Nmm": 30.309891303704873,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 3.339917422278202,
+          "model_mu": 0.23,
+          "reaction_sum_N": 38.72368025829799,
+          "support_N": [
+            16.512734081267116,
+            22.21094617703087
+          ],
+          "support_and_force_x": [
+            -32.655,
+            -31.495,
+            -31.35,
+            -32.8
+          ]
+        },
+        "idler18": {
+          "incoming_balance_Nmm": 19.495198820452067,
+          "journal_r_mm": 0.375,
+          "loss_Nmm": 2.023536698624266,
+          "model_mu": 0.23,
+          "reaction_sum_N": 23.46129505651323,
+          "support_N": [
+            13.239720363241794,
+            10.221574693271437
+          ],
+          "support_and_force_x": [
+            -35.57,
+            -34.69,
+            -35.68,
+            -34.58
+          ]
+        },
+        "motor tube": {
+          "incoming_balance_Nmm": 17.93132188551548,
+          "journal_r_mm": 0.75,
+          "loss_Nmm": 2.458941869283678,
+          "model_mu": 0.023,
+          "reaction_sum_N": 142.54735474108278,
+          "support_N": [
+            65.55653747450862,
+            76.99081726657417
+          ],
+          "support_and_force_x": [
+            -37.61,
+            -37.16,
+            -34.58
+          ]
+        },
+        "relay": {
+          "incoming_balance_Nmm": 27.72170389996678,
+          "journal_r_mm": 0.749,
+          "loss_Nmm": 0.6593009502301616,
+          "model_mu": 0.023,
+          "reaction_sum_N": 38.271373438797326,
+          "support_N": [
+            32.18344237176545,
+            6.087931067031876
+          ],
+          "support_and_force_x": [
+            -33.21,
+            -30.69,
+            -35.68,
+            -32.8
+          ]
+        },
+        "screw": {
+          "incoming_balance_Nmm": 45.309556120796806,
+          "journal_r_mm": 1.5,
+          "loss_Nmm": 5.15718339659386,
+          "model_mu": 0.23,
+          "reaction_sum_N": 14.948357671286548,
+          "support_N": [
+            9.10695613307193,
+            5.841401538214616
+          ],
+          "support_and_force_x": [
+            -36.95,
+            -26.33,
+            -32.8
+          ]
+        }
+      },
+      "sign": 1,
+      "thread_Nmm": 14.996122724202941
+    }
+  ],
+  "eject_axis_checks": [
+    {
+      "axis_yz_mm": [
+        -11.850210806808612,
+        15.709681800033696
+      ],
+      "face_x": [
+        -35.68,
+        -34.580000000000005
+      ],
+      "part": "eject train root 1"
+    },
+    {
+      "axis_yz_mm": [
+        -14.369812749745364,
+        13.13837745220761
+      ],
+      "face_x": [
+        -35.68,
+        -34.580000000000005
+      ],
+      "part": "eject train root 2"
+    },
+    {
+      "axis_yz_mm": [
+        -11.850210806808612,
+        7.429681800033697
+      ],
+      "face_x": [
+        -35.68,
+        -34.580000000000005
+      ],
+      "part": "eject train root 0"
+    },
+    {
+      "axis_yz_mm": [
+        -10.25570216435819,
+        4.472125006132537
+      ],
+      "face_x": [
+        -32.8,
+        -31.35
+      ],
+      "part": "eject thrust mesh root 2"
+    },
+    {
+      "axis_yz_mm": [
+        -4.95,
+        2.2299999999999995
+      ],
+      "face_x": [
+        -32.8,
+        -31.35
+      ],
+      "part": "eject thrust mesh root 0"
+    }
+  ],
+  "eject_ratio": 7.555555555555555,
+  "eject_supports": {
+    "eject aft radial bush": [
+      -36.95,
+      -36.69
+    ],
+    "eject front idle L415": [
+      -30.69,
+      -29.49
+    ],
+    "eject idle L415 0": [
+      -34.41,
+      -33.21
+    ],
+    "eject nose bronze bush": [
+      -27.56,
+      -26.33
+    ],
+    "eject pinion L415 0": [
+      -38.81,
+      -37.61
+    ],
+    "eject pinion L415 1": [
+      -37.16,
+      -35.96
+    ]
+  },
+  "label": "exploratory",
+  "selector_case_upper_R": 5.08,
+  "selector_contact_depth_offset_mm": 0.245,
+  "selector_gearhead_Nmm": {
+    "pilot": 13.298742240155985,
+    "primary": 13.473595797129647
+  },
+  "selector_guaranteed_min_pad_couple_mm": [
+    4.06,
+    1.9
+  ],
+  "selector_low_plane_ID_R": 4.935,
+  "selector_ratio": 7.5,
+  "selector_tip_R": 3.85
+}

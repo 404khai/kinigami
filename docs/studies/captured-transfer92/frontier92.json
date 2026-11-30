@@ -1,0 +1,1251 @@
+{
+  "cartesian_pairs": 142129,
+  "exterior_referred_to_SAT": [
+    [
+      "clamshell 0",
+      "cell cassette"
+    ],
+    [
+      "clamshell 0",
+      "cell lid"
+    ],
+    [
+      "clamshell 0",
+      "clamshell 0"
+    ],
+    [
+      "clamshell 1",
+      "clamshell 0"
+    ]
+  ],
+  "label": "exploratory",
+  "note": "Independent own yaw and guest yaw. Global bounds include continuously rotating stock and independent internal guest motions. Rear yawing tail becomes stationary relative to the host receiver under registration. Strict interval gaps on listed non-interface pairs; registered guest pin/ball/boss/flange pairs need the separate local coupling audit, and registered contact is intentional. No result about off-axis approach or load.",
+  "registered_interface": [
+    [
+      "barrel",
+      "own tri-flat pin"
+    ],
+    [
+      "barrel",
+      "own ball and stem 60"
+    ],
+    [
+      "barrel",
+      "own ball and stem 180"
+    ],
+    [
+      "barrel",
+      "own ball and stem 300"
+    ],
+    [
+      "sleeve band 1",
+      "own tri-flat pin"
+    ],
+    [
+      "V plate",
+      "own tri-flat pin"
+    ],
+    [
+      "V plate",
+      "own ball and stem 60"
+    ],
+    [
+      "V plate",
+      "own ball and stem 180"
+    ],
+    [
+      "V plate",
+      "own ball and stem 300"
+    ],
+    [
+      "pilot",
+      "own tri-flat pin"
+    ],
+    [
+      "slotted sleeve and skirt",
+      "own tri-flat pin"
+    ],
+    [
+      "slotted sleeve and skirt",
+      "own eject boss"
+    ],
+    [
+      "slotted sleeve and skirt",
+      "own ball and stem 60"
+    ],
+    [
+      "slotted sleeve and skirt",
+      "own ball and stem 180"
+    ],
+    [
+      "slotted sleeve and skirt",
+      "own ball and stem 300"
+    ],
+    [
+      "roller 0",
+      "own tri-flat pin"
+    ],
+    [
+      "roller 120",
+      "own tri-flat pin"
+    ],
+    [
+      "roller 240",
+      "own tri-flat pin"
+    ],
+    [
+      "rail-free cage",
+      "own tri-flat pin"
+    ],
+    [
+      "eject bush (60, 0)",
+      "own tri-flat pin"
+    ],
+    [
+      "bush bridge 60",
+      "own ball and stem 60"
+    ],
+    [
+      "pushrod 60",
+      "own eject boss"
+    ],
+    [
+      "pushrod 60",
+      "own flange"
+    ],
+    [
+      "bush bridge 180",
+      "own ball and stem 180"
+    ],
+    [
+      "pilot web 180",
+      "own ball and stem 180"
+    ],
+    [
+      "pushrod 180",
+      "own eject boss"
+    ],
+    [
+      "pushrod 180",
+      "own flange"
+    ],
+    [
+      "bush bridge 300",
+      "own ball and stem 300"
+    ],
+    [
+      "pilot web 300",
+      "own tri-flat pin"
+    ],
+    [
+      "pushrod 300",
+      "own eject boss"
+    ],
+    [
+      "pushrod 300",
+      "own flange"
+    ],
+    [
+      "annular ejector",
+      "own tri-flat pin"
+    ],
+    [
+      "annular ejector",
+      "own eject boss"
+    ],
+    [
+      "annular ejector",
+      "own ball and stem 60"
+    ],
+    [
+      "annular ejector",
+      "own ball and stem 300"
+    ],
+    [
+      "annular ejector",
+      "own flange"
+    ],
+    [
+      "eject rod tie 60",
+      "own eject boss"
+    ],
+    [
+      "eject rod tie 60",
+      "own flange"
+    ],
+    [
+      "eject rod tie 180",
+      "own eject boss"
+    ],
+    [
+      "eject rod tie 180",
+      "own flange"
+    ],
+    [
+      "eject rod tie 300",
+      "own eject boss"
+    ],
+    [
+      "eject rod tie 300",
+      "own flange"
+    ],
+    [
+      "clamshell 0",
+      "own tri-flat pin"
+    ],
+    [
+      "clamshell 0",
+      "own ball and stem 180"
+    ],
+    [
+      "clamshell 1",
+      "own tri-flat pin"
+    ]
+  ],
+  "remaining": [
+    {
+      "certified_cells": 23,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "barrel",
+      "minimum_gap_lower_mm": 0.014416130541752281
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell bulk",
+      "host": "barrel",
+      "minimum_gap_lower_mm": 0.02553479547940718
+    },
+    {
+      "certified_cells": 23,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "barrel",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 60,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "barrel",
+      "minimum_gap_lower_mm": 0.026870671816519476
+    },
+    {
+      "certified_cells": 12,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "V plate",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell bulk",
+      "host": "V plate",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 17,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "V plate",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 32,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "V plate",
+      "minimum_gap_lower_mm": 0.037649409886189034
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "pilot",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "pilot",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 12,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pilot",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 14,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.22488653799568148
+    },
+    {
+      "certified_cells": 8,
+      "first_unresolved": [],
+      "guest": "cell bulk",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 15,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "pcb cassette",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 43,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.04174570854933579
+    },
+    {
+      "certified_cells": 32,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "slotted sleeve and skirt",
+      "minimum_gap_lower_mm": 0.0380382383681539
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "roller 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "roller 120",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "roller 240",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 11,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "roller 240",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "rail-free cage",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 15,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "rail-free cage",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject bush (60, 0)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 11,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "bush bridge 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 11,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pilot web 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 11.67980506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 1.9898865379956847
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork 1",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 2.1949999899999977
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 3.224999989999999
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "pushrod 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "eject bush (180, 0)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "eject bush (180, 0)",
+      "minimum_gap_lower_mm": 0.011639923898750126
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject bush (180, 0)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "bush spine 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "bush spine 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "bush spine 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "bush bridge 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "bush bridge 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "bush bridge 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "pilot web 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "pilot web 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pilot web 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "pushrod 180",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 7.380015793667322
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 11.67980506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh root 0",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 7.045142561526997
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh teeth 0",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 6.947534821447975
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 3.0659152959538574
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0 seat",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 2.9780568071378166
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust flange",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 7.1131359305786575
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 2.828590003311648
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush seat",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 2.7460902197486035
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust abutment 0",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 2.6550147474392234
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 1.9898865379956847
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 3.224999989999999
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "pushrod 180",
+      "minimum_gap_lower_mm": 0.05000000000000071
+    },
+    {
+      "certified_cells": 11,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "bush bridge 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pilot web 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 11.67980506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 1.9898865379956847
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork -1",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 2.1949999899999977
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 3.224999989999999
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "pushrod 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "pushrod 180",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 6.395015793667323
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 10.69480506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject train root 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.9540091202874494
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject train teeth 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.7792879520229707
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh root 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 6.0601425615269955
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh teeth 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 5.962534821447973
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject relay housing brace 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 2.8113516002789183
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject M3 screw",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 0.18045663984786664
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 2.0809152959538553
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0 seat",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.9930568071378145
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust flange",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 6.128135930578656
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.843590003311646
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush seat",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.7610902197486014
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust abutment 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.6700147474392213
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.0048865379956835
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "knuckle tang",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 5.190186483566984
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork -1",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.209999989999996
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork 1",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 1.209999989999996
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 2.239999989999997
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 12,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 11,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "annular ejector",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 10.71480506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 1.024886537995683
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork 1",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 1.229999989999996
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 2.259999989999997
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "eject rod tie 60",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "pushrod 180",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 6.415015793667322
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 10.71480506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh root 0",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 6.080142561526995
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust mesh teeth 0",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 5.982534821447973
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 2.1009152959538557
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject F3-8M 0 seat",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 2.013056807137815
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust flange",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 6.148135930578656
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 1.8635900033116464
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject aft radial bush seat",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 1.7810902197486018
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject thrust abutment 0",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 1.6900147474392218
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 1.024886537995683
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 2.259999989999997
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "cell cassette",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "eject rod tie 180",
+      "minimum_gap_lower_mm": 0.05000000000000071
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "eject crosshead",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 10.71480506503439
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "dpin return fork",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 1.024886537995683
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "turn fork -1",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 1.229999989999996
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "tail fairing",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 2.259999989999997
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "clamshell 1",
+      "host": "eject rod tie 300",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 15,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "sleeve 0615/06-1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 15,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "sleeve wire",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 21,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject 0615/06-1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 33,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "eject wire",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 22,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "draw 0615/06-1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "draw rear L730",
+      "host": "draw wire",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "draw rear L730 seat",
+      "host": "draw wire",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 26,
+      "first_unresolved": [],
+      "guest": "clamshell 0",
+      "host": "draw wire",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (-3.55, 3)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (-3.55, 4)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (-3.55, 5)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (-3.55, 6)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (3.55, 3)",
+      "minimum_gap_lower_mm": 0.026366000852257265
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (3.55, 4)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 6,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (3.55, 5)",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "folded tab (3.55, 6)",
+      "minimum_gap_lower_mm": 0.01594881277911142
+    },
+    {
+      "certified_cells": 16,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "cell cassette",
+      "minimum_gap_lower_mm": 0.1741943632284384
+    },
+    {
+      "certified_cells": 10,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "cell lid",
+      "minimum_gap_lower_mm": 0.047363576547195585
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "front receiver boss 1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "front barrel ear 1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "front receiver screw 1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 16,
+      "first_unresolved": [],
+      "guest": "draw M3 screw",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 12,
+      "first_unresolved": [],
+      "guest": "draw rear L730",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 16,
+      "first_unresolved": [],
+      "guest": "draw rear L730 seat",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 16,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw index pin",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "cell bulk",
+      "host": "clamshell 0",
+      "minimum_gap_lower_mm": 0.05000000000000071
+    },
+    {
+      "certified_cells": 5,
+      "first_unresolved": [],
+      "guest": "draw wrap yoke",
+      "host": "clamshell 1",
+      "minimum_gap_lower_mm": 0.04999999999999982
+    }
+  ],
+  "whole_stroke_AABB_candidates": 198
+}

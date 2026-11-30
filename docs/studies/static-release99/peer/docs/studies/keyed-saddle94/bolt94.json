@@ -1,0 +1,1701 @@
+{
+  "R9p5_body_radius_72_clock_trials": [
+    {
+      "clock_deg": 0,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145934
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247377
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802391
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740501
+        ]
+      ]
+    },
+    {
+      "clock_deg": 5,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538981
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546376
+        ],
+        [
+          "removable nut journal keeper",
+          0.0500682301560537
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413843
+        ]
+      ]
+    },
+    {
+      "clock_deg": 10,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538888
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196994
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499014
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413988
+        ]
+      ]
+    },
+    {
+      "clock_deg": 15,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145947
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247383
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802427
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740556
+        ]
+      ]
+    },
+    {
+      "clock_deg": 20,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538946
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546448
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605352
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413972
+        ]
+      ]
+    },
+    {
+      "clock_deg": 25,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388865
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196908
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249961
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.056838692230389155
+        ]
+      ]
+    },
+    {
+      "clock_deg": 30,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145928
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724739
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588023905
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0083750773296924
+        ]
+      ]
+    },
+    {
+      "clock_deg": 35,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538934
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546303
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605394
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.05683869223038903
+        ]
+      ]
+    },
+    {
+      "clock_deg": 40,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538892
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219696
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249903
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413986
+        ]
+      ]
+    },
+    {
+      "clock_deg": 45,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145958
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247308
+        ],
+        [
+          "removable nut journal keeper",
+          0.0500104515880238
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740508
+        ]
+      ]
+    },
+    {
+      "clock_deg": 50,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538985
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546387
+        ],
+        [
+          "removable nut journal keeper",
+          0.050068230156054
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441392
+        ]
+      ]
+    },
+    {
+      "clock_deg": 55,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538883
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219685
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499014
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414003
+        ]
+      ]
+    },
+    {
+      "clock_deg": 60,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.0482328686714594
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247358
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588023794
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740562
+        ]
+      ]
+    },
+    {
+      "clock_deg": 65,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.0479226238153888
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546414
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605427
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414018
+        ]
+      ]
+    },
+    {
+      "clock_deg": 70,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538901
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196955
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499084
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413967
+        ]
+      ]
+    },
+    {
+      "clock_deg": 75,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.048232868671459594
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724741
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802437
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740365
+        ]
+      ]
+    },
+    {
+      "clock_deg": 80,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538892
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954636
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605355
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414017
+        ]
+      ]
+    },
+    {
+      "clock_deg": 85,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815389795
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219688
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499535
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413842
+        ]
+      ]
+    },
+    {
+      "clock_deg": 90,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145935
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247363
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588023856
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740501
+        ]
+      ]
+    },
+    {
+      "clock_deg": 95,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538986
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546364
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605377
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413861
+        ]
+      ]
+    },
+    {
+      "clock_deg": 100,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538893
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196996
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192498924
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414004
+        ]
+      ]
+    },
+    {
+      "clock_deg": 105,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145951
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724743
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588024224
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0654526779174051
+        ]
+      ]
+    },
+    {
+      "clock_deg": 110,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538955
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954642
+        ],
+        [
+          "removable nut journal keeper",
+          0.0500682301560538
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413968
+        ]
+      ]
+    },
+    {
+      "clock_deg": 115,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538899
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219693
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249964
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414008
+        ]
+      ]
+    },
+    {
+      "clock_deg": 120,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145939
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724745
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802396
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740558
+        ]
+      ]
+    },
+    {
+      "clock_deg": 125,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538935
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954636
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605405
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413875
+        ]
+      ]
+    },
+    {
+      "clock_deg": 130,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538897
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196958
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192498994
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413992
+        ]
+      ]
+    },
+    {
+      "clock_deg": 135,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145955
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247324
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802366
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.065452677917405
+        ]
+      ]
+    },
+    {
+      "clock_deg": 140,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538974
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546348
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605375
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441392
+        ]
+      ]
+    },
+    {
+      "clock_deg": 145,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388816
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219685
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249894
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.05683869223038953
+        ]
+      ]
+    },
+    {
+      "clock_deg": 150,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.048232868671459456
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247347
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802398
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.008375077329692327
+        ]
+      ]
+    },
+    {
+      "clock_deg": 155,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538887
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546392
+        ],
+        [
+          "removable nut journal keeper",
+          0.050068230156054154
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.05683869223038916
+        ]
+      ]
+    },
+    {
+      "clock_deg": 160,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538924
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219695
+        ],
+        [
+          "removable nut journal keeper",
+          0.0498140781924992
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413956
+        ]
+      ]
+    },
+    {
+      "clock_deg": 165,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.048232868671459525
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724742
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802416
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.065452677917404
+        ]
+      ]
+    },
+    {
+      "clock_deg": 170,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538896
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546414
+        ],
+        [
+          "removable nut journal keeper",
+          0.050068230156053564
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441402
+        ]
+      ]
+    },
+    {
+      "clock_deg": 175,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538977
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196877
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249959
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413845
+        ]
+      ]
+    },
+    {
+      "clock_deg": 180,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145934
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247377
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802397
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740499
+        ]
+      ]
+    },
+    {
+      "clock_deg": 185,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538974
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546353
+        ],
+        [
+          "removable nut journal keeper",
+          0.050068230156053786
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413843
+        ]
+      ]
+    },
+    {
+      "clock_deg": 190,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388844
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196996
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249894
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413999
+        ]
+      ]
+    },
+    {
+      "clock_deg": 195,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145941
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247388
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588024314
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740578
+        ]
+      ]
+    },
+    {
+      "clock_deg": 200,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538952
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546442
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605358
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413975
+        ]
+      ]
+    },
+    {
+      "clock_deg": 205,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538895
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196913
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249967
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414008
+        ]
+      ]
+    },
+    {
+      "clock_deg": 210,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.048232868671459365
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724739
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588023905
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0654526779174054
+        ]
+      ]
+    },
+    {
+      "clock_deg": 215,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538939
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954632
+        ],
+        [
+          "removable nut journal keeper",
+          0.050068230156053994
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441387
+        ]
+      ]
+    },
+    {
+      "clock_deg": 220,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388914
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219696
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249921
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441399
+        ]
+      ]
+    },
+    {
+      "clock_deg": 225,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145961
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247313
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802383
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740511
+        ]
+      ]
+    },
+    {
+      "clock_deg": 230,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538971
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546392
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605403
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413918
+        ]
+      ]
+    },
+    {
+      "clock_deg": 235,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538885
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219685
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192498834
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414007
+        ]
+      ]
+    },
+    {
+      "clock_deg": 240,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145944
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247352
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802382
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740551
+        ]
+      ]
+    },
+    {
+      "clock_deg": 245,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815389
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546392
+        ],
+        [
+          "removable nut journal keeper",
+          0.0500682301560542
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414018
+        ]
+      ]
+    },
+    {
+      "clock_deg": 250,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815389
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196971
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249903
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413967
+        ]
+      ]
+    },
+    {
+      "clock_deg": 255,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145965
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247421
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588024425
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740365
+        ]
+      ]
+    },
+    {
+      "clock_deg": 260,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538903
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954636
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605357
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441402
+        ]
+      ]
+    },
+    {
+      "clock_deg": 265,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.0479226238153896
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196844
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499577
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.056838692230388135
+        ]
+      ]
+    },
+    {
+      "clock_deg": 270,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145938
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247377
+        ],
+        [
+          "removable nut journal keeper",
+          0.0500104515880238
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.00837507732969224
+        ]
+      ]
+    },
+    {
+      "clock_deg": 275,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815390086
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546367
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605377
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.05683869223038806
+        ]
+      ]
+    },
+    {
+      "clock_deg": 280,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538898
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219698
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192498924
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414003
+        ]
+      ]
+    },
+    {
+      "clock_deg": 285,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145943
+        ],
+        [
+          "indexed journal hub",
+          0.2425441360724742
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802411
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740512
+        ]
+      ]
+    },
+    {
+      "clock_deg": 290,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538936
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954641
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605369
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413974
+        ]
+      ]
+    },
+    {
+      "clock_deg": 295,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388685
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196924
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249968
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414003
+        ]
+      ]
+    },
+    {
+      "clock_deg": 300,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145934
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247438
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588024016
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740556
+        ]
+      ]
+    },
+    {
+      "clock_deg": 305,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538932
+        ],
+        [
+          "indexed journal hub",
+          0.2425473941954636
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605405
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413871
+        ]
+      ]
+    },
+    {
+      "clock_deg": 310,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815388886
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196958
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249906
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441399
+        ]
+      ]
+    },
+    {
+      "clock_deg": 315,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145958
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247324
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802369
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740517
+        ]
+      ]
+    },
+    {
+      "clock_deg": 320,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815389864
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546348
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605406
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.0658521078441392
+        ]
+      ]
+    },
+    {
+      "clock_deg": 325,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538875
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196877
+        ],
+        [
+          "removable nut journal keeper",
+          0.049814078192499035
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414007
+        ]
+      ]
+    },
+    {
+      "clock_deg": 330,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04823286867145954
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247352
+        ],
+        [
+          "removable nut journal keeper",
+          0.05001045158802401
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740518
+        ]
+      ]
+    },
+    {
+      "clock_deg": 335,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.047922623815389
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546392
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605429
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414018
+        ]
+      ]
+    },
+    {
+      "clock_deg": 340,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538915
+        ],
+        [
+          "indexed journal hub",
+          0.24260555682196935
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249912
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413957
+        ]
+      ]
+    },
+    {
+      "clock_deg": 345,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.048232868671459525
+        ],
+        [
+          "indexed journal hub",
+          0.24254413607247408
+        ],
+        [
+          "removable nut journal keeper",
+          0.050010451588024106
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06545267791740401
+        ]
+      ]
+    },
+    {
+      "clock_deg": 350,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.0479226238153891
+        ],
+        [
+          "indexed journal hub",
+          0.24254739419546395
+        ],
+        [
+          "removable nut journal keeper",
+          0.05006823015605365
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784414001
+        ]
+      ]
+    },
+    {
+      "clock_deg": 355,
+      "hits": [
+        [
+          "cross roller CRBT205A",
+          0.04792262381538979
+        ],
+        [
+          "indexed journal hub",
+          0.2426055568219685
+        ],
+        [
+          "removable nut journal keeper",
+          0.04981407819249977
+        ],
+        [
+          "slotted sleeve and skirt",
+          0.06585210784413834
+        ]
+      ]
+    }
+  ],
+  "actual_lug_catch": {
+    "0.0": {
+      "lug_gap_capped_40mm": 15.955381430549485,
+      "lug_overlap": 0.0
+    },
+    "18.0": {
+      "lug_gap_capped_40mm": 16.02951512863659,
+      "lug_overlap": 0.0
+    },
+    "90.0": {
+      "lug_gap_capped_40mm": 16.21634168684112,
+      "lug_overlap": 0.0
+    }
+  },
+  "archived_unbacked_lug_axial_control_mm": 7.547000000000001,
+  "catch_bounding_box": [
+    -16.913,
+    1.591045836189589,
+    13.53710845531856,
+    -15.941999999999998,
+    1.8910458361895888,
+    14.357049782248128
+  ],
+  "clock_trials_with_hits": 72,
+  "coast": {
+    "catch_rotational_coordinate_independent_of_selector": true,
+    "conclusion": "Remote lug imposes no stop on selector or unloaded catch at mu=0. Other interlock parts limit subsequent motion if held engaged. Ramp access is not proof of actual release.",
+    "existing_stop_pilot_withdrawal_ramp_begins_deg": 121.0,
+    "first_pilot_vs_datum_pill_contact_deg": [
+      125.7395314835012,
+      125.73953168839216
+    ],
+    "permitted_path_if_guard_free": "At 117 deg rotate dog 0 to -90, lift keeper .45, withdraw spacer .49, continue to 176. Eject coordinate remains parked throughout. See gages/closure for authorized geometrical corridors. No work or inertia bound; this does not predict a spontaneous release."
+  },
+  "complete_prestroke_obstructions": [
+    {
+      "at_minus_090_mm3": 4.5680041549259906e-05,
+      "home_volume_mm3": 0,
+      "parts": [
+        "pushrod 180",
+        "eject nose bronze bush"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.8002166748046875,
+        0.8002201080322265
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.08537488509969507,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "eject bush (60, 0)"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.7299968719482423,
+        0.7300003051757813
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.1378883699003821,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "pilot web 60"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.3199974060058594,
+        0.3200008392333985
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.05940132961771118,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "eject bush (180, 0)"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.7300003051757813,
+        0.7300037384033203
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.04830828830548358,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "bush spine 180"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.649999237060547,
+        0.6500026702880861
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.1378883699003822,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "pilot web 180"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.3199974060058594,
+        0.3200008392333985
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.137888369900382,
+      "home_volume_mm3": 0,
+      "parts": [
+        "annular ejector",
+        "pilot web 300"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.3199974060058594,
+        0.3200008392333985
+      ]
+    },
+    {
+      "at_minus_090_mm3": 3.755755221807281,
+      "home_volume_mm3": 0,
+      "parts": [
+        "eject crosshead",
+        "eject nose bronze bush"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.0899986267089844,
+        0.09000205993652347
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.09080472871357903,
+      "home_volume_mm3": 0,
+      "parts": [
+        "eject crosshead",
+        "yaw main steel knuckle 5"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.6017555236816405,
+        0.6017589569091797
+      ]
+    },
+    {
+      "at_minus_090_mm3": 0.3389008567163053,
+      "home_volume_mm3": 0,
+      "parts": [
+        "eject crosshead",
+        "yaw main steel knuckle 6"
+      ],
+      "sample_bracket_positive_overlap_mm": [
+        0.6144687652587891,
+        0.6144721984863282
+      ]
+    }
+  ],
+  "diagnostic_local_lockout": {
+    "clear_unloaded_parked_parts": [
+      "wheel",
+      "pin"
+    ],
+    "first_stop_bracket_deg": [
+      2.4983602166175842,
+      2.498360753059387
+    ],
+    "lever_mm": 0.32,
+    "limit": "Local alternate not installed/in mass ledger; unrealistic proof shear, no machined shaft/key/carrier strength, no positive independent transmission or commanded release. Not an accepted substitute.",
+    "parked_dog_and_new_wheel_union_components": 1,
+    "pin_OD_mm": 0.172,
+    "pin_contact_force_for_75_Nmm": 234.375,
+    "pin_nominal_single_shear_for_75_Nmm_MPa": 10087.05781156381,
+    "positive_forced_overlap_at_18deg_mm3": 0.005655369729716886,
+    "retracted_axial_gap_to_wheel_mm": 0.48999999999999844
+  },
+  "label": "exploratory",
+  "limits": "Park datum only for negative pre-stroke; one finite intrusion defeats the proposed path. Exact R9.5 lug has no modeled connection to remote catch; do not infer shock reliability.",
+  "lower_axial_gap_at_all_catch_angles_mm": 7.547000000000001,
+  "parked_lug_bounding_box": [
+    -25.66,
+    6.16,
+    -0.5,
+    -24.46,
+    7.28,
+    0.5
+  ]
+}

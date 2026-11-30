@@ -1,0 +1,118 @@
+{
+  "label": "exploratory",
+  "baseline_div3_MPa": [
+    276.4851788562901,
+    608.8522225702569
+  ],
+  "station1_deep_dovetail": {
+    "params": {
+      "x_center": -10.21,
+      "y_top": 10.55,
+      "hw_top": 2.35,
+      "hx_top": 0.6
+    },
+    "seat_volume_mm3": 5.148738538708253,
+    "div3_min_necessary_MPa": 110.09727206441403,
+    "ratio_vs_17_4PH_H1025_yield": 9.08287717987177,
+    "ratio_vs_7075_T6_yield": 4.568687221475501,
+    "rows": [
+      {
+        "div": 0,
+        "face_cells": 32,
+        "feasible": true,
+        "min_necessary_MPa": 66.28099169793992,
+        "dual_ratio_MPa": 66.28099169793968,
+        "eq_max_residual": 7.958078640513122e-13
+      },
+      {
+        "div": 1,
+        "face_cells": 128,
+        "feasible": true,
+        "min_necessary_MPa": 84.959234077191,
+        "dual_ratio_MPa": 84.95923407719101,
+        "eq_max_residual": 8.171241461241152e-14
+      },
+      {
+        "div": 2,
+        "face_cells": 512,
+        "feasible": true,
+        "min_necessary_MPa": 100.0097730066968,
+        "dual_ratio_MPa": 100.00977300669683,
+        "eq_max_residual": 2.904898543931722e-13
+      },
+      {
+        "div": 3,
+        "face_cells": 2048,
+        "feasible": true,
+        "min_necessary_MPa": 110.09727206441403,
+        "dual_ratio_MPa": 110.09727206441367,
+        "eq_max_residual": 4.263256414560601e-14
+      }
+    ]
+  },
+  "station1_deep_wide_dovetail": {
+    "params": {
+      "x_center": -10.21,
+      "y_top": 10.55,
+      "hw_top": 2.5,
+      "hx_top": 1.1
+    },
+    "seat_volume_mm3": 9.809904995575694,
+    "div3_min_necessary_MPa": 35.567029881832184,
+    "ratio_vs_17_4PH_H1025_yield": 28.11592655676894,
+    "ratio_vs_7075_T6_yield": 14.142311058054778,
+    "rows": [
+      {
+        "div": 0,
+        "face_cells": 32,
+        "feasible": true,
+        "min_necessary_MPa": 23.17763462986682,
+        "dual_ratio_MPa": 23.17763462986668,
+        "eq_max_residual": 6.230571614196379e-13
+      },
+      {
+        "div": 1,
+        "face_cells": 128,
+        "feasible": true,
+        "min_necessary_MPa": 28.726651004517038,
+        "dual_ratio_MPa": 28.726651004517024,
+        "eq_max_residual": 1.9526158467897403e-13
+      },
+      {
+        "div": 2,
+        "face_cells": 512,
+        "feasible": true,
+        "min_necessary_MPa": 32.88853546830622,
+        "dual_ratio_MPa": 32.88853546830625,
+        "eq_max_residual": 5.577760475716786e-13
+      },
+      {
+        "div": 3,
+        "face_cells": 2048,
+        "feasible": true,
+        "min_necessary_MPa": 35.567029881832184,
+        "dual_ratio_MPa": 35.567029881832156,
+        "eq_max_residual": 1.0742517986273015e-12
+      }
+    ]
+  },
+  "steel_insert_ring": {
+    "material": "17-4PH H1025",
+    "Sy_MPa": 1000.0,
+    "x_range_mm": [
+      -16.1,
+      -8.5
+    ],
+    "r_range_mm": [
+      9.7,
+      10.9
+    ],
+    "volume_mm3": 590.2172950152219,
+    "mass_steel_g": 4.603694901118731,
+    "mass_al_replaced_g": 1.6585105989927735,
+    "mass_delta_g": 2.9451843021259574,
+    "outer_7075_interface_pressure_MPa": 0.4879919790960373,
+    "outer_7075_yield_margin": 1030.7546466885865
+  },
+  "scope": "Exploratory convex-relaxation mortise lower bound + cylindrical steel-to-7075 interface sizing; not a full elastic 3D FEA or fatigue qualification."
+}

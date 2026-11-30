@@ -1,0 +1,151 @@
+{
+  "four_heads": [
+    {
+      "axial_optical_probe_mm": 0.025,
+      "clock": 206.0,
+      "gap": 0.20000000000000284,
+      "head_OD": 0.48799999999999955,
+      "obstructions_at_zero": [],
+      "radius_mm": 12.2
+    },
+    {
+      "axial_optical_probe_mm": 0.025,
+      "clock": 208.8125,
+      "gap": 0.20000000000000284,
+      "head_OD": 0.48799999999999955,
+      "obstructions_at_zero": [],
+      "radius_mm": 12.2
+    },
+    {
+      "axial_optical_probe_mm": 0.025,
+      "clock": 229.0,
+      "gap": 0.20000000000000284,
+      "head_OD": 0.48799999999999955,
+      "obstructions_at_zero": [],
+      "radius_mm": 12.34
+    },
+    {
+      "axial_optical_probe_mm": 0.025,
+      "clock": 233.5,
+      "gap": 0.20000000000000284,
+      "head_OD": 0.48799999999999955,
+      "obstructions_at_zero": [],
+      "radius_mm": 12.34
+    }
+  ],
+  "guide_lands": [
+    [
+      "eject bush (60, 0)",
+      [
+        -1.94,
+        -1.58
+      ]
+    ],
+    [
+      "eject bush (180, 0)",
+      [
+        -1.94,
+        -1.58
+      ]
+    ],
+    [
+      "eject bush (180, 1)",
+      [
+        -16.3,
+        -15.94
+      ]
+    ]
+  ],
+  "guide_rod_swept_tip_range_x": [
+    -17.43,
+    -0.73
+  ],
+  "label": "exploratory",
+  "limits": "Body geometry only; zero-pose optical path is not calibrated resolution, distal tip metrology, co-movement, lens/illumination/relay wiring, mounting stiffness, side force, power-off capture or duty. No self-stress, preload or elastic error bounded.",
+  "pin_depth": {
+    "pilot": {
+      "actual_collar_x": [
+        -14.835,
+        -14.605
+      ],
+      "actual_front_pad_edges_x": [
+        -16.400000000000002,
+        -15.960000000000003
+      ],
+      "clock": 75,
+      "gap_to_fork": 0.025000000000000355,
+      "near_far": [
+        {
+          "detector": "far",
+          "gap_mm": 0.07999999999999981,
+          "selector_deg": 0
+        },
+        {
+          "detector": "far",
+          "gap_mm": 0.07999999999999981,
+          "selector_deg": 176
+        },
+        {
+          "detector": "near",
+          "gap_mm": 0.07999999999999981,
+          "selector_deg": 59
+        }
+      ],
+      "nominal_overhang_outer_minus_inner_mm": 1.7950000000000017,
+      "plus_0p025_axial_float_mm": 1.820000000000002,
+      "pressure_band": [
+        [
+          5.588278701436277,
+          18.560817362257346
+        ],
+        [
+          5.638278701436277,
+          18.474214821878903
+        ]
+      ],
+      "pressure_lever_including_0p06": 5.937605645780503
+    },
+    "primary": {
+      "actual_collar_x": [
+        -14.865,
+        -14.635
+      ],
+      "actual_front_pad_edges_x": [
+        -16.400000000000002,
+        -15.960000000000003
+      ],
+      "clock": 93,
+      "gap_to_fork": 0.025000000000000355,
+      "near_far": [
+        {
+          "detector": "near",
+          "gap_mm": 0.08012849350095927,
+          "selector_deg": 0
+        },
+        {
+          "detector": "far",
+          "gap_mm": 0.08012849350095927,
+          "selector_deg": 176
+        },
+        {
+          "detector": "near",
+          "gap_mm": 0.08012849350095927,
+          "selector_deg": 59
+        }
+      ],
+      "nominal_overhang_outer_minus_inner_mm": 1.7650000000000023,
+      "plus_0p025_axial_float_mm": 1.7900000000000027,
+      "pressure_band": [
+        [
+          4.453278701436277,
+          20.52669502884802
+        ],
+        [
+          4.403278701436277,
+          20.613297569226464
+        ]
+      ],
+      "pressure_lever_including_0p06": 8.833411826849371
+    }
+  }
+}

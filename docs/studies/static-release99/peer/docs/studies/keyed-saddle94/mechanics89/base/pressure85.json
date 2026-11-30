@@ -1,0 +1,518 @@
+{
+  "label": "exploratory",
+  "crown_at_1p5": 0.0025602835278290634,
+  "centered_tilt_1000MPa_deg": {
+    "48": 0.0060909646918978644,
+    "72": 0.006249745671722411
+  },
+  "form_sensitivity": [
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.0,
+      "sleeve_toe_R": 3.0,
+      "form": -0.0004,
+      "peak_MPa": 1088.8054886057796,
+      "x_halfwidth_mm": 0.0175,
+      "t_footprint": [
+        -1.425185185185185,
+        1.4251851851851853
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 1.1368683772161603e-13,
+      "complementarity_mm": 2.0617368120916246e-10,
+      "iterations": 1951
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.0,
+      "sleeve_toe_R": 3.0,
+      "form": -0.0002,
+      "peak_MPa": 967.9514201926263,
+      "x_halfwidth_mm": 0.0175,
+      "t_footprint": [
+        -1.4114814814814816,
+        1.4114814814814816
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 7.105427357601002e-15,
+      "complementarity_mm": 2.785969133341226e-10,
+      "iterations": 1751
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.0,
+      "sleeve_toe_R": 3.0,
+      "form": 0.0002,
+      "peak_MPa": 925.6089383593275,
+      "x_halfwidth_mm": 0.0175,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.3977777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 2.5579538487363607e-13,
+      "complementarity_mm": 2.1057564860652717e-10,
+      "iterations": 1951
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.0,
+      "sleeve_toe_R": 3.0,
+      "form": 0.0004,
+      "peak_MPa": 973.8215646317668,
+      "x_halfwidth_mm": 0.0175,
+      "t_footprint": [
+        -1.384074074074074,
+        1.384074074074074
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 3.552713678800501e-14,
+      "complementarity_mm": 2.734466885779066e-10,
+      "iterations": 1951
+    }
+  ],
+  "edge_sensitivity": [
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.25,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": -0.06,
+      "sleeve_toe_R": 3.0,
+      "form": 0.0,
+      "peak_MPa": 4991.079898436833,
+      "x_halfwidth_mm": 0.047500000000000014,
+      "t_footprint": [
+        -1.42,
+        -0.7711111111111111
+      ],
+      "outer_row_peak_MPa": 4991.079898436833,
+      "force_error_N": 1.0658141036401503e-13,
+      "complementarity_mm": 2.8264434933159e-10,
+      "iterations": 2076
+    }
+  ],
+  "rows": [
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 867.114001611683,
+      "x_halfwidth_mm": 0.014999999999999998,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.397777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 4.263256414560601e-14,
+      "complementarity_mm": 2.365240543570138e-10,
+      "iterations": 1451
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 870.912571642088,
+      "x_halfwidth_mm": 0.015000000000000012,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.3977777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 7.105427357601002e-14,
+      "complementarity_mm": 2.443599378832567e-10,
+      "iterations": 1751
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        96,
+        288
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 872.2022948092329,
+      "x_halfwidth_mm": 0.015000000000000006,
+      "t_footprint": [
+        -1.4080555555555554,
+        1.4080555555555554
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 3.126388037344441e-13,
+      "complementarity_mm": 2.2705413081375997e-10,
+      "iterations": 2026
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.1,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2060.5706135443183,
+      "x_halfwidth_mm": 0.03375,
+      "t_footprint": [
+        -1.48,
+        -0.24666666666666665
+      ],
+      "outer_row_peak_MPa": 478.5719281293968,
+      "force_error_N": 4.263256414560601e-14,
+      "complementarity_mm": 2.6707028499524735e-10,
+      "iterations": 1701
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.1,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2067.4297753759815,
+      "x_halfwidth_mm": 0.035,
+      "t_footprint": [
+        -1.48,
+        -0.24666666666666662
+      ],
+      "outer_row_peak_MPa": 154.07893147221606,
+      "force_error_N": 2.1316282072803006e-14,
+      "complementarity_mm": 2.7473662841254187e-10,
+      "iterations": 2051
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.25,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2590.2238278287814,
+      "x_halfwidth_mm": 0.041249999999999995,
+      "t_footprint": [
+        -1.48,
+        -0.8016666666666665
+      ],
+      "outer_row_peak_MPa": 2370.818618394808,
+      "force_error_N": 0.0,
+      "complementarity_mm": 2.6928505562559546e-10,
+      "iterations": 1701
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.25,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2591.154231070597,
+      "x_halfwidth_mm": 0.04250000000000001,
+      "t_footprint": [
+        -1.48,
+        -0.7948148148148148
+      ],
+      "outer_row_peak_MPa": 2525.2471884234874,
+      "force_error_N": 7.105427357601002e-14,
+      "complementarity_mm": 2.5595408258138885e-10,
+      "iterations": 2001
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 1.0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 6191.80979772775,
+      "x_halfwidth_mm": 0.06374999999999999,
+      "t_footprint": [
+        -1.48,
+        -1.2127777777777777
+      ],
+      "outer_row_peak_MPa": 6191.80979772775,
+      "force_error_N": 9.237055564881302e-14,
+      "complementarity_mm": 2.9489289829487397e-10,
+      "iterations": 1726
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 1.0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 7237.229824683405,
+      "x_halfwidth_mm": 0.0625,
+      "t_footprint": [
+        -1.48,
+        -1.2196296296296296
+      ],
+      "outer_row_peak_MPa": 7237.229824683405,
+      "force_error_N": 1.4210854715202004e-14,
+      "complementarity_mm": 2.835181846239099e-10,
+      "iterations": 2001
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.25,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0.06,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2582.4471257259374,
+      "x_halfwidth_mm": 0.041249999999999995,
+      "t_footprint": [
+        -1.5,
+        -0.7902777777777777
+      ],
+      "outer_row_peak_MPa": 1196.6318408322645,
+      "force_error_N": 4.973799150320701e-14,
+      "complementarity_mm": 2.733233461608975e-10,
+      "iterations": 1701
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0.25,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.06,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 2581.065625433857,
+      "x_halfwidth_mm": 0.04250000000000001,
+      "t_footprint": [
+        -1.5,
+        -0.7970370370370371
+      ],
+      "outer_row_peak_MPa": 866.7913457259679,
+      "force_error_N": 2.842170943040401e-14,
+      "complementarity_mm": 2.8491898467278287e-10,
+      "iterations": 2001
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0.06,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 867.0862455279366,
+      "x_halfwidth_mm": 0.014999999999999998,
+      "t_footprint": [
+        -1.3986111111111112,
+        1.3997222222222219
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 2.842170943040401e-14,
+      "complementarity_mm": 1.9245124688749976e-10,
+      "iterations": 1501
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0.06,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 870.890672694699,
+      "x_halfwidth_mm": 0.015000000000000012,
+      "t_footprint": [
+        -1.4053703703703704,
+        1.4064814814814814
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 1.1368683772161603e-13,
+      "complementarity_mm": 2.8475888487478063e-10,
+      "iterations": 1826
+    },
+    {
+      "F": 60.0,
+      "tilt_deg": 0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 908.1987831552183,
+      "x_halfwidth_mm": 0.014999999999999998,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.397777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 8.526512829121202e-14,
+      "complementarity_mm": 2.768247794621842e-10,
+      "iterations": 1326
+    },
+    {
+      "F": 60.0,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 911.1671720917082,
+      "x_halfwidth_mm": 0.015000000000000012,
+      "t_footprint": [
+        -1.4114814814814816,
+        1.4114814814814816
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 1.4210854715202004e-14,
+      "complementarity_mm": 2.8662881822790615e-10,
+      "iterations": 1676
+    },
+    {
+      "F": 65.941,
+      "tilt_deg": 0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 955.4187176405677,
+      "x_halfwidth_mm": 0.018750000000000003,
+      "t_footprint": [
+        -1.4183333333333334,
+        1.4183333333333337
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 7.105427357601002e-14,
+      "complementarity_mm": 2.59063122625032e-10,
+      "iterations": 1526
+    },
+    {
+      "F": 65.941,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 3,
+      "form": 0.0,
+      "peak_MPa": 952.1464453716167,
+      "x_halfwidth_mm": 0.0175,
+      "t_footprint": [
+        -1.4114814814814816,
+        1.4114814814814816
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 1.8474111129762605e-13,
+      "complementarity_mm": 2.8708309492662953e-10,
+      "iterations": 1751
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        48,
+        144
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 2.5,
+      "form": 0.0,
+      "peak_MPa": 894.0750120650847,
+      "x_halfwidth_mm": 0.014999999999999998,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.397777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 3.552713678800501e-14,
+      "complementarity_mm": 2.7651910600688667e-10,
+      "iterations": 1451
+    },
+    {
+      "F": 54.427985247122386,
+      "tilt_deg": 0,
+      "n": [
+        72,
+        216
+      ],
+      "endplay": 0,
+      "sleeve_toe_R": 2.5,
+      "form": 0.0,
+      "peak_MPa": 898.576276079426,
+      "x_halfwidth_mm": 0.015000000000000012,
+      "t_footprint": [
+        -1.3977777777777778,
+        1.3977777777777778
+      ],
+      "outer_row_peak_MPa": 0.0,
+      "force_error_N": 4.973799150320701e-14,
+      "complementarity_mm": 2.652095432370896e-10,
+      "iterations": 1751
+    }
+  ]
+}

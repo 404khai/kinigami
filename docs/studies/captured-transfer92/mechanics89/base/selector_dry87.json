@@ -1,0 +1,61 @@
+{
+  "label": "exploratory",
+  "rows": {
+    "0.023": {
+      "primary": {
+        "spindle_mu": 0.023,
+        "spindle_support_cam_reactions_N": 25.105265677910804,
+        "max_cam_slope": 1.053059890833494,
+        "gear_support_N_per_sun_Nmm": 6.110077137125405,
+        "rear_sun_ground_reaction_lever_upper": 2.036701320803582,
+        "gearhead_Nmm": 12.377643102670632,
+        "all_power_mesh_pessimism_Nmm": 13.35559109721121,
+        "margin_to_18": 5.622356897329368,
+        "sun_mesh_Nmm": 10.56579067170272,
+        "pin_bending_MPa": 535.4110752434297,
+        "evidence": "Conditional efficiency, no circulating torque/preload; complete sun carrier free body."
+      },
+      "pilot": {
+        "spindle_mu": 0.023,
+        "spindle_support_cam_reactions_N": 24.89251382379555,
+        "max_cam_slope": 1.053059890833494,
+        "gear_support_N_per_sun_Nmm": 6.110077137125405,
+        "rear_sun_ground_reaction_lever_upper": 2.036701320803582,
+        "gearhead_Nmm": 12.217561298252003,
+        "all_power_mesh_pessimism_Nmm": 13.182547187664717,
+        "margin_to_18": 5.7824387017479975,
+        "sun_mesh_Nmm": 10.42574755058568,
+        "pin_bending_MPa": 528.3145274896933,
+        "evidence": "Conditional efficiency, no circulating torque/preload; complete sun carrier free body."
+      }
+    },
+    "0.23": {
+      "primary": {
+        "spindle_mu": 0.23,
+        "spindle_support_cam_reactions_N": 25.105265677910804,
+        "max_cam_slope": 1.053059890833494,
+        "gear_support_N_per_sun_Nmm": 6.110077137125405,
+        "rear_sun_ground_reaction_lever_upper": 2.036701320803582,
+        "gearhead_Nmm": 17.714299795928206,
+        "all_power_mesh_pessimism_Nmm": 19.622115317997217,
+        "margin_to_18": 0.2857002040717944,
+        "sun_mesh_Nmm": 15.234416580613091,
+        "pin_bending_MPa": 771.989112369752,
+        "evidence": "Conditional efficiency, no circulating torque/preload; complete sun carrier free body."
+      },
+      "pilot": {
+        "spindle_mu": 0.23,
+        "spindle_support_cam_reactions_N": 24.89251382379555,
+        "max_cam_slope": 1.053059890833494,
+        "gear_support_N_per_sun_Nmm": 6.110077137125405,
+        "rear_sun_ground_reaction_lever_upper": 2.036701320803582,
+        "gearhead_Nmm": 17.490626325864714,
+        "all_power_mesh_pessimism_Nmm": 19.373937404857468,
+        "margin_to_18": 0.5093736741352863,
+        "sun_mesh_Nmm": 15.038742056749934,
+        "pin_bending_MPa": 762.0734978668163,
+        "evidence": "Conditional efficiency, no circulating torque/preload; complete sun carrier free body."
+      }
+    }
+  }
+}

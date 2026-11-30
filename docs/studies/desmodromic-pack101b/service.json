@@ -1,0 +1,2514 @@
+{
+ "label": "exploratory",
+ "method": "Finite actual stationary/moving solids; each pair broad-phased by full-path convex hull. Positive actual intersections are witnesses; hull-only candidates not cleared. Straight reverse is corresponding assembly path, not proof no alternative sequence exists.",
+ "paths": {
+  "PCB below after cell": {
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "collision_pairs": 1,
+   "hull_only_unresolved": 0,
+   "mm": 23,
+   "moving": [
+    "PCB",
+    "MCU and driver packages",
+    "PCB standoffs"
+   ],
+   "pairs": {
+    "MCU and driver packages | front metal frame": {
+     "hull": 2.64409367,
+     "sampled_penetrations": [
+      [
+       0.0,
+       1.29138462
+      ],
+      [
+       0.05,
+       1.13786892
+      ],
+      [
+       0.12,
+       0.93562422
+      ],
+      [
+       0.25,
+       0.59962835
+      ],
+      [
+       0.5,
+       0.13442768
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover",
+    "cell",
+    "cell cradle",
+    "head harness",
+    "motor harness",
+    "yaw harness",
+    "sensor harness",
+    "switch harness",
+    "cell leads"
+   ],
+   "theta": 0
+  },
+  "bit withdrawal 0": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 1,
+   "hull_only_unresolved": 1,
+   "mm": 21,
+   "moving": [
+    "hex bit"
+   ],
+   "pairs": {
+    "hex bit | coupler motor saddle": {
+     "hull": 0.13987618,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.13987618
+      ],
+      [
+       0.05,
+       0.13987618
+      ],
+      [
+       0.12,
+       0.13987618
+      ],
+      [
+       0.25,
+       0.13987618
+      ],
+      [
+       0.5,
+       0.13987618
+      ],
+      [
+       1.0,
+       0.13987618
+      ],
+      [
+       2.0,
+       0.13987618
+      ],
+      [
+       3.0,
+       0.13987618
+      ],
+      [
+       4.0,
+       0.13987618
+      ],
+      [
+       6.0,
+       0.13987618
+      ],
+      [
+       8.0,
+       0.12588856
+      ],
+      [
+       10.0,
+       0.08284973
+      ],
+      [
+       12.0,
+       0.03981091
+      ]
+     ]
+    },
+    "hex bit | cover screw 0": {
+     "hull": 0.06635016,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "bit withdrawal 1": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 1,
+   "mm": 21,
+   "moving": [
+    "hex bit"
+   ],
+   "pairs": {
+    "hex bit | cover screw 1": {
+     "hull": 0.06635016,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "bit withdrawal 2": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 1,
+   "mm": 21,
+   "moving": [
+    "hex bit"
+   ],
+   "pairs": {
+    "hex bit | cover screw 2": {
+     "hull": 0.06635016,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "bit withdrawal 3": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 1,
+   "mm": 21,
+   "moving": [
+    "hex bit"
+   ],
+   "pairs": {
+    "hex bit | cover screw 3": {
+     "hull": 0.06635016,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "cell and cradle below": {
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 0,
+   "mm": 23,
+   "moving": [
+    "cell",
+    "cell cradle"
+   ],
+   "pairs": {},
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover",
+    "cell leads"
+   ],
+   "theta": 0
+  },
+  "coupler motor aft": {
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "collision_pairs": 3,
+   "hull_only_unresolved": 2,
+   "mm": 26,
+   "moving": [
+    "coupler motor",
+    "coupler journal",
+    "motor bevel"
+   ],
+   "pairs": {
+    "coupler motor | yaw output wheel": {
+     "hull": 0.2436897,
+     "sampled_penetrations": [
+      [
+       2.0,
+       0.03880182
+      ],
+      [
+       3.0,
+       0.1163764
+      ],
+      [
+       4.0,
+       0.18969601
+      ],
+      [
+       6.0,
+       0.2436897
+      ],
+      [
+       8.0,
+       0.2436897
+      ],
+      [
+       10.0,
+       0.2436897
+      ],
+      [
+       12.0,
+       0.2436897
+      ],
+      [
+       15.0,
+       0.2436897
+      ],
+      [
+       20.0,
+       0.2436897
+      ],
+      [
+       24.0,
+       0.00196656
+      ]
+     ]
+    },
+    "motor bevel | coupler bush": {
+     "hull": 4.65133125,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.03975497
+      ],
+      [
+       0.25,
+       0.55656955
+      ],
+      [
+       0.5,
+       1.55044375
+      ],
+      [
+       1.0,
+       3.48729309
+      ],
+      [
+       2.0,
+       0.6249354
+      ]
+     ]
+    },
+    "motor bevel | front metal frame": {
+     "hull": 14.81168601,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.07865035
+      ],
+      [
+       0.25,
+       1.061713
+      ],
+      [
+       0.5,
+       2.8393307
+      ],
+      [
+       1.0,
+       4.78779236
+      ],
+      [
+       2.0,
+       0.31244015
+      ]
+     ]
+    },
+    "motor bevel | worm bevel": {
+     "hull": 0.17970406,
+     "sampled_penetrations": []
+    },
+    "motor bevel | yaw output wheel": {
+     "hull": 0.00648118,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover",
+    "motor harness",
+    "coupler motor saddle"
+   ],
+   "theta": 0
+  },
+  "dog installation inverse without plate": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 0,
+   "mm": 14,
+   "moving": [
+    "dog and axial pin 0"
+   ],
+   "pairs": {},
+   "removed": [
+    "dog and axial pin 120",
+    "dog and axial pin 240",
+    "blind track plate",
+    "wheel 108",
+    "ejector fork and pins",
+    "fork slide and rear bridge",
+    "worm thread",
+    "worm shaft",
+    "worm bevel",
+    "motor bevel",
+    "coupler journal",
+    "coupler motor",
+    "cam front sleeve",
+    "drum rear journal",
+    "cam rear sleeve",
+    "worm bush 0",
+    "worm bush 1",
+    "coupler bush",
+    "front metal frame",
+    "coupler motor saddle",
+    "yaw pinion",
+    "yaw compound wheel",
+    "yaw compound pinion",
+    "yaw output wheel",
+    "yaw motor",
+    "yaw motor journal",
+    "idler journal",
+    "yaw spindle",
+    "pivot bottom bush",
+    "pivot top bush",
+    "idler bottom bush",
+    "idler top bush",
+    "pivot fork and idler bridge",
+    "yaw motor clamp",
+    "yoke",
+    "tail with three V keys",
+    "cell",
+    "PCB",
+    "cell cradle",
+    "PCB standoffs",
+    "MCU and driver packages",
+    "cam optical head",
+    "fork end switch",
+    "yaw readhead",
+    "head harness",
+    "motor harness",
+    "yaw harness",
+    "sensor harness",
+    "switch harness",
+    "cell leads",
+    "upper cover",
+    "lower cover",
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "eject driving face crown",
+    "eject return face crown",
+    "crown strap 40",
+    "crown strap 220",
+    "machined chassis tie",
+    "frame screw 0",
+    "frame screw 1",
+    "worm thrust collar 0",
+    "worm thrust collar 1",
+    "yaw thrust collar",
+    "idler thrust collar"
+   ],
+   "theta": 0
+  },
+  "front cassette negative X": {
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "collision_pairs": 11,
+   "hull_only_unresolved": 25,
+   "mm": 24,
+   "moving": [
+    "blind track plate",
+    "wheel 108",
+    "drum rear journal",
+    "eject driving face crown",
+    "eject return face crown",
+    "crown strap 40",
+    "crown strap 220",
+    "dog and axial pin 0",
+    "dog and axial pin 120",
+    "dog and axial pin 240",
+    "funnel and three dog guides",
+    "front metal frame",
+    "cam front sleeve",
+    "cam rear sleeve",
+    "ejector fork and pins"
+   ],
+   "pairs": {
+    "cam rear sleeve | fork end switch": {
+     "hull": 6.3,
+     "sampled_penetrations": []
+    },
+    "cam rear sleeve | fork slide and rear bridge": {
+     "hull": 6.71328,
+     "sampled_penetrations": []
+    },
+    "cam rear sleeve | switch harness": {
+     "hull": 0.6107857,
+     "sampled_penetrations": []
+    },
+    "drum rear journal | fork end switch": {
+     "hull": 6.3,
+     "sampled_penetrations": []
+    },
+    "drum rear journal | fork slide and rear bridge": {
+     "hull": 6.7392,
+     "sampled_penetrations": []
+    },
+    "drum rear journal | switch harness": {
+     "hull": 0.62071738,
+     "sampled_penetrations": []
+    },
+    "eject driving face crown | fork end switch": {
+     "hull": 5.64,
+     "sampled_penetrations": []
+    },
+    "eject driving face crown | fork slide and rear bridge": {
+     "hull": 5.9616,
+     "sampled_penetrations": []
+    },
+    "eject driving face crown | switch harness": {
+     "hull": 0.32276701,
+     "sampled_penetrations": []
+    },
+    "eject return face crown | fork end switch": {
+     "hull": 1.755,
+     "sampled_penetrations": []
+    },
+    "eject return face crown | fork slide and rear bridge": {
+     "hull": 4.84272,
+     "sampled_penetrations": []
+    },
+    "ejector fork and pins | fork end switch": {
+     "hull": 1.8154366,
+     "sampled_penetrations": []
+    },
+    "ejector fork and pins | fork slide and rear bridge": {
+     "hull": 5.6606644,
+     "sampled_penetrations": []
+    },
+    "front metal frame | MCU and driver packages": {
+     "hull": 9.92329084,
+     "sampled_penetrations": [
+      [
+       0.0,
+       1.29138462
+      ],
+      [
+       0.05,
+       1.29138462
+      ],
+      [
+       0.12,
+       1.29138462
+      ],
+      [
+       0.25,
+       1.29138462
+      ],
+      [
+       0.5,
+       1.29138462
+      ],
+      [
+       1.0,
+       1.29138462
+      ],
+      [
+       2.0,
+       1.29138462
+      ],
+      [
+       3.0,
+       0.43040904
+      ]
+     ]
+    },
+    "front metal frame | PCB": {
+     "hull": 11.23732676,
+     "sampled_penetrations": []
+    },
+    "front metal frame | cam optical head": {
+     "hull": 0.69336211,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.0546935
+      ],
+      [
+       0.05,
+       0.0507302
+      ],
+      [
+       0.12,
+       0.04518158
+      ],
+      [
+       0.25,
+       0.03487701
+      ],
+      [
+       0.5,
+       0.01506053
+      ]
+     ]
+    },
+    "front metal frame | coupler bush": {
+     "hull": 4.65133125,
+     "sampled_penetrations": []
+    },
+    "front metal frame | coupler journal": {
+     "hull": 3.34953268,
+     "sampled_penetrations": []
+    },
+    "front metal frame | coupler motor": {
+     "hull": 53.665094,
+     "sampled_penetrations": []
+    },
+    "front metal frame | coupler motor saddle": {
+     "hull": 39.70023861,
+     "sampled_penetrations": []
+    },
+    "front metal frame | fork end switch": {
+     "hull": 6.3,
+     "sampled_penetrations": []
+    },
+    "front metal frame | fork slide and rear bridge": {
+     "hull": 7.24214478,
+     "sampled_penetrations": []
+    },
+    "front metal frame | frame screw 0": {
+     "hull": 1.62854954,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.00806822
+      ],
+      [
+       0.12,
+       0.03152184
+      ],
+      [
+       0.25,
+       0.04854757
+      ],
+      [
+       0.5,
+       0.02533403
+      ]
+     ]
+    },
+    "front metal frame | head harness": {
+     "hull": 1.63023105,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.5139485
+      ],
+      [
+       0.05,
+       0.5139485
+      ],
+      [
+       0.12,
+       0.5139485
+      ],
+      [
+       0.25,
+       0.5139485
+      ],
+      [
+       0.5,
+       0.5139485
+      ],
+      [
+       1.0,
+       0.5139485
+      ],
+      [
+       2.0,
+       0.5139485
+      ],
+      [
+       3.0,
+       0.5139485
+      ],
+      [
+       4.0,
+       0.61855236
+      ]
+     ]
+    },
+    "front metal frame | machined chassis tie": {
+     "hull": 1.9514886,
+     "sampled_penetrations": []
+    },
+    "front metal frame | motor bevel": {
+     "hull": 8.68171387,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.07865035
+      ],
+      [
+       0.25,
+       1.061713
+      ],
+      [
+       0.5,
+       2.8393307
+      ],
+      [
+       1.0,
+       4.78779236
+      ],
+      [
+       2.0,
+       0.31244015
+      ]
+     ]
+    },
+    "front metal frame | switch harness": {
+     "hull": 0.71010249,
+     "sampled_penetrations": []
+    },
+    "front metal frame | worm bevel": {
+     "hull": 8.69671045,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.00029257
+      ],
+      [
+       0.25,
+       0.00745833
+      ],
+      [
+       0.5,
+       0.0615903
+      ],
+      [
+       1.0,
+       0.47757536
+      ],
+      [
+       2.0,
+       2.55675747
+      ],
+      [
+       3.0,
+       2.21348133
+      ],
+      [
+       4.0,
+       2.51810123
+      ],
+      [
+       6.0,
+       0.02538463
+      ]
+     ]
+    },
+    "front metal frame | worm bush 0": {
+     "hull": 13.07805457,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.42623025
+      ],
+      [
+       0.12,
+       1.02231503
+      ],
+      [
+       0.25,
+       2.12735619
+      ],
+      [
+       0.5,
+       4.23715348
+      ],
+      [
+       1.0,
+       6.74225891
+      ],
+      [
+       2.0,
+       4.64641234
+      ],
+      [
+       3.0,
+       3.16842826
+      ]
+     ]
+    },
+    "front metal frame | worm bush 1": {
+     "hull": 3.97843731,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.12966228
+      ],
+      [
+       0.12,
+       0.31099551
+      ],
+      [
+       0.25,
+       0.6471569
+      ],
+      [
+       0.5,
+       1.28897226
+      ],
+      [
+       1.0,
+       2.05104316
+      ],
+      [
+       2.0,
+       1.41347172
+      ],
+      [
+       3.0,
+       0.96385843
+      ]
+     ]
+    },
+    "front metal frame | worm shaft": {
+     "hull": 23.7719261,
+     "sampled_penetrations": [
+      [
+       1.0,
+       1.47024491
+      ],
+      [
+       2.0,
+       4.53670783
+      ],
+      [
+       3.0,
+       1.17448608
+      ],
+      [
+       4.0,
+       0.37560343
+      ]
+     ]
+    },
+    "front metal frame | worm thread": {
+     "hull": 41.40155386,
+     "sampled_penetrations": []
+    },
+    "front metal frame | worm thrust collar 0": {
+     "hull": 1.19013196,
+     "sampled_penetrations": []
+    },
+    "front metal frame | worm thrust collar 1": {
+     "hull": 1.45887143,
+     "sampled_penetrations": []
+    },
+    "wheel 108 | worm bevel": {
+     "hull": 0.00028685,
+     "sampled_penetrations": [
+      [
+       0.5,
+       0.0001658
+      ]
+     ]
+    },
+    "wheel 108 | worm thread": {
+     "hull": 1.32791628,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.00059059
+      ],
+      [
+       0.25,
+       0.00872252
+      ],
+      [
+       0.5,
+       0.0268242
+      ],
+      [
+       1.0,
+       0.0224393
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover"
+   ],
+   "theta": 0
+  },
+  "last cam onto ejector; reverse incidence +X": {
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "collision_pairs": 2,
+   "hull_only_unresolved": 1,
+   "mm": 16,
+   "moving": [
+    "ejector fork and pins"
+   ],
+   "pairs": {
+    "ejector fork and pins | drum rear journal": {
+     "hull": 2.95757724,
+     "sampled_penetrations": [
+      [
+       0.5,
+       0.23704386
+      ],
+      [
+       1.0,
+       1.15722364
+      ],
+      [
+       2.0,
+       0.11849201
+      ]
+     ]
+    },
+    "ejector fork and pins | eject driving face crown": {
+     "hull": 0.73307511,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.03307849
+      ],
+      [
+       0.25,
+       0.19668304
+      ],
+      [
+       0.5,
+       0.40604602
+      ],
+      [
+       1.0,
+       0.26750924
+      ]
+     ]
+    },
+    "ejector fork and pins | eject return face crown": {
+     "hull": 2.92394074,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [
+    "funnel and three dog guides",
+    "dog and axial pin 0",
+    "dog and axial pin 120",
+    "dog and axial pin 240",
+    "fork slide and rear bridge",
+    "worm thread",
+    "worm shaft",
+    "worm bevel",
+    "motor bevel",
+    "coupler journal",
+    "coupler motor",
+    "cam front sleeve",
+    "cam rear sleeve",
+    "worm bush 0",
+    "worm bush 1",
+    "coupler bush",
+    "front metal frame",
+    "coupler motor saddle",
+    "yaw pinion",
+    "yaw compound wheel",
+    "yaw compound pinion",
+    "yaw output wheel",
+    "yaw motor",
+    "yaw motor journal",
+    "idler journal",
+    "yaw spindle",
+    "pivot bottom bush",
+    "pivot top bush",
+    "idler bottom bush",
+    "idler top bush",
+    "pivot fork and idler bridge",
+    "yaw motor clamp",
+    "yoke",
+    "tail with three V keys",
+    "cell",
+    "PCB",
+    "cell cradle",
+    "PCB standoffs",
+    "MCU and driver packages",
+    "cam optical head",
+    "fork end switch",
+    "yaw readhead",
+    "head harness",
+    "motor harness",
+    "yaw harness",
+    "sensor harness",
+    "switch harness",
+    "cell leads",
+    "upper cover",
+    "lower cover",
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "machined chassis tie",
+    "frame screw 0",
+    "frame screw 1",
+    "worm thrust collar 0",
+    "worm thrust collar 1",
+    "yaw thrust collar",
+    "idler thrust collar"
+   ],
+   "theta": 0
+  },
+  "last cam onto ejector; reverse incidence -X": {
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "collision_pairs": 3,
+   "hull_only_unresolved": 0,
+   "mm": 16,
+   "moving": [
+    "ejector fork and pins"
+   ],
+   "pairs": {
+    "ejector fork and pins | blind track plate": {
+     "hull": 5.16212038,
+     "sampled_penetrations": [
+      [
+       10.0,
+       0.79049374
+      ]
+     ]
+    },
+    "ejector fork and pins | eject return face crown": {
+     "hull": 22.59743702,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.03307849
+      ],
+      [
+       0.25,
+       0.19668304
+      ],
+      [
+       0.5,
+       0.64184682
+      ],
+      [
+       1.0,
+       1.4174593
+      ],
+      [
+       2.0,
+       1.41828949
+      ],
+      [
+       3.0,
+       1.41828949
+      ],
+      [
+       4.0,
+       1.41828949
+      ],
+      [
+       6.0,
+       1.41828949
+      ]
+     ]
+    },
+    "ejector fork and pins | wheel 108": {
+     "hull": 6.11485339,
+     "sampled_penetrations": [
+      [
+       8.0,
+       2.19869199
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "funnel and three dog guides",
+    "dog and axial pin 0",
+    "dog and axial pin 120",
+    "dog and axial pin 240",
+    "fork slide and rear bridge",
+    "worm thread",
+    "worm shaft",
+    "worm bevel",
+    "motor bevel",
+    "coupler journal",
+    "coupler motor",
+    "cam front sleeve",
+    "cam rear sleeve",
+    "worm bush 0",
+    "worm bush 1",
+    "coupler bush",
+    "front metal frame",
+    "coupler motor saddle",
+    "yaw pinion",
+    "yaw compound wheel",
+    "yaw compound pinion",
+    "yaw output wheel",
+    "yaw motor",
+    "yaw motor journal",
+    "idler journal",
+    "yaw spindle",
+    "pivot bottom bush",
+    "pivot top bush",
+    "idler bottom bush",
+    "idler top bush",
+    "pivot fork and idler bridge",
+    "yaw motor clamp",
+    "yoke",
+    "tail with three V keys",
+    "cell",
+    "PCB",
+    "cell cradle",
+    "PCB standoffs",
+    "MCU and driver packages",
+    "cam optical head",
+    "fork end switch",
+    "yaw readhead",
+    "head harness",
+    "motor harness",
+    "yaw harness",
+    "sensor harness",
+    "switch harness",
+    "cell leads",
+    "upper cover",
+    "lower cover",
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "machined chassis tie",
+    "frame screw 0",
+    "frame screw 1",
+    "worm thrust collar 0",
+    "worm thrust collar 1",
+    "yaw thrust collar",
+    "idler thrust collar"
+   ],
+   "theta": 0
+  },
+  "lower clamshell": {
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "collision_pairs": 7,
+   "hull_only_unresolved": 28,
+   "mm": 24,
+   "moving": [
+    "lower cover"
+   ],
+   "pairs": {
+    "lower cover | MCU and driver packages": {
+     "hull": 83.38,
+     "sampled_penetrations": []
+    },
+    "lower cover | PCB": {
+     "hull": 460.8,
+     "sampled_penetrations": []
+    },
+    "lower cover | PCB standoffs": {
+     "hull": 2.83283023,
+     "sampled_penetrations": []
+    },
+    "lower cover | blind track plate": {
+     "hull": 207.63151087,
+     "sampled_penetrations": []
+    },
+    "lower cover | cam front sleeve": {
+     "hull": 19.88304596,
+     "sampled_penetrations": []
+    },
+    "lower cover | cam rear sleeve": {
+     "hull": 10.13151548,
+     "sampled_penetrations": []
+    },
+    "lower cover | cell": {
+     "hull": 1672.0,
+     "sampled_penetrations": []
+    },
+    "lower cover | cell cradle": {
+     "hull": 255.806392,
+     "sampled_penetrations": []
+    },
+    "lower cover | cell leads": {
+     "hull": 1.99479925,
+     "sampled_penetrations": []
+    },
+    "lower cover | crown strap 220": {
+     "hull": 4.14659697,
+     "sampled_penetrations": []
+    },
+    "lower cover | dog and axial pin 120": {
+     "hull": 27.77432375,
+     "sampled_penetrations": []
+    },
+    "lower cover | dog and axial pin 240": {
+     "hull": 27.77432375,
+     "sampled_penetrations": []
+    },
+    "lower cover | drum rear journal": {
+     "hull": 27.78550992,
+     "sampled_penetrations": []
+    },
+    "lower cover | eject driving face crown": {
+     "hull": 66.07118024,
+     "sampled_penetrations": []
+    },
+    "lower cover | eject return face crown": {
+     "hull": 151.43287701,
+     "sampled_penetrations": []
+    },
+    "lower cover | ejector fork and pins": {
+     "hull": 84.0470037,
+     "sampled_penetrations": []
+    },
+    "lower cover | frame screw 0": {
+     "hull": 2.2553284,
+     "sampled_penetrations": []
+    },
+    "lower cover | frame screw 1": {
+     "hull": 2.27905482,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.96892608
+      ],
+      [
+       0.05,
+       0.95778812
+      ],
+      [
+       0.12,
+       0.94219497
+      ],
+      [
+       0.25,
+       0.91323626
+      ],
+      [
+       0.5,
+       0.94890161
+      ],
+      [
+       1.0,
+       1.06109854
+      ]
+     ]
+    },
+    "lower cover | front metal frame": {
+     "hull": 389.30450547,
+     "sampled_penetrations": []
+    },
+    "lower cover | funnel and three dog guides": {
+     "hull": 402.02487791,
+     "sampled_penetrations": []
+    },
+    "lower cover | head harness": {
+     "hull": 3.35025611,
+     "sampled_penetrations": []
+    },
+    "lower cover | machined chassis tie": {
+     "hull": 60.24162068,
+     "sampled_penetrations": [
+      [
+       0.0,
+       3.72941427
+      ],
+      [
+       0.05,
+       3.57851517
+      ],
+      [
+       0.12,
+       3.36725642
+      ],
+      [
+       0.25,
+       2.97491875
+      ],
+      [
+       0.5,
+       2.22122459
+      ],
+      [
+       1.0,
+       0.65698192
+      ],
+      [
+       6.0,
+       0.55389208
+      ],
+      [
+       8.0,
+       0.36781896
+      ]
+     ]
+    },
+    "lower cover | motor harness": {
+     "hull": 3.15341455,
+     "sampled_penetrations": []
+    },
+    "lower cover | pivot bottom bush": {
+     "hull": 36.53897072,
+     "sampled_penetrations": []
+    },
+    "lower cover | pivot fork and idler bridge": {
+     "hull": 181.10779527,
+     "sampled_penetrations": []
+    },
+    "lower cover | sensor harness": {
+     "hull": 3.63616926,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.23248476
+      ],
+      [
+       0.05,
+       0.22234476
+      ],
+      [
+       0.12,
+       0.20814876
+      ],
+      [
+       0.25,
+       0.18181462
+      ],
+      [
+       0.5,
+       0.133131
+      ],
+      [
+       1.0,
+       0.05191016
+      ]
+     ]
+    },
+    "lower cover | switch harness": {
+     "hull": 3.22552766,
+     "sampled_penetrations": []
+    },
+    "lower cover | tail with three V keys": {
+     "hull": 20.38807209,
+     "sampled_penetrations": [
+      [
+       0.0,
+       9.12940256
+      ],
+      [
+       0.05,
+       9.2166025
+      ],
+      [
+       0.12,
+       9.33868243
+      ],
+      [
+       0.25,
+       9.56540228
+      ],
+      [
+       0.5,
+       10.00124962
+      ],
+      [
+       1.0,
+       10.74340354
+      ],
+      [
+       2.0,
+       10.22181881
+      ],
+      [
+       3.0,
+       7.95735458
+      ],
+      [
+       4.0,
+       4.66102948
+      ]
+     ]
+    },
+    "lower cover | wheel 108": {
+     "hull": 231.33696116,
+     "sampled_penetrations": []
+    },
+    "lower cover | yaw harness": {
+     "hull": 1.6691071,
+     "sampled_penetrations": []
+    },
+    "lower cover | yaw motor": {
+     "hull": 216.65708698,
+     "sampled_penetrations": []
+    },
+    "lower cover | yaw motor clamp": {
+     "hull": 22.76321126,
+     "sampled_penetrations": []
+    },
+    "lower cover | yaw spindle": {
+     "hull": 56.76660628,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.87895969
+      ],
+      [
+       0.05,
+       0.58597313
+      ],
+      [
+       0.12,
+       0.17579194
+      ]
+     ]
+    },
+    "lower cover | yaw thrust collar": {
+     "hull": 5.91856036,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.94640813
+      ],
+      [
+       0.05,
+       0.42062584
+      ]
+     ]
+    },
+    "lower cover | yoke": {
+     "hull": 371.36180665,
+     "sampled_penetrations": [
+      [
+       0.0,
+       5.07484553
+      ],
+      [
+       0.05,
+       4.7658585
+      ],
+      [
+       0.12,
+       4.34516724
+      ],
+      [
+       0.25,
+       3.60540089
+      ],
+      [
+       0.5,
+       2.34157179
+      ],
+      [
+       1.0,
+       0.54191283
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3"
+   ],
+   "theta": 0
+  },
+  "screw removal 0": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 1,
+   "hull_only_unresolved": 2,
+   "mm": 24,
+   "moving": [
+    "cover screw 0"
+   ],
+   "pairs": {
+    "cover screw 0 | coupler motor saddle": {
+     "hull": 0.72321209,
+     "sampled_penetrations": [
+      [
+       10.0,
+       0.1112634
+      ],
+      [
+       12.0,
+       0.1112634
+      ],
+      [
+       15.0,
+       0.07232121
+      ]
+     ]
+    },
+    "cover screw 0 | lower cover": {
+     "hull": 1.11028154,
+     "sampled_penetrations": []
+    },
+    "cover screw 0 | upper cover": {
+     "hull": 4.64144087,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "screw removal 1": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 2,
+   "mm": 24,
+   "moving": [
+    "cover screw 1"
+   ],
+   "pairs": {
+    "cover screw 1 | lower cover": {
+     "hull": 1.11028154,
+     "sampled_penetrations": []
+    },
+    "cover screw 1 | upper cover": {
+     "hull": 4.64144087,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "screw removal 2": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 2,
+   "mm": 24,
+   "moving": [
+    "cover screw 2"
+   ],
+   "pairs": {
+    "cover screw 2 | lower cover": {
+     "hull": 1.11028154,
+     "sampled_penetrations": []
+    },
+    "cover screw 2 | upper cover": {
+     "hull": 4.64144087,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "screw removal 3": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 0,
+   "hull_only_unresolved": 2,
+   "mm": 24,
+   "moving": [
+    "cover screw 3"
+   ],
+   "pairs": {
+    "cover screw 3 | lower cover": {
+     "hull": 1.11028154,
+     "sampled_penetrations": []
+    },
+    "cover screw 3 | upper cover": {
+     "hull": 4.64144087,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [],
+   "theta": 0
+  },
+  "upper clamshell": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 6,
+   "hull_only_unresolved": 42,
+   "mm": 24,
+   "moving": [
+    "upper cover"
+   ],
+   "pairs": {
+    "upper cover | blind track plate": {
+     "hull": 202.00814882,
+     "sampled_penetrations": []
+    },
+    "upper cover | cam front sleeve": {
+     "hull": 19.85420905,
+     "sampled_penetrations": []
+    },
+    "upper cover | cam optical head": {
+     "hull": 2.432,
+     "sampled_penetrations": []
+    },
+    "upper cover | cam rear sleeve": {
+     "hull": 10.13151548,
+     "sampled_penetrations": []
+    },
+    "upper cover | coupler bush": {
+     "hull": 4.65133125,
+     "sampled_penetrations": []
+    },
+    "upper cover | coupler journal": {
+     "hull": 3.34953268,
+     "sampled_penetrations": []
+    },
+    "upper cover | coupler motor": {
+     "hull": 536.34979188,
+     "sampled_penetrations": []
+    },
+    "upper cover | coupler motor saddle": {
+     "hull": 111.35482041,
+     "sampled_penetrations": [
+      [
+       0.0,
+       7.95221514
+      ],
+      [
+       0.05,
+       7.74821514
+      ],
+      [
+       0.12,
+       7.46261514
+      ],
+      [
+       0.25,
+       6.93221514
+      ],
+      [
+       0.5,
+       5.91221515
+      ],
+      [
+       1.0,
+       3.87635977
+      ],
+      [
+       2.0,
+       0.62368667
+      ],
+      [
+       8.0,
+       0.00075917
+      ],
+      [
+       10.0,
+       0.16099159
+      ],
+      [
+       12.0,
+       0.45073365
+      ],
+      [
+       15.0,
+       0.44238275
+      ]
+     ]
+    },
+    "upper cover | crown strap 40": {
+     "hull": 4.14659697,
+     "sampled_penetrations": []
+    },
+    "upper cover | dog and axial pin 0": {
+     "hull": 27.77432375,
+     "sampled_penetrations": []
+    },
+    "upper cover | drum rear journal": {
+     "hull": 27.78550992,
+     "sampled_penetrations": []
+    },
+    "upper cover | eject driving face crown": {
+     "hull": 66.07118024,
+     "sampled_penetrations": []
+    },
+    "upper cover | eject return face crown": {
+     "hull": 151.43287701,
+     "sampled_penetrations": []
+    },
+    "upper cover | ejector fork and pins": {
+     "hull": 84.0470037,
+     "sampled_penetrations": []
+    },
+    "upper cover | fork end switch": {
+     "hull": 6.3,
+     "sampled_penetrations": []
+    },
+    "upper cover | fork slide and rear bridge": {
+     "hull": 13.87004,
+     "sampled_penetrations": []
+    },
+    "upper cover | front metal frame": {
+     "hull": 499.69546538,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.0983385
+      ],
+      [
+       0.05,
+       0.075816
+      ],
+      [
+       0.12,
+       0.0491985
+      ],
+      [
+       0.25,
+       0.014976
+      ]
+     ]
+    },
+    "upper cover | funnel and three dog guides": {
+     "hull": 436.68416704,
+     "sampled_penetrations": []
+    },
+    "upper cover | head harness": {
+     "hull": 1.50103362,
+     "sampled_penetrations": []
+    },
+    "upper cover | idler bottom bush": {
+     "hull": 6.93110722,
+     "sampled_penetrations": []
+    },
+    "upper cover | idler journal": {
+     "hull": 15.54020896,
+     "sampled_penetrations": []
+    },
+    "upper cover | idler thrust collar": {
+     "hull": 1.97351631,
+     "sampled_penetrations": []
+    },
+    "upper cover | idler top bush": {
+     "hull": 5.99447111,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.01672691
+      ]
+     ]
+    },
+    "upper cover | machined chassis tie": {
+     "hull": 30.54347379,
+     "sampled_penetrations": []
+    },
+    "upper cover | motor bevel": {
+     "hull": 8.76468364,
+     "sampled_penetrations": []
+    },
+    "upper cover | motor harness": {
+     "hull": 3.40970776,
+     "sampled_penetrations": []
+    },
+    "upper cover | pivot fork and idler bridge": {
+     "hull": 233.15851294,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.27063199
+      ]
+     ]
+    },
+    "upper cover | pivot top bush": {
+     "hull": 34.5090279,
+     "sampled_penetrations": []
+    },
+    "upper cover | sensor harness": {
+     "hull": 3.7407352,
+     "sampled_penetrations": []
+    },
+    "upper cover | switch harness": {
+     "hull": 2.45683993,
+     "sampled_penetrations": []
+    },
+    "upper cover | tail with three V keys": {
+     "hull": 17.75049646,
+     "sampled_penetrations": [
+      [
+       0.0,
+       14.55363396
+      ],
+      [
+       0.05,
+       14.45355389
+      ],
+      [
+       0.12,
+       14.30293235
+      ],
+      [
+       0.25,
+       13.98796852
+      ],
+      [
+       0.5,
+       13.18339679
+      ],
+      [
+       1.0,
+       11.04311131
+      ],
+      [
+       2.0,
+       7.08592715
+      ],
+      [
+       3.0,
+       4.33269768
+      ],
+      [
+       4.0,
+       1.58031486
+      ]
+     ]
+    },
+    "upper cover | wheel 108": {
+     "hull": 231.33696116,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm bevel": {
+     "hull": 8.76468364,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm bush 0": {
+     "hull": 13.07805457,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm bush 1": {
+     "hull": 3.97843731,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm shaft": {
+     "hull": 23.7719261,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm thread": {
+     "hull": 41.40155386,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm thrust collar 0": {
+     "hull": 1.19013196,
+     "sampled_penetrations": []
+    },
+    "upper cover | worm thrust collar 1": {
+     "hull": 1.45887143,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw compound pinion": {
+     "hull": 4.03296258,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw compound wheel": {
+     "hull": 49.93307149,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw motor": {
+     "hull": 318.28125808,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw motor journal": {
+     "hull": 2.1409437,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw output wheel": {
+     "hull": 95.98581736,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw pinion": {
+     "hull": 4.35385978,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw readhead": {
+     "hull": 1.638,
+     "sampled_penetrations": []
+    },
+    "upper cover | yaw spindle": {
+     "hull": 102.40339068,
+     "sampled_penetrations": []
+    },
+    "upper cover | yoke": {
+     "hull": 376.81331745,
+     "sampled_penetrations": [
+      [
+       0.0,
+       0.90172219
+      ],
+      [
+       0.05,
+       0.75355847
+      ],
+      [
+       0.12,
+       0.56673207
+      ],
+      [
+       0.25,
+       0.28160104
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3"
+   ],
+   "theta": 0
+  },
+  "worm lateral": {
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "collision_pairs": 12,
+   "hull_only_unresolved": 1,
+   "mm": 22,
+   "moving": [
+    "worm thread",
+    "worm shaft",
+    "worm bevel",
+    "worm thrust collar 0",
+    "worm thrust collar 1"
+   ],
+   "pairs": {
+    "worm bevel | blind track plate": {
+     "hull": 1.91026314,
+     "sampled_penetrations": [
+      [
+       3.0,
+       0.00157076
+      ],
+      [
+       4.0,
+       0.0134418
+      ],
+      [
+       6.0,
+       0.03812494
+      ],
+      [
+       8.0,
+       0.0177603
+      ]
+     ]
+    },
+    "worm bevel | cam front sleeve": {
+     "hull": 3.39809552,
+     "sampled_penetrations": [
+      [
+       2.0,
+       0.00879753
+      ],
+      [
+       3.0,
+       0.03658236
+      ],
+      [
+       4.0,
+       0.06192378
+      ],
+      [
+       6.0,
+       0.08443234
+      ],
+      [
+       8.0,
+       0.07445695
+      ],
+      [
+       10.0,
+       0.01648591
+      ]
+     ]
+    },
+    "worm bevel | front metal frame": {
+     "hull": 60.84229635,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.00239584
+      ],
+      [
+       0.25,
+       0.01522762
+      ],
+      [
+       0.5,
+       0.03124321
+      ],
+      [
+       1.0,
+       0.06505351
+      ],
+      [
+       2.0,
+       4.68127068
+      ],
+      [
+       3.0,
+       0.16981841
+      ],
+      [
+       4.0,
+       0.14464604
+      ],
+      [
+       6.0,
+       0.1332759
+      ],
+      [
+       8.0,
+       0.13061195
+      ],
+      [
+       10.0,
+       0.18356456
+      ],
+      [
+       12.0,
+       4.81565068
+      ]
+     ]
+    },
+    "worm bevel | motor bevel": {
+     "hull": 0.19123034,
+     "sampled_penetrations": []
+    },
+    "worm bevel | wheel 108": {
+     "hull": 10.1229048,
+     "sampled_penetrations": [
+      [
+       0.5,
+       0.00176989
+      ],
+      [
+       2.0,
+       0.02176533
+      ],
+      [
+       3.0,
+       0.1537024
+      ],
+      [
+       4.0,
+       0.23564044
+      ],
+      [
+       6.0,
+       0.35725767
+      ],
+      [
+       8.0,
+       0.26677915
+      ],
+      [
+       10.0,
+       0.09754465
+      ]
+     ]
+    },
+    "worm bevel | worm bush 0": {
+     "hull": 13.07805457,
+     "sampled_penetrations": [
+      [
+       12.0,
+       3.70139774
+      ]
+     ]
+    },
+    "worm bevel | worm bush 1": {
+     "hull": 3.97843731,
+     "sampled_penetrations": [
+      [
+       2.0,
+       3.70139774
+      ]
+     ]
+    },
+    "worm thread | front metal frame": {
+     "hull": 11.21546385,
+     "sampled_penetrations": [
+      [
+       0.25,
+       1.16e-06
+      ],
+      [
+       0.5,
+       0.39734029
+      ],
+      [
+       1.0,
+       1.17496568
+      ],
+      [
+       2.0,
+       2.74644704
+      ],
+      [
+       3.0,
+       4.30999514
+      ],
+      [
+       4.0,
+       4.84083825
+      ],
+      [
+       6.0,
+       4.84675604
+      ],
+      [
+       8.0,
+       4.60558538
+      ],
+      [
+       10.0,
+       1.47269673
+      ]
+     ]
+    },
+    "worm thread | wheel 108": {
+     "hull": 1.12617761,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.04617277
+      ],
+      [
+       0.12,
+       0.23262988
+      ],
+      [
+       0.25,
+       0.65373121
+      ],
+      [
+       0.5,
+       0.75468345
+      ],
+      [
+       1.0,
+       0.53361803
+      ],
+      [
+       2.0,
+       0.78853231
+      ],
+      [
+       3.0,
+       0.23988001
+      ],
+      [
+       4.0,
+       0.0378558
+      ],
+      [
+       6.0,
+       0.07251153
+      ]
+     ]
+    },
+    "worm thread | worm bush 0": {
+     "hull": 13.07805457,
+     "sampled_penetrations": [
+      [
+       0.5,
+       0.94143797
+      ],
+      [
+       1.0,
+       2.82458867
+      ],
+      [
+       2.0,
+       6.59062767
+      ],
+      [
+       3.0,
+       10.35674093
+      ],
+      [
+       4.0,
+       11.63734249
+      ],
+      [
+       6.0,
+       11.63738403
+      ],
+      [
+       8.0,
+       11.07230723
+      ],
+      [
+       10.0,
+       3.5402115
+      ]
+     ]
+    },
+    "worm thrust collar 1 | wheel 108": {
+     "hull": 0.01535259,
+     "sampled_penetrations": [
+      [
+       6.0,
+       0.00374024
+      ]
+     ]
+    },
+    "worm thrust collar 1 | worm bush 0": {
+     "hull": 11.50796113,
+     "sampled_penetrations": [
+      [
+       10.0,
+       1.41521852
+      ],
+      [
+       12.0,
+       1.41521852
+      ]
+     ]
+    },
+    "worm thrust collar 1 | worm bush 1": {
+     "hull": 3.50080371,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.03724259
+      ],
+      [
+       0.12,
+       0.29794074
+      ],
+      [
+       0.25,
+       0.78209445
+      ],
+      [
+       0.5,
+       1.41521852
+      ],
+      [
+       1.0,
+       1.34073334
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover"
+   ],
+   "theta": 0
+  },
+  "yaw motor down": {
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "collision_pairs": 3,
+   "hull_only_unresolved": 1,
+   "mm": 30,
+   "moving": [
+    "yaw motor",
+    "yaw motor journal",
+    "yaw pinion"
+   ],
+   "pairs": {
+    "yaw motor | machined chassis tie": {
+     "hull": 3.2160025,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.05025004
+      ],
+      [
+       0.25,
+       0.70350055
+      ],
+      [
+       0.5,
+       1.95975152
+      ],
+      [
+       1.0,
+       3.2160025
+      ],
+      [
+       2.0,
+       3.2160025
+      ],
+      [
+       3.0,
+       3.2160025
+      ],
+      [
+       4.0,
+       3.2160025
+      ],
+      [
+       6.0,
+       3.2160025
+      ],
+      [
+       8.0,
+       3.2160025
+      ],
+      [
+       10.0,
+       3.2160025
+      ],
+      [
+       12.0,
+       3.2160025
+      ],
+      [
+       15.0,
+       3.2160025
+      ]
+     ]
+    },
+    "yaw pinion | machined chassis tie": {
+     "hull": 0.02325805,
+     "sampled_penetrations": [
+      [
+       20.0,
+       0.00715121
+      ]
+     ]
+    },
+    "yaw pinion | pivot fork and idler bridge": {
+     "hull": 0.01563325,
+     "sampled_penetrations": [
+      [
+       0.12,
+       0.00250718
+      ],
+      [
+       0.25,
+       0.00793939
+      ],
+      [
+       0.5,
+       0.01086443
+      ],
+      [
+       1.0,
+       0.00919298
+      ]
+     ]
+    },
+    "yaw pinion | yaw compound wheel": {
+     "hull": 0.21111282,
+     "sampled_penetrations": []
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover",
+    "yaw harness",
+    "yaw motor clamp"
+   ],
+   "theta": 0
+  },
+  "yaw spindle up": {
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "collision_pairs": 2,
+   "hull_only_unresolved": 0,
+   "mm": 27,
+   "moving": [
+    "yaw spindle"
+   ],
+   "pairs": {
+    "yaw spindle | yaw output wheel": {
+     "hull": 0.70689576,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.03534479
+      ],
+      [
+       0.12,
+       0.08482749
+      ],
+      [
+       0.25,
+       0.17672394
+      ],
+      [
+       0.5,
+       0.35344788
+      ],
+      [
+       1.0,
+       0.70689576
+      ],
+      [
+       2.0,
+       0.70689576
+      ],
+      [
+       3.0,
+       0.70689576
+      ],
+      [
+       4.0,
+       0.70689576
+      ],
+      [
+       6.0,
+       0.53017182
+      ]
+     ]
+    },
+    "yaw spindle | yoke": {
+     "hull": 10.46205719,
+     "sampled_penetrations": [
+      [
+       0.05,
+       0.03534479
+      ],
+      [
+       0.12,
+       0.08482749
+      ],
+      [
+       0.25,
+       0.17672394
+      ],
+      [
+       0.5,
+       0.35344788
+      ],
+      [
+       1.0,
+       0.60086139
+      ],
+      [
+       2.0,
+       0.60086139
+      ],
+      [
+       3.0,
+       0.60086139
+      ],
+      [
+       4.0,
+       0.60086139
+      ],
+      [
+       6.0,
+       0.60086139
+      ],
+      [
+       8.0,
+       0.60086139
+      ],
+      [
+       10.0,
+       0.60086139
+      ],
+      [
+       12.0,
+       0.60086139
+      ],
+      [
+       15.0,
+       0.45948224
+      ]
+     ]
+    }
+   },
+   "removed": [
+    "cover screw 0",
+    "cover screw 1",
+    "cover screw 2",
+    "cover screw 3",
+    "upper cover",
+    "lower cover",
+    "yaw thrust collar"
+   ],
+   "theta": 0
+  }
+ }
+}

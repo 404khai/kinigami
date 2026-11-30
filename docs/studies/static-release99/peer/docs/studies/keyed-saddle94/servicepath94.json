@@ -1,0 +1,2001 @@
+{
+  "bench_and_final_release": [
+    {
+      "closest": "nut service clip 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 0",
+      "lower_or_capped_gap_mm": 0.025980762113531036,
+      "other_parts": 392,
+      "other_stock_gap_mm": 0.025980762113531036,
+      "overlap_mm3": [],
+      "step": "withdraw clip holding tool 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut service clip 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 1",
+      "lower_or_capped_gap_mm": 0.02598076211353052,
+      "other_parts": 391,
+      "other_stock_gap_mm": 0.02598076211353052,
+      "overlap_mm3": [],
+      "step": "withdraw clip holding tool 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut service clip 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 2",
+      "lower_or_capped_gap_mm": 0.02598076211353206,
+      "other_parts": 390,
+      "other_stock_gap_mm": 0.02598076211353206,
+      "overlap_mm3": [],
+      "step": "withdraw clip holding tool 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "skirt pickup screw 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "skirt pickup screw 0",
+      "lower_or_capped_gap_mm": 0.017320508075688294,
+      "other_parts": 63,
+      "other_stock_gap_mm": 0.017320508075688294,
+      "overlap_mm3": [],
+      "step": "bench rear bit skirt pickup screw 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "sleeve service pickup lip",
+      "designated_seating_faces": [
+        "sleeve service pickup lip"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 62,
+      "other_stock_gap_mm": 0.006996252112333076,
+      "overlap_mm3": [],
+      "step": "bench withdraw skirt pickup screw 0",
+      "zero_or_tangent_parts": [
+        "sleeve service pickup lip"
+      ]
+    },
+    {
+      "closest": "skirt pickup screw 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "skirt pickup screw 1",
+      "lower_or_capped_gap_mm": 0.017320508075688294,
+      "other_parts": 62,
+      "other_stock_gap_mm": 0.017320508075688294,
+      "overlap_mm3": [],
+      "step": "bench rear bit skirt pickup screw 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "sleeve service pickup lip",
+      "designated_seating_faces": [
+        "sleeve service pickup lip"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 61,
+      "other_stock_gap_mm": 0.006996252112333076,
+      "overlap_mm3": [],
+      "step": "bench withdraw skirt pickup screw 1",
+      "zero_or_tangent_parts": [
+        "sleeve service pickup lip"
+      ]
+    },
+    {
+      "closest": "skirt pickup screw 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "skirt pickup screw 2",
+      "lower_or_capped_gap_mm": 0.017320508075688294,
+      "other_parts": 61,
+      "other_stock_gap_mm": 0.017320508075688294,
+      "overlap_mm3": [],
+      "step": "bench rear bit skirt pickup screw 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "sleeve service pickup lip",
+      "designated_seating_faces": [
+        "sleeve service pickup lip"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 60,
+      "other_stock_gap_mm": 0.006996252112333076,
+      "overlap_mm3": [],
+      "step": "bench withdraw skirt pickup screw 2",
+      "zero_or_tangent_parts": [
+        "sleeve service pickup lip"
+      ]
+    },
+    {
+      "closest": "slotted sleeve and skirt",
+      "designated_seating_faces": [
+        "slotted sleeve and skirt"
+      ],
+      "limiting_nonworking": "rotating hollow nut",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 59,
+      "other_stock_gap_mm": 0.014999999999997016,
+      "overlap_mm3": [],
+      "step": "bench withdraw three pickup fingers",
+      "zero_or_tangent_parts": [
+        "slotted sleeve and skirt"
+      ]
+    },
+    {
+      "closest": "rotating hollow nut",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "rotating hollow nut",
+      "lower_or_capped_gap_mm": 0.02898447303681262,
+      "other_parts": 59,
+      "other_stock_gap_mm": 0.02898447303681262,
+      "overlap_mm3": [],
+      "step": "bench engage three-key tube spanner",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "slotted sleeve and skirt",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 58,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "bench spanner helical motion; keyed nut co-turns",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 57,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "bench remove helical nut; only mating male thread excluded",
+      "zero_or_tangent_parts": []
+    }
+  ],
+  "clip_tool_holds": [
+    {
+      "closest": "nut service clip 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 0",
+      "lower_or_capped_gap_mm": 0.025980762113531036,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.025980762113531036,
+      "overlap_mm3": [],
+      "step": "clip holding tool 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut service clip 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 1",
+      "lower_or_capped_gap_mm": 0.02598076211353052,
+      "other_parts": 377,
+      "other_stock_gap_mm": 0.02598076211353052,
+      "overlap_mm3": [],
+      "step": "clip holding tool 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut service clip 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 2",
+      "lower_or_capped_gap_mm": 0.02598076211353206,
+      "other_parts": 378,
+      "other_stock_gap_mm": 0.02598076211353206,
+      "overlap_mm3": [],
+      "step": "clip holding tool 2",
+      "zero_or_tangent_parts": []
+    }
+  ],
+  "front_member_sweeps": [
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.19989291749526997,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.19989291749526997,
+      "overlap_mm3": [],
+      "step": "barrel",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "sleeve band 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "sleeve band 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.09994645874763536,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.09994645874763536,
+      "overlap_mm3": [],
+      "step": "V plate",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.03000000000000025,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.03000000000000025,
+      "overlap_mm3": [],
+      "step": "pilot",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "102T teeth",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "102T teeth",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "slotted sleeve and skirt",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "spline 30",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "spline 150",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "spline 270",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "roller 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "roller 120",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "roller 240",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "rail-free cage",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.0270000000000001,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.0270000000000001,
+      "overlap_mm3": [],
+      "step": "eject bush (60, 0)",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.18989827162050849,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.18989827162050849,
+      "overlap_mm3": [],
+      "step": "cage reset abutment 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.17590576739583957,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.17590576739583957,
+      "overlap_mm3": [],
+      "step": "bush bridge 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "pilot web 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.02398715009943179,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.02398715009943179,
+      "overlap_mm3": [],
+      "step": "eject bush (180, 0)",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.023987150099431802,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.023987150099431802,
+      "overlap_mm3": [],
+      "step": "eject bush (180, 1)",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.15491701105883504,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.15491701105883504,
+      "overlap_mm3": [],
+      "step": "bush spine 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.29184365954309766,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.29184365954309766,
+      "overlap_mm3": [],
+      "step": "cage reset abutment 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.17590576739583952,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.17590576739583952,
+      "overlap_mm3": [],
+      "step": "bush bridge 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "pilot web 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 300",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 300",
+      "lower_or_capped_gap_mm": 0.18989827162050849,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.18989827162050849,
+      "overlap_mm3": [],
+      "step": "cage reset abutment 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 300",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 300",
+      "lower_or_capped_gap_mm": 0.1759057673958393,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.1759057673958393,
+      "overlap_mm3": [],
+      "step": "bush bridge 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "pilot web 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.035000000000001585,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.035000000000001585,
+      "overlap_mm3": [],
+      "step": "annular ejector",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "cage return bell",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "draw rear tension stem",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "draw rear tension stem",
+      "lower_or_capped_gap_mm": 0.04800000000000182,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.04800000000000182,
+      "overlap_mm3": [],
+      "step": "draw driver",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "return shoulder",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "series spring 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "series spring 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "series spring 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "cage ground station 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "cage ground station 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "cage ground station 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "insert draw screw 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "insert draw screw 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "insert draw screw 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "insert draw screw 3",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.19989291749527027,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.19989291749527027,
+      "overlap_mm3": [],
+      "step": "barrel mortise insert",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut insert rear shoulder",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut insert rear shoulder",
+      "lower_or_capped_gap_mm": 0.06996252112334427,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.06996252112334427,
+      "overlap_mm3": [],
+      "step": "sleeve service pickup lip",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "102T teeth",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "102T teeth",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "skirt pickup screw 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "102T teeth",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "102T teeth",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "skirt pickup screw 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "102T teeth",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "102T teeth",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "skirt pickup screw 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "nut insert rear shoulder",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut insert rear shoulder",
+      "lower_or_capped_gap_mm": 0.019999999999999574,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.019999999999999574,
+      "overlap_mm3": [],
+      "step": "rotating hollow nut",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "after_0p065_lift": {
+        "closest": "clamshell 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 1",
+        "lower_or_capped_gap_mm": 0.059999999999999505,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.059999999999999505,
+        "overlap_mm3": [],
+        "step": "front barrel ear 0",
+        "zero_or_tangent_parts": []
+      },
+      "closest": "front receiver boss 0",
+      "designated_seating_faces": [
+        "front receiver boss 0"
+      ],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.059999999999999505,
+      "other_than_designated_seat": {
+        "closest": "clamshell 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 1",
+        "lower_or_capped_gap_mm": 0.059999999999999505,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.059999999999999505,
+        "overlap_mm3": [],
+        "step": "front barrel ear 0",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "step": "front barrel ear 0",
+      "zero_or_tangent_parts": [
+        "front receiver boss 0"
+      ]
+    },
+    {
+      "after_0p065_lift": {
+        "closest": "clamshell 0",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 0",
+        "lower_or_capped_gap_mm": 0.05999999999999946,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.05999999999999946,
+        "overlap_mm3": [],
+        "step": "front barrel ear 1",
+        "zero_or_tangent_parts": []
+      },
+      "closest": "front receiver boss 1",
+      "designated_seating_faces": [
+        "front receiver boss 1"
+      ],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.05999999999999956,
+      "other_than_designated_seat": {
+        "closest": "clamshell 0",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 0",
+        "lower_or_capped_gap_mm": 0.05999999999999956,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.05999999999999956,
+        "overlap_mm3": [],
+        "step": "front barrel ear 1",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "step": "front barrel ear 1",
+      "zero_or_tangent_parts": [
+        "front receiver boss 1"
+      ]
+    },
+    {
+      "after_0p065_lift": {
+        "closest": "clamshell 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 1",
+        "lower_or_capped_gap_mm": 0.059999999999997444,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.059999999999997444,
+        "overlap_mm3": [],
+        "step": "front barrel ear 2",
+        "zero_or_tangent_parts": []
+      },
+      "closest": "front receiver boss 2",
+      "designated_seating_faces": [
+        "front receiver boss 2"
+      ],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.059999999999998124,
+      "other_than_designated_seat": {
+        "closest": "clamshell 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 1",
+        "lower_or_capped_gap_mm": 0.059999999999998124,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.059999999999998124,
+        "overlap_mm3": [],
+        "step": "front barrel ear 2",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "step": "front barrel ear 2",
+      "zero_or_tangent_parts": [
+        "front receiver boss 2"
+      ]
+    },
+    {
+      "closest": "clip holding tool 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clip holding tool 2",
+      "lower_or_capped_gap_mm": 0.18509057034263754,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.18509057034263754,
+      "overlap_mm3": [],
+      "step": "extractor plate",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 3",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 4",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 5",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": null,
+      "designated_seating_faces": [],
+      "limiting_nonworking": null,
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 6",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 7",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 8",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 9",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 10",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 11",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.3,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.3,
+      "overlap_mm3": [],
+      "step": "fixture stud 12",
+      "zero_or_tangent_parts": []
+    }
+  ],
+  "initial": "Undocked, yaw zero, LOCK/reset q=0; primary dog seated, cam 0. Ideal datum, external support required against gravity and residual torque.",
+  "label": "exploratory",
+  "max_x_of_remaining_kin": -0.5700000000000001,
+  "minimum_x_of_extracted_set": 12.71,
+  "negative_control": {
+    "closest": "V plate",
+    "designated_seating_faces": [],
+    "limiting_nonworking": "V plate",
+    "lower_or_capped_gap_mm": 0.0,
+    "other_parts": 392,
+    "other_stock_gap_mm": 0.0,
+    "overlap_mm3": [
+      [
+        550.0308189963652,
+        "swept",
+        "slotted sleeve and skirt"
+      ],
+      [
+        33.300334487781804,
+        "swept",
+        "extractor plate"
+      ],
+      [
+        32.52814192576184,
+        "swept",
+        "V plate"
+      ],
+      [
+        5.351734293023522,
+        "swept",
+        "rail-free cage"
+      ],
+      [
+        2.3610656224811053,
+        "swept",
+        "cage ground station 1"
+      ],
+      [
+        2.361065622481105,
+        "swept",
+        "cage ground station 0"
+      ],
+      [
+        2.361065622481104,
+        "swept",
+        "cage ground station 2"
+      ],
+      [
+        2.0536991168700602,
+        "swept",
+        "barrel"
+      ],
+      [
+        1.840579397194858,
+        "swept",
+        "barrel mortise insert"
+      ],
+      [
+        0.6524474171908518,
+        "swept",
+        "fixture stud 2"
+      ],
+      [
+        0.6524474171908512,
+        "swept",
+        "fixture stud 0"
+      ],
+      [
+        0.6524474171908508,
+        "swept",
+        "fixture stud 1"
+      ],
+      [
+        0.1867320000000005,
+        "swept",
+        "spline 270"
+      ],
+      [
+        0.1867319999999999,
+        "swept",
+        "spline 150"
+      ],
+      [
+        0.18673199999999987,
+        "swept",
+        "spline 30"
+      ],
+      [
+        0.13679999999999654,
+        "swept",
+        "sleeve band 1"
+      ],
+      [
+        0.13679999999999615,
+        "swept",
+        "sleeve band 0"
+      ]
+    ],
+    "step": "negative control, pull nut only with other receiver stock in place",
+    "zero_or_tangent_parts": [
+      "V plate",
+      "barrel",
+      "barrel mortise insert",
+      "cage ground station 0",
+      "cage ground station 1",
+      "cage ground station 2",
+      "extractor plate",
+      "fixture stud 0",
+      "fixture stud 1",
+      "fixture stud 2",
+      "rail-free cage",
+      "sleeve band 0",
+      "sleeve band 1",
+      "slotted sleeve and skirt",
+      "spline 150",
+      "spline 270",
+      "spline 30"
+    ]
+  },
+  "nut_exit_axial_gap_mm": 13.719999999999999,
+  "nut_to_skirt_after_12_turns_mm": 3.3800000000000026,
+  "puller_install": [
+    {
+      "closest": "barrel",
+      "designated_seating_faces": [
+        "annular ejector",
+        "barrel",
+        "draw driver",
+        "rail-free cage",
+        "slotted sleeve and skirt"
+      ],
+      "limiting_nonworking": "clip holding tool 2",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 379,
+      "other_stock_gap_mm": 0.18509057034263743,
+      "overlap_mm3": [],
+      "step": "install empty puller and spacers",
+      "zero_or_tangent_parts": [
+        "barrel",
+        "draw driver",
+        "rail-free cage",
+        "annular ejector",
+        "slotted sleeve and skirt"
+      ]
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 380,
+      "other_stock_gap_mm": 0.024986614686906782,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 0",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 0",
+      "lower_or_capped_gap_mm": 0.01394300900092886,
+      "other_parts": 381,
+      "other_stock_gap_mm": 0.01394300900092886,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 381,
+      "other_stock_gap_mm": 0.02498661468690765,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 1",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 1",
+      "lower_or_capped_gap_mm": 0.013943009000928859,
+      "other_parts": 382,
+      "other_stock_gap_mm": 0.013943009000928859,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "slotted sleeve and skirt",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 382,
+      "other_stock_gap_mm": 0.024986614686906633,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 2",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 2",
+      "lower_or_capped_gap_mm": 0.013943009000928859,
+      "other_parts": 383,
+      "other_stock_gap_mm": 0.013943009000928859,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "barrel",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 383,
+      "other_stock_gap_mm": 0.024986614686906432,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 3",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 3",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 3",
+      "lower_or_capped_gap_mm": 0.013943009000928859,
+      "other_parts": 384,
+      "other_stock_gap_mm": 0.013943009000928859,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 3",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "barrel",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 384,
+      "other_stock_gap_mm": 0.024986614686906432,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 4",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 4",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 4",
+      "lower_or_capped_gap_mm": 0.013943009000928859,
+      "other_parts": 385,
+      "other_stock_gap_mm": 0.013943009000928859,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 4",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "barrel",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 385,
+      "other_stock_gap_mm": 0.024986614686906404,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 5",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 5",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 5",
+      "lower_or_capped_gap_mm": 0.013943009000928642,
+      "other_parts": 386,
+      "other_stock_gap_mm": 0.013943009000928642,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 5",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 386,
+      "other_stock_gap_mm": 0.024986614686908035,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 6",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 6",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 6",
+      "lower_or_capped_gap_mm": 0.013943009000929063,
+      "other_parts": 387,
+      "other_stock_gap_mm": 0.013943009000929063,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 6",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 387,
+      "other_stock_gap_mm": 0.024986614686907934,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 7",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 7",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 7",
+      "lower_or_capped_gap_mm": 0.013943009000929063,
+      "other_parts": 388,
+      "other_stock_gap_mm": 0.013943009000929063,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 7",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 388,
+      "other_stock_gap_mm": 0.024986614686908035,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 8",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 8",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 8",
+      "lower_or_capped_gap_mm": 0.013943009000928859,
+      "other_parts": 389,
+      "other_stock_gap_mm": 0.013943009000928859,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 8",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "rail-free cage",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 389,
+      "other_stock_gap_mm": 0.024986614686908784,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 9",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 9",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 9",
+      "lower_or_capped_gap_mm": 0.013943009000929152,
+      "other_parts": 390,
+      "other_stock_gap_mm": 0.013943009000929152,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 9",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "rail-free cage",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 390,
+      "other_stock_gap_mm": 0.02498661468690872,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 10",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 10",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 10",
+      "lower_or_capped_gap_mm": 0.013943009000929242,
+      "other_parts": 391,
+      "other_stock_gap_mm": 0.013943009000929242,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 10",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "rail-free cage",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 391,
+      "other_stock_gap_mm": 0.02498661468690872,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 11",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 11",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 11",
+      "lower_or_capped_gap_mm": 0.013943009000929242,
+      "other_parts": 392,
+      "other_stock_gap_mm": 0.013943009000929242,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 11",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "extractor plate",
+      "designated_seating_faces": [
+        "extractor plate"
+      ],
+      "limiting_nonworking": "draw driver",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 392,
+      "other_stock_gap_mm": 0.029983937624290902,
+      "overlap_mm3": [],
+      "step": "insert fixture stud 12",
+      "zero_or_tangent_parts": [
+        "extractor plate"
+      ]
+    },
+    {
+      "closest": "fixture stud 12",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "fixture stud 12",
+      "lower_or_capped_gap_mm": 0.04243524478543744,
+      "other_parts": 393,
+      "other_stock_gap_mm": 0.04243524478543744,
+      "overlap_mm3": [],
+      "step": "drive fixture stud 12",
+      "zero_or_tangent_parts": []
+    }
+  ],
+  "puller_stations": [
+    {
+      "axis_yz": [
+        9.05,
+        0.0
+      ],
+      "face_x": 1.48,
+      "seat_backing_fraction": 0.9999999999999999,
+      "tapped_wall_fraction": 1.0000000000000002,
+      "target": "slotted sleeve and skirt",
+      "thread_envelope_depth_mm": 0.8049999999999999
+    },
+    {
+      "axis_yz": [
+        -4.524999999999999,
+        7.837529904249171
+      ],
+      "face_x": 1.48,
+      "seat_backing_fraction": 0.9999999999999996,
+      "tapped_wall_fraction": 1.0,
+      "target": "slotted sleeve and skirt",
+      "thread_envelope_depth_mm": 0.8049999999999999
+    },
+    {
+      "axis_yz": [
+        -4.525000000000005,
+        -7.837529904249168
+      ],
+      "face_x": 1.48,
+      "seat_backing_fraction": 1.0000000000000004,
+      "tapped_wall_fraction": 1.0000000000000007,
+      "target": "slotted sleeve and skirt",
+      "thread_envelope_depth_mm": 0.8049999999999999
+    },
+    {
+      "axis_yz": [
+        8.989343691282475,
+        5.1899999999999995
+      ],
+      "face_x": -0.02,
+      "seat_backing_fraction": 0.9999999999999999,
+      "tapped_wall_fraction": 1.0000000000000002,
+      "target": "barrel",
+      "thread_envelope_depth_mm": 1.0150000000000001
+    },
+    {
+      "axis_yz": [
+        -8.989343691282475,
+        5.1899999999999995
+      ],
+      "face_x": -0.02,
+      "seat_backing_fraction": 0.9999999999999999,
+      "tapped_wall_fraction": 1.000000000000002,
+      "target": "barrel",
+      "thread_envelope_depth_mm": 1.0150000000000001
+    },
+    {
+      "axis_yz": [
+        -1.906775066272429e-15,
+        -10.38
+      ],
+      "face_x": -0.02,
+      "seat_backing_fraction": 0.9999999999999999,
+      "tapped_wall_fraction": 1.0000000000000009,
+      "target": "barrel",
+      "thread_envelope_depth_mm": 1.0150000000000001
+    },
+    {
+      "axis_yz": [
+        5.534789536429001,
+        2.0144986441881887
+      ],
+      "face_x": 0.1,
+      "seat_backing_fraction": 1.0,
+      "tapped_wall_fraction": 0.9999999999999997,
+      "target": "annular ejector",
+      "thread_envelope_depth_mm": 0.5449999999999999
+    },
+    {
+      "axis_yz": [
+        -4.512001769970779,
+        3.7860190210537175
+      ],
+      "face_x": 0.1,
+      "seat_backing_fraction": 1.0,
+      "tapped_wall_fraction": 0.9999999999999993,
+      "target": "annular ejector",
+      "thread_envelope_depth_mm": 0.5449999999999999
+    },
+    {
+      "axis_yz": [
+        -1.0227877664582197,
+        -5.800517665241905
+      ],
+      "face_x": 0.1,
+      "seat_backing_fraction": 0.9999999999999999,
+      "tapped_wall_fraction": 1.0,
+      "target": "annular ejector",
+      "thread_envelope_depth_mm": 0.5449999999999999
+    },
+    {
+      "axis_yz": [
+        2.77,
+        0.0
+      ],
+      "face_x": -8.205,
+      "seat_backing_fraction": 0.9999999999999988,
+      "tapped_wall_fraction": 1.0000000000000002,
+      "target": "rail-free cage",
+      "thread_envelope_depth_mm": 0.30999999999999994
+    },
+    {
+      "axis_yz": [
+        -1.3849999999999993,
+        2.398890368482895
+      ],
+      "face_x": -8.205,
+      "seat_backing_fraction": 1.0000000000000036,
+      "tapped_wall_fraction": 0.9999999999999996,
+      "target": "rail-free cage",
+      "thread_envelope_depth_mm": 0.30999999999999994
+    },
+    {
+      "axis_yz": [
+        -1.3850000000000013,
+        -2.398890368482894
+      ],
+      "face_x": -8.205,
+      "seat_backing_fraction": 1.0000000000000038,
+      "tapped_wall_fraction": 0.9999999999999997,
+      "target": "rail-free cage",
+      "thread_envelope_depth_mm": 0.30999999999999994
+    },
+    {
+      "axis_yz": [
+        0.0,
+        0.0
+      ],
+      "face_x": -9.670000000000002,
+      "seat_backing_fraction": 0.9999999999999992,
+      "tapped_wall_fraction": 1.0,
+      "target": "draw driver",
+      "thread_envelope_depth_mm": 0.43499999999999994
+    }
+  ],
+  "remaining_parts": 327,
+  "scope": "All listed installed stock, including shells, outer race, rotating indexed journal/gear and drive machinery left in place. Strict gaps are nominal polygon distances capped at .30 mm. Fastener threads/engagement and seating represented by envelopes; use angular sweep for the clip, straight withdrawal for relieved screw bodies. No proof of carried elastic preload, fixture grip, retention, disassembly force or field service life.",
+  "steps": [
+    {
+      "closest": "eject rod tie 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "eject rod tie 60",
+      "lower_or_capped_gap_mm": 0.009999999999999995,
+      "other_parts": 383,
+      "other_stock_gap_mm": 0.009999999999999995,
+      "overlap_mm3": [],
+      "step": "bit working engagement: eject rod tie 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "annular ejector",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.08843346072240695,
+      "other_parts": 382,
+      "other_stock_gap_mm": 0.08843346072240695,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to eject rod tie 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.005996787524857268,
+      "other_parts": 382,
+      "other_stock_gap_mm": 0.005996787524857268,
+      "overlap_mm3": [],
+      "step": "withdraw eject rod tie 60",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "eject rod tie 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "eject rod tie 180",
+      "lower_or_capped_gap_mm": 0.009999999999999995,
+      "other_parts": 382,
+      "other_stock_gap_mm": 0.009999999999999995,
+      "overlap_mm3": [],
+      "step": "bit working engagement: eject rod tie 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "annular ejector",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.08843346072240693,
+      "other_parts": 381,
+      "other_stock_gap_mm": 0.08843346072240693,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to eject rod tie 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 180",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 180",
+      "lower_or_capped_gap_mm": 0.005996787524857271,
+      "other_parts": 381,
+      "other_stock_gap_mm": 0.005996787524857271,
+      "overlap_mm3": [],
+      "step": "withdraw eject rod tie 180",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "eject rod tie 300",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "eject rod tie 300",
+      "lower_or_capped_gap_mm": 0.009999999999999995,
+      "other_parts": 381,
+      "other_stock_gap_mm": 0.009999999999999995,
+      "overlap_mm3": [],
+      "step": "bit working engagement: eject rod tie 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "annular ejector",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "annular ejector",
+      "lower_or_capped_gap_mm": 0.08843346072240695,
+      "other_parts": 380,
+      "other_stock_gap_mm": 0.08843346072240695,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to eject rod tie 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "pushrod 300",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 300",
+      "lower_or_capped_gap_mm": 0.005996787524857268,
+      "other_parts": 380,
+      "other_stock_gap_mm": 0.005996787524857268,
+      "overlap_mm3": [],
+      "step": "withdraw eject rod tie 300",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "draw receiver tie bolt",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "draw receiver tie bolt",
+      "lower_or_capped_gap_mm": 0.025980762113533153,
+      "other_parts": 380,
+      "other_stock_gap_mm": 0.025980762113533153,
+      "overlap_mm3": [],
+      "step": "bit working engagement: draw receiver tie bolt",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "draw driver",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "draw driver",
+      "lower_or_capped_gap_mm": 0.28004459151453204,
+      "other_parts": 379,
+      "other_stock_gap_mm": 0.28004459151453204,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to draw receiver tie bolt",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "draw rear tension stem",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "draw rear tension stem",
+      "lower_or_capped_gap_mm": 0.010994110462239918,
+      "other_parts": 379,
+      "other_stock_gap_mm": 0.010994110462239918,
+      "overlap_mm3": [],
+      "step": "withdraw draw receiver tie bolt",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front receiver screw 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front receiver screw 0",
+      "lower_or_capped_gap_mm": 0.02598076211353206,
+      "other_parts": 379,
+      "other_stock_gap_mm": 0.02598076211353206,
+      "overlap_mm3": [],
+      "step": "bit working engagement: front receiver screw 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front barrel ear 0",
+      "lower_or_capped_gap_mm": 0.19469928067820616,
+      "other_parts": 378,
+      "other_stock_gap_mm": 0.19469928067820616,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to front receiver screw 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 0",
+      "designated_seating_faces": [
+        "front barrel ear 0"
+      ],
+      "limiting_nonworking": "front receiver boss 0",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 378,
+      "other_stock_gap_mm": 0.006996252112333174,
+      "other_than_designated_head_seat": {
+        "closest": "front receiver boss 0",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 0",
+        "lower_or_capped_gap_mm": 0.006996252112333174,
+        "other_parts": 377,
+        "other_stock_gap_mm": 0.006996252112333174,
+        "overlap_mm3": [],
+        "step": "front receiver screw 0",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "released_after_0p065_mm": {
+        "closest": "front receiver boss 0",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 0",
+        "lower_or_capped_gap_mm": 0.006996252112333335,
+        "other_parts": 378,
+        "other_stock_gap_mm": 0.006996252112333335,
+        "overlap_mm3": [],
+        "step": "front receiver screw 0",
+        "zero_or_tangent_parts": []
+      },
+      "step": "withdraw front receiver screw 0",
+      "zero_or_tangent_parts": [
+        "front barrel ear 0"
+      ]
+    },
+    {
+      "closest": "front receiver screw 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front receiver screw 1",
+      "lower_or_capped_gap_mm": 0.025980762113531952,
+      "other_parts": 378,
+      "other_stock_gap_mm": 0.025980762113531952,
+      "overlap_mm3": [],
+      "step": "bit working engagement: front receiver screw 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front barrel ear 1",
+      "lower_or_capped_gap_mm": 0.19469928067820613,
+      "other_parts": 377,
+      "other_stock_gap_mm": 0.19469928067820613,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to front receiver screw 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 1",
+      "designated_seating_faces": [
+        "front barrel ear 1"
+      ],
+      "limiting_nonworking": "front receiver boss 1",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 377,
+      "other_stock_gap_mm": 0.006996252112332253,
+      "other_than_designated_head_seat": {
+        "closest": "front receiver boss 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 1",
+        "lower_or_capped_gap_mm": 0.006996252112332253,
+        "other_parts": 376,
+        "other_stock_gap_mm": 0.006996252112332253,
+        "overlap_mm3": [],
+        "step": "front receiver screw 1",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "released_after_0p065_mm": {
+        "closest": "front receiver boss 1",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 1",
+        "lower_or_capped_gap_mm": 0.0069962521123323315,
+        "other_parts": 377,
+        "other_stock_gap_mm": 0.0069962521123323315,
+        "overlap_mm3": [],
+        "step": "front receiver screw 1",
+        "zero_or_tangent_parts": []
+      },
+      "step": "withdraw front receiver screw 1",
+      "zero_or_tangent_parts": [
+        "front barrel ear 1"
+      ]
+    },
+    {
+      "closest": "front receiver screw 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front receiver screw 2",
+      "lower_or_capped_gap_mm": 0.0259807621135325,
+      "other_parts": 377,
+      "other_stock_gap_mm": 0.0259807621135325,
+      "overlap_mm3": [],
+      "step": "bit working engagement: front receiver screw 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "front barrel ear 2",
+      "lower_or_capped_gap_mm": 0.19469928067820616,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.19469928067820616,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to front receiver screw 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "front barrel ear 2",
+      "designated_seating_faces": [
+        "front barrel ear 2"
+      ],
+      "limiting_nonworking": "front receiver boss 2",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.006996252112332229,
+      "other_than_designated_head_seat": {
+        "closest": "front receiver boss 2",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 2",
+        "lower_or_capped_gap_mm": 0.006996252112332229,
+        "other_parts": 375,
+        "other_stock_gap_mm": 0.006996252112332229,
+        "overlap_mm3": [],
+        "step": "front receiver screw 2",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [],
+      "released_after_0p065_mm": {
+        "closest": "front receiver boss 2",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "front receiver boss 2",
+        "lower_or_capped_gap_mm": 0.006996252112332519,
+        "other_parts": 376,
+        "other_stock_gap_mm": 0.006996252112332519,
+        "overlap_mm3": [],
+        "step": "front receiver screw 2",
+        "zero_or_tangent_parts": []
+      },
+      "step": "withdraw front receiver screw 2",
+      "zero_or_tangent_parts": [
+        "front barrel ear 2"
+      ]
+    },
+    {
+      "closest": "nut service clip 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 0",
+      "lower_or_capped_gap_mm": 0.025980762113532167,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.025980762113532167,
+      "overlap_mm3": [],
+      "step": "bit working engagement: nut service clip 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.08995181287287098,
+      "other_parts": 375,
+      "other_stock_gap_mm": 0.08995181287287098,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to nut service clip 0",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "certified_cells": 173,
+      "lower_gap_mm": 0.0025696431890468207,
+      "step": "turn nut service clip 0",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "closest": "nut service clip 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 1",
+      "lower_or_capped_gap_mm": 0.02598076211353286,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.02598076211353286,
+      "overlap_mm3": [],
+      "step": "bit working engagement: nut service clip 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 0",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 0",
+      "lower_or_capped_gap_mm": 0.08995181287287093,
+      "other_parts": 375,
+      "other_stock_gap_mm": 0.08995181287287093,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to nut service clip 1",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "certified_cells": 173,
+      "lower_gap_mm": 0.0025696431890468207,
+      "step": "turn nut service clip 1",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "closest": "nut service clip 2",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "nut service clip 2",
+      "lower_or_capped_gap_mm": 0.025980762113532382,
+      "other_parts": 376,
+      "other_stock_gap_mm": 0.025980762113532382,
+      "overlap_mm3": [],
+      "step": "bit working engagement: nut service clip 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "closest": "clamshell 1",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "clamshell 1",
+      "lower_or_capped_gap_mm": 0.08995181287287098,
+      "other_parts": 375,
+      "other_stock_gap_mm": 0.08995181287287098,
+      "overlap_mm3": [],
+      "step": "entire rotating bit to nut service clip 2",
+      "zero_or_tangent_parts": []
+    },
+    {
+      "certified_cells": 173,
+      "lower_gap_mm": 0.0025696431890468224,
+      "step": "turn nut service clip 2",
+      "unresolved": [],
+      "unresolved_count": 0
+    }
+  ],
+  "travel_mm": 36
+}

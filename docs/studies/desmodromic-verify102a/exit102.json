@@ -1,0 +1,441 @@
+{
+  "axial_out_per_normal_on_sliding_cone": 0.5439479863009228,
+  "bore_apothem_mm": 7.291206830297758,
+  "bore_normal_cone_deg": 72.57813034081131,
+  "continuous_centered_guest_sweep": {
+    "barrel_overlap_mm3": 0.0,
+    "dog_overlap_mm3": 0.0,
+    "forward_triangles": 318,
+    "volume_mm3": 3282.8341725670607
+  },
+  "diametral_spare_mm": 0.8999431296959646,
+  "dry_radial_force_margin": 0.07995599501832185,
+  "friction_angle_dry_deg": 12.95276451337552,
+  "frictionless_radial_margin": 0.2994050016673831,
+  "funnel_face_deg": [
+    44.965471570833465,
+    45.0000000000001
+  ],
+  "head_sphere_R_mm": 6.841235265449776,
+  "label": "exploratory",
+  "limits": [
+    {
+      "box": [
+        -20.0,
+        0.588399,
+        14.709975,
+        23.53596,
+        27.066354,
+        29.890669199999998,
+        40.32418162935418
+      ],
+      "five_component_fraction_at_20N": [
+        -0.0,
+        -0.0
+      ],
+      "lateral_N": 27.754725320604866,
+      "lateral_deficit_N": 27.754725320604866,
+      "mass_g": 60.0,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.13533177000000002,
+      "mu": 0.0,
+      "normal_only_weight_N": 0.588399,
+      "pusher_plane_roll_Nmm": 27.066354,
+      "required_flat_table_mu_if_weight_alone": 47.169905660283014,
+      "roll_deficit_Nmm": 27.066354
+    },
+    {
+      "box": [
+        -20.0,
+        0.588399,
+        14.709975,
+        23.53596,
+        27.066354,
+        29.890669199999998,
+        40.32418162935418
+      ],
+      "five_component_fraction_at_20N": [
+        0.15813101007505578,
+        0.16113747597800038
+      ],
+      "lateral_N": 27.754725320604866,
+      "lateral_deficit_N": 23.154725320604864,
+      "mass_g": 60.0,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.13533177000000002,
+      "mu": 0.23,
+      "normal_only_weight_N": 0.588399,
+      "pusher_plane_roll_Nmm": 27.066354,
+      "required_flat_table_mu_if_weight_alone": 39.35208136078556,
+      "roll_deficit_Nmm": 4.066353999999997
+    },
+    {
+      "box": [
+        -20.0,
+        0.6529436156766736,
+        16.323590391916838,
+        26.117744627066944,
+        30.035406321126985,
+        33.16953567637501,
+        44.74755557414852
+      ],
+      "five_component_fraction_at_20N": [
+        -0.0,
+        -0.0
+      ],
+      "lateral_N": 30.799288752952787,
+      "lateral_deficit_N": 30.799288752952787,
+      "mass_g": 66.58171910659334,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.15017703160563492,
+      "mu": 0.0,
+      "normal_only_weight_N": 0.6529436156766736,
+      "pusher_plane_roll_Nmm": 30.035406321126985,
+      "required_flat_table_mu_if_weight_alone": 47.16990566028302,
+      "roll_deficit_Nmm": 30.035406321126985
+    },
+    {
+      "box": [
+        -20.0,
+        0.6529436156766736,
+        16.323590391916838,
+        26.117744627066944,
+        30.035406321126985,
+        33.16953567637501,
+        44.74755557414852
+      ],
+      "five_component_fraction_at_20N": [
+        0.14249948381948274,
+        0.1452087553221886
+      ],
+      "lateral_N": 30.799288752952787,
+      "lateral_deficit_N": 26.199288752952786,
+      "mass_g": 66.58171910659334,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.15017703160563492,
+      "mu": 0.23,
+      "normal_only_weight_N": 0.6529436156766736,
+      "pusher_plane_roll_Nmm": 30.035406321126985,
+      "required_flat_table_mu_if_weight_alone": 40.1248869334626,
+      "roll_deficit_Nmm": 7.035406321126981
+    },
+    {
+      "box": [
+        -20.0,
+        0.6864655,
+        17.161637499999998,
+        27.458619999999996,
+        31.577412999999996,
+        34.8724474,
+        47.04487856757987
+      ],
+      "five_component_fraction_at_20N": [
+        -0.0,
+        -0.0
+      ],
+      "lateral_N": 32.380512874039006,
+      "lateral_deficit_N": 32.380512874039006,
+      "mass_g": 70.0,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.157887065,
+      "mu": 0.0,
+      "normal_only_weight_N": 0.6864655,
+      "pusher_plane_roll_Nmm": 31.577412999999996,
+      "required_flat_table_mu_if_weight_alone": 47.169905660283014,
+      "roll_deficit_Nmm": 31.577412999999996
+    },
+    {
+      "box": [
+        -20.0,
+        0.6864655,
+        17.161637499999998,
+        27.458619999999996,
+        31.577412999999996,
+        34.8724474,
+        47.04487856757987
+      ],
+      "five_component_fraction_at_20N": [
+        0.13554086577861893,
+        0.13811783655257281
+      ],
+      "lateral_N": 32.380512874039006,
+      "lateral_deficit_N": 27.780512874039005,
+      "mass_g": 70.0,
+      "max_table_horizontal_friction_if_mu023_and_weight_alone_N": 0.157887065,
+      "mu": 0.23,
+      "normal_only_weight_N": 0.6864655,
+      "pusher_plane_roll_Nmm": 31.577412999999996,
+      "required_flat_table_mu_if_weight_alone": 40.46891340357091,
+      "roll_deficit_Nmm": 8.577412999999993
+    }
+  ],
+  "pusher_face_R_mm": 5.0,
+  "stroke_stations": [
+    {
+      "centered_barrel_gap_mm": 0.0,
+      "centered_open_dog_gap_mm": 0.6000366227554427,
+      "s_mm": 0.0,
+      "tilt": [
+        {
+          "first_positive_deg": 7.62939453125e-06,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 0.0,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -5.199999999999999
+    },
+    {
+      "centered_barrel_gap_mm": 0.04999999999999716,
+      "centered_open_dog_gap_mm": 0.6000000029802539,
+      "s_mm": 0.05,
+      "tilt": [
+        {
+          "first_positive_deg": 0.2462921142578125,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 0.0,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -5.150000000000002
+    },
+    {
+      "centered_barrel_gap_mm": 0.07499999999999875,
+      "centered_open_dog_gap_mm": 0.6000000029802486,
+      "s_mm": 0.25,
+      "tilt": [
+        {
+          "first_positive_deg": 1.22747802734375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 0.0,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -4.949999999999999
+    },
+    {
+      "centered_barrel_gap_mm": 0.20426697994049184,
+      "centered_open_dog_gap_mm": 0.6000000029802326,
+      "s_mm": 1.0,
+      "tilt": [
+        {
+          "first_positive_deg": 1.5136566162109375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 4.859954833984375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -4.199999999999999
+    },
+    {
+      "centered_barrel_gap_mm": 0.4993977310792273,
+      "centered_open_dog_gap_mm": 0.6000000029802326,
+      "s_mm": 1.9,
+      "tilt": [
+        {
+          "first_positive_deg": 6.258262634277344,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 6.7773284912109375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -3.3000000000000007
+    },
+    {
+      "centered_barrel_gap_mm": 0.4993977310792273,
+      "centered_open_dog_gap_mm": 0.6000000029802326,
+      "s_mm": 2.5,
+      "tilt": [
+        {
+          "first_positive_deg": 9.631332397460938,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 9.631332397460938,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -2.6999999999999993
+    },
+    {
+      "centered_barrel_gap_mm": 0.4993977310792271,
+      "centered_open_dog_gap_mm": 0.8831763724327635,
+      "s_mm": 3.399,
+      "tilt": [
+        {
+          "first_positive_deg": 14.629234313964844,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 14.629234313964844,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -1.8009999999999984
+    },
+    {
+      "centered_barrel_gap_mm": 0.49939773107922775,
+      "centered_open_dog_gap_mm": 0.8838834792051684,
+      "s_mm": 3.4,
+      "tilt": [
+        {
+          "first_positive_deg": 14.634765625,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 14.634765625,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -1.8000000000000007
+    },
+    {
+      "centered_barrel_gap_mm": 0.5820645107702143,
+      "centered_open_dog_gap_mm": 1.0953084041545476,
+      "s_mm": 3.699,
+      "tilt": [
+        {
+          "first_positive_deg": 16.288070678710938,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 16.288070678710938,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -1.5010000000000012
+    },
+    {
+      "centered_barrel_gap_mm": 0.5825788313191204,
+      "centered_open_dog_gap_mm": 1.0960155109269576,
+      "s_mm": 3.7,
+      "tilt": [
+        {
+          "first_positive_deg": 16.293601989746094,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 16.293601989746094,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -1.4999999999999964
+    },
+    {
+      "centered_barrel_gap_mm": 0.7773485805148684,
+      "centered_open_dog_gap_mm": 1.308625230780602,
+      "s_mm": 4.0,
+      "tilt": [
+        {
+          "first_positive_deg": 17.9503173828125,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 17.9503173828125,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -1.1999999999999993
+    },
+    {
+      "centered_barrel_gap_mm": 1.4416862029506305,
+      "centered_open_dog_gap_mm": 2.0573040598403485,
+      "s_mm": 4.9,
+      "tilt": [
+        {
+          "first_positive_deg": 22.921722412109375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 22.921722412109375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -0.3000000000000007
+    },
+    {
+      "centered_barrel_gap_mm": 1.6986642127796197,
+      "centered_open_dog_gap_mm": 2.329849994020125,
+      "s_mm": 5.199,
+      "tilt": [
+        {
+          "first_positive_deg": 24.57837677001953,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 24.514305114746094,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": -0.0010000000000012221
+    },
+    {
+      "centered_barrel_gap_mm": 1.699546735979396,
+      "centered_open_dog_gap_mm": 2.330772403010555,
+      "s_mm": 5.2,
+      "tilt": [
+        {
+          "first_positive_deg": 24.58392333984375,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 24.518959045410156,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": 3.552713678800501e-15
+    },
+    {
+      "centered_barrel_gap_mm": 1.923787698208464,
+      "centered_open_dog_gap_mm": 2.5632011225488336,
+      "s_mm": 5.45,
+      "tilt": [
+        {
+          "first_positive_deg": 25.85570526123047,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.0
+        },
+        {
+          "first_positive_deg": 25.684341430664062,
+          "scope": "one plane to 35 deg; 1e-8 mm3 volume threshold",
+          "y_mm": 0.25
+        }
+      ],
+      "tip_beyond_mouth_mm": 0.25000000000000355
+    }
+  ],
+  "zero_velocity_credit": true
+}

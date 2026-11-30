@@ -1,0 +1,121 @@
+{
+  "F_at_limit": 69.51482674067354,
+  "H_at_limit_if_only_Q_eq_0p9H_N": 0.6103221248467382,
+  "axial_push_branch_N": 36.58571614452674,
+  "independent_relay_N": [
+    [
+      49.91101797246082,
+      37.029847642802885
+    ],
+    [
+      49.364857324745834,
+      36.55937949804655
+    ]
+  ],
+  "label": "exploratory",
+  "limit_Nmm": 23.96,
+  "mass_g": 137.7,
+  "mesh_efficiency": 0.84,
+  "note": "All four external meshes, both senses, signed finite bearing/mesh station intervals and dry collar included. The 14 mm guide bounds the crosshead; guide-only eject torque does not supply a missing wrench on the guest. Hyperstatic nut and preload unresolved.",
+  "provisional_single_tooth_steel_pair": [
+    {
+      "Lewis_nominal_MPa": [
+        505.57064787879386,
+        434.5477842211444
+      ],
+      "normal_envelope_N": 16.767085556795564,
+      "pair": [
+        18,
+        27
+      ],
+      "pitch_Hertz_MPa": 1818.7575909051184,
+      "width_mm": 0.6
+    },
+    {
+      "Lewis_nominal_MPa": [
+        407.2924551122845,
+        338.91444499920584
+      ],
+      "normal_envelope_N": 14.947534581229302,
+      "pair": [
+        23,
+        55
+      ],
+      "pitch_Hertz_MPa": 1401.343903532838,
+      "width_mm": 0.6
+    },
+    {
+      "Lewis_nominal_MPa": [
+        466.635954454201,
+        415.68145368046646
+      ],
+      "normal_envelope_N": 37.399920457226756,
+      "pair": [
+        18,
+        24
+      ],
+      "pitch_Hertz_MPa": 1790.4724446651571,
+      "width_mm": 1.45
+    },
+    {
+      "Lewis_nominal_MPa": [
+        306.07727479841196,
+        261.52742985132426
+      ],
+      "normal_envelope_N": 27.538552970960385,
+      "pair": [
+        24,
+        50
+      ],
+      "pitch_Hertz_MPa": 1223.6165024934035,
+      "width_mm": 1.45
+    }
+  ],
+  "ratio": 9.96376811594203,
+  "rows": [
+    {
+      "equivalent_thrust_N": 67.51028969404504,
+      "extra_thread_torque": 0,
+      "gearhead_Nmm": [
+        23.27773768637648,
+        23.027463872827376
+      ],
+      "kappa": 1,
+      "nut_couple": 0,
+      "nut_side_force": 0,
+      "preload": 0
+    },
+    {
+      "equivalent_thrust_N": 71.93810325053722,
+      "extra_thread_torque": 1.175,
+      "gearhead_Nmm": [
+        24.784784077176273,
+        24.518095495012048
+      ],
+      "kappa": 1.04,
+      "nut_couple": 1,
+      "nut_side_force": 0.75,
+      "preload": 0.2
+    }
+  ],
+  "screw_thrust_N": 67.51028969404504,
+  "static_margin": 1.96349431410261,
+  "teeth": [
+    [
+      18,
+      27
+    ],
+    [
+      23,
+      55
+    ],
+    [
+      18,
+      24
+    ],
+    [
+      24,
+      50
+    ]
+  ]
+}

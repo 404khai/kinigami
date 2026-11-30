@@ -1,0 +1,72 @@
+{
+  "label": "exploratory",
+  "actual_mass_g": 137.56908335361555,
+  "W_actual_N": 1.349091851269734,
+  "rating_0615_Nmm": 23.96,
+  "sleeve_drive": {
+    "at_70g_Nmm": {
+      "service": 17.75,
+      "table": 22.18,
+      "fault": 18.15
+    },
+    "at_137g_unmodified_Nmm": {
+      "service": 34.88358899323823,
+      "table": 43.58974669690276,
+      "fault": 35.669698040973174
+    },
+    "at_137g_with_2x_ratio_Nmm": {
+      "service": 17.441794496619114,
+      "table": 21.79487334845138,
+      "fault": 17.834849020486587
+    },
+    "passes_with_2x_ratio": true
+  },
+  "selector_drive": {
+    "at_70g_7p5to1_Nmm": {
+      "rolling": 13.474,
+      "plain": 17.714,
+      "all_mesh": 19.622
+    },
+    "at_137g_7p5to1_Nmm": {
+      "rolling": 26.480083272951656,
+      "plain": 34.812839178942085,
+      "all_mesh": 38.562579336637775
+    },
+    "at_137g_12p5to1_Nmm": {
+      "rolling": 15.888049963770992,
+      "plain": 20.88770350736525,
+      "all_mesh": 23.137547601982664
+    },
+    "at_137g_15to1_Nmm": {
+      "rolling": 13.240041636475828,
+      "plain": 17.406419589471042,
+      "all_mesh": 19.281289668318887
+    },
+    "passes_rolling_and_plain_at_12p5": true,
+    "passes_all_models_at_15": true
+  },
+  "ejector_drive": {
+    "baseline_7p56to1_Nmm": 29.2019,
+    "revised_10to1_M3x0p35_Nmm": 22.0638,
+    "revised_10to1_M3x0p25_Nmm": 21.8525,
+    "passes_23p96": true
+  },
+  "yaw_drive": {
+    "gear_ratio": 11.333333333333334,
+    "available_output_Nmm": 217.23733333333337,
+    "tabletop_yaw_req_Nmm": 11.143498691488004,
+    "cantilever_1unit_lift_req_Nmm": 51.2654903482499,
+    "cantilever_margin": 4.237496449514589,
+    "passes": true
+  },
+  "g4_peak_power_budget": {
+    "cell": "1S 240 mAh 30C LiPo (3.7 V, 7.2 A cont)",
+    "cell_rated_continuous_mW": 26640,
+    "five_motors_simultaneous_peak_mW": 13050,
+    "electronics_and_sensors_peak_mW": 1200,
+    "total_peak_mW": 14250,
+    "margin_ratio": 1.8694736842105264,
+    "passes_g4_rule": true
+  },
+  "scope": "Exploratory actual-mass (137.57 g) drive-ratio & G4 simultaneous peak-power budget; establishes exact ratio requirements (2x sleeve, 15:1 selector, 10:1 ejector, 11.33:1 yaw) before formal Q101 + cand-d v8 script authoring."
+}

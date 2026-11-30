@@ -1,0 +1,150 @@
+{
+  "label": "exploratory",
+  "rows": [
+    {
+      "cells": 12276,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 1.3635599316330627e-09,
+      "material": "17-4PH H1025",
+      "max_individual_constraint_reaction_N": 3.384781899207212e-09,
+      "max_projection_error_mm": 5.748842666479201e-09,
+      "max_vm_MPa": 369.532362657054,
+      "nodes": 4590,
+      "peak_xyz_mm": [
+        -10.83364041875,
+        9.61948679625,
+        -1.6779421437499997
+      ],
+      "steiner_cap": 2500,
+      "sum_support_reaction_N": [
+        1.9283619364311612e-10,
+        1.7551812443654331e-09,
+        2.38985674002175e-10
+      ],
+      "target_max_volume_mm3": 0.14,
+      "yield_to_peak": 2.7061229300992347
+    },
+    {
+      "cells": 15117,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 1.4279128227046023e-11,
+      "material": "7075-T6",
+      "max_individual_constraint_reaction_N": 25.897094194990828,
+      "max_projection_error_mm": 5.748843294511965e-09,
+      "max_vm_MPa": 47.580260486414375,
+      "nodes": 5029,
+      "peak_xyz_mm": [
+        -5.8999999999999995,
+        7.6877196337500004,
+        -6.224334606249999
+      ],
+      "steiner_cap": 2500,
+      "sum_support_reaction_N": [
+        7.43100704936326e-12,
+        32.530868665474536,
+        -14.810106739528923
+      ],
+      "target_max_volume_mm3": 0.14,
+      "yield_to_peak": 10.571610891950076
+    },
+    {
+      "cells": 23751,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 4.115037199881044e-10,
+      "material": "17-4PH H1025",
+      "max_individual_constraint_reaction_N": 6.018865406076657e-10,
+      "max_projection_error_mm": 5.74884266647529e-09,
+      "max_vm_MPa": 306.5608814542292,
+      "nodes": 8590,
+      "peak_xyz_mm": [
+        -10.821820209375,
+        9.601459856515554,
+        -1.6580673948215516
+      ],
+      "steiner_cap": 6500,
+      "sum_support_reaction_N": [
+        -7.491331910781835e-11,
+        4.2699943717707236e-10,
+        -4.8214123675159036e-11
+      ],
+      "target_max_volume_mm3": 0.065,
+      "yield_to_peak": 3.2619947961276465
+    },
+    {
+      "cells": 26119,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 1.0309031406308122e-11,
+      "material": "7075-T6",
+      "max_individual_constraint_reaction_N": 17.58775271054545,
+      "max_projection_error_mm": 5.748842666475084e-09,
+      "max_vm_MPa": 44.31596643825453,
+      "nodes": 9029,
+      "peak_xyz_mm": [
+        -7.9,
+        7.85914756,
+        -6.0529066799999995
+      ],
+      "steiner_cap": 6500,
+      "sum_support_reaction_N": [
+        3.064886497906039e-13,
+        32.530868665422055,
+        -14.810106739566857
+      ],
+      "target_max_volume_mm3": 0.065,
+      "yield_to_peak": 11.350310969768206
+    },
+    {
+      "cells": 40439,
+      "constrained_nodes": null,
+      "fixture": "six rigid-mode DOFs only; no load-bearing clamp",
+      "free_residual_max_N": 9.888035529259653e-11,
+      "material": "17-4PH H1025",
+      "max_individual_constraint_reaction_N": 1.7303509812902772e-09,
+      "max_projection_error_mm": 5.748842666475084e-09,
+      "max_vm_MPa": 337.5510161600565,
+      "nodes": 14590,
+      "peak_xyz_mm": [
+        -9.6040898953125,
+        9.590230657453052,
+        -1.6477838126340516
+      ],
+      "steiner_cap": 12500,
+      "sum_support_reaction_N": [
+        -3.9574289941895816e-11,
+        7.398663705292467e-11,
+        4.913862898700193e-11
+      ],
+      "target_max_volume_mm3": 0.025,
+      "yield_to_peak": 2.9625151521565267
+    },
+    {
+      "cells": 43803,
+      "constrained_nodes": 6,
+      "fixture": "fixed nodes shared with the three front mounting bands",
+      "free_residual_max_N": 1.092637091915094e-11,
+      "material": "7075-T6",
+      "max_individual_constraint_reaction_N": 14.722335937533563,
+      "max_projection_error_mm": 5.748842666535393e-09,
+      "max_vm_MPa": 55.52443332224617,
+      "nodes": 15029,
+      "peak_xyz_mm": [
+        -7.785,
+        -6.343843613125,
+        8.582031134374999
+      ],
+      "steiner_cap": 12500,
+      "sum_support_reaction_N": [
+        -1.5160994366222453e-11,
+        32.53086866539758,
+        -14.810106739556984
+      ],
+      "target_max_volume_mm3": 0.025,
+      "yield_to_peak": 9.059074895564406
+    }
+  ],
+  "scope": "Exact polygonal stock, linear tetrahedra; provisional E/nu, assigned unilateral equilibrated pressure rather than coupled displacement/contact; no mesh-converged upper bound or actual clamp stiffness. Isolated station 1 witness, not combined dry guides or scaled installed-mass maximum."
+}

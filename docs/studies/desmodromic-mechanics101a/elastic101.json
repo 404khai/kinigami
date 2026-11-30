@@ -1,0 +1,606 @@
+{
+  "fixture_scope": "assigned patch, separate ideal clamps, no contact solve or installed safety factors",
+  "label": "exploratory",
+  "meshes": [
+    {
+      "E_MPa": 197000,
+      "cap": 2500,
+      "component": "dog",
+      "free_residual_N": 9.220402219511925e-14,
+      "global_force_balance_N": [
+        -1.0658141036401503e-14,
+        3.598250170044892e-15,
+        -2.042810365310288e-13
+      ],
+      "hot_tet_edge_matrix_condition": 12.20624938099715,
+      "hotspot_xyz_mm": [
+        -14.068410400253859,
+        -0.33174006632269365,
+        7.281004456003022
+      ],
+      "linear_tets": 2037,
+      "mat": "H1025",
+      "max_vm_MPa": 22.322581365068768,
+      "nodes": 640,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.5639294057277064,
+          "average_traction_MPa": [
+            -4.275333949657696,
+            0.0,
+            -0.9833268084212702
+          ],
+          "x": -12.65
+        }
+      ],
+      "volume_p999_vm_MPa": 21.364836113946012,
+      "volume_ratio": 1.0000000000610874,
+      "volume_target": 0.04
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 2500,
+      "component": "guest",
+      "free_residual_N": 5.240252676230739e-14,
+      "global_force_balance_N": [
+        -2.842170943040401e-14,
+        1.9062239308732798e-15,
+        -4.440892098500626e-15
+      ],
+      "hot_tet_edge_matrix_condition": 8.250229860836743,
+      "hotspot_xyz_mm": [
+        -12.164215800889194,
+        1.520928040082481,
+        6.0538060377717855
+      ],
+      "linear_tets": 4640,
+      "mat": "H1025",
+      "max_vm_MPa": 6.507068181273171,
+      "nodes": 1488,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.563929405727707,
+          "average_traction_MPa": [
+            4.275333949657695,
+            -0.0,
+            0.9833268084212701
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 5.28530132642166,
+      "volume_ratio": 1.000000000321455,
+      "volume_target": 0.6
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 2500,
+      "component": "barrel",
+      "free_residual_N": 2.9110047705671604e-13,
+      "global_force_balance_N": [
+        1.5276668818842154e-13,
+        -2.870707144220219e-14,
+        3.2264989291430624e-14
+      ],
+      "hot_tet_edge_matrix_condition": 7.855664861238244,
+      "hotspot_xyz_mm": [
+        -14.475000000000001,
+        -0.6413645120293368,
+        7.441581529243875
+      ],
+      "linear_tets": 9134,
+      "mat": "H1025",
+      "max_vm_MPa": 122.2222390579,
+      "nodes": 3148,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000009,
+          "average_traction_MPa": [
+            -42.70552360029895,
+            0.0,
+            0.0
+          ],
+          "x": -14.45
+        },
+        {
+          "area_mm2": 0.7600000000000039,
+          "average_traction_MPa": [
+            17.03141526852426,
+            0.0,
+            0.0
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 21.436027556069444,
+      "volume_ratio": 1.000000000082252,
+      "volume_target": 0.65
+    },
+    {
+      "E_MPa": 71700,
+      "cap": 2500,
+      "component": "chassis",
+      "free_residual_N": 1.4308554341369017e-12,
+      "global_force_balance_N": [
+        2.284394895468722e-12,
+        -1.0738870730164773e-13,
+        7.950931579792098e-14
+      ],
+      "hot_tet_edge_matrix_condition": 2.840546934406564,
+      "hotspot_xyz_mm": [
+        -7.2,
+        -0.25009774839142446,
+        3.0493501211196206
+      ],
+      "linear_tets": 7724,
+      "mat": "7075-T6",
+      "max_vm_MPa": 11.868107191011312,
+      "nodes": 2724,
+      "nu": 0.33,
+      "patches": [
+        {
+          "area_mm2": 4.563929405727707,
+          "average_traction_MPa": [
+            -4.275333949657695,
+            0.0,
+            0.0
+          ],
+          "x": -7.8
+        }
+      ],
+      "volume_p999_vm_MPa": 7.8398666126937675,
+      "volume_ratio": 0.9999999999272415,
+      "volume_target": 2.8
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 2500,
+      "component": "shifted_barrel_coupon",
+      "free_residual_N": 8.348877145181177e-14,
+      "global_force_balance_N": [
+        2.2737367544323206e-13,
+        2.4302994783721027e-14,
+        3.6687666793433493e-14
+      ],
+      "hot_tet_edge_matrix_condition": 12.018734664361537,
+      "hotspot_xyz_mm": [
+        -14.049999999999999,
+        -1.914689515,
+        7.0825204471875
+      ],
+      "linear_tets": 9429,
+      "mat": "H1025",
+      "max_vm_MPa": 45.7116928558495,
+      "nodes": 3148,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000007,
+          "average_traction_MPa": [
+            -42.70552360029896,
+            0.0,
+            0.0
+          ],
+          "x": -13.9
+        },
+        {
+          "area_mm2": 0.760000000000004,
+          "average_traction_MPa": [
+            17.03141526852426,
+            0.0,
+            0.0
+          ],
+          "x": -12.05
+        }
+      ],
+      "volume_p999_vm_MPa": 13.021451472812938,
+      "volume_ratio": 1.0000000000788116,
+      "volume_target": 0.65
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 5200,
+      "component": "dog",
+      "free_residual_N": 7.30526750203353e-14,
+      "global_force_balance_N": [
+        -2.0961010704922955e-13,
+        -4.533699804465385e-15,
+        -9.414691248821327e-14
+      ],
+      "hot_tet_edge_matrix_condition": 2.899672754416404,
+      "hotspot_xyz_mm": [
+        -14.303543271738366,
+        -0.4436796043115987,
+        7.399681985677695
+      ],
+      "linear_tets": 4142,
+      "mat": "H1025",
+      "max_vm_MPa": 26.068623418243195,
+      "nodes": 1150,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.56392940572771,
+          "average_traction_MPa": [
+            -4.275333949657693,
+            0.0,
+            -0.9833268084212694
+          ],
+          "x": -12.65
+        }
+      ],
+      "volume_p999_vm_MPa": 24.208758898134928,
+      "volume_ratio": 1.0000000000610894,
+      "volume_target": 0.018000000000000002
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 5200,
+      "component": "guest",
+      "free_residual_N": 4.7031822880683194e-14,
+      "global_force_balance_N": [
+        1.0302869668521453e-13,
+        -7.315261135558415e-15,
+        4.440892098500626e-14
+      ],
+      "hot_tet_edge_matrix_condition": 3.0900175962940883,
+      "hotspot_xyz_mm": [
+        -12.778125,
+        -0.11545025050450936,
+        5.1364304404494
+      ],
+      "linear_tets": 8445,
+      "mat": "H1025",
+      "max_vm_MPa": 7.79363048363708,
+      "nodes": 2346,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.563929405727707,
+          "average_traction_MPa": [
+            4.275333949657695,
+            -0.0,
+            0.9833268084212701
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 6.42637455192829,
+      "volume_ratio": 1.0000000003214593,
+      "volume_target": 0.27
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 5200,
+      "component": "barrel",
+      "free_residual_N": 1.4155343563970746e-13,
+      "global_force_balance_N": [
+        2.7355895326763857e-13,
+        -7.731581217265693e-15,
+        -3.2045113090850563e-14
+      ],
+      "hot_tet_edge_matrix_condition": 17.230336250092865,
+      "hotspot_xyz_mm": [
+        -14.475,
+        -0.05995997410087606,
+        7.479664133019702
+      ],
+      "linear_tets": 16697,
+      "mat": "H1025",
+      "max_vm_MPa": 832.2803135283193,
+      "nodes": 5848,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000005,
+          "average_traction_MPa": [
+            -42.705523600298974,
+            0.0,
+            0.0
+          ],
+          "x": -14.45
+        },
+        {
+          "area_mm2": 0.760000000000004,
+          "average_traction_MPa": [
+            17.03141526852426,
+            0.0,
+            0.0
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 21.5558866842887,
+      "volume_ratio": 1.0000000000822367,
+      "volume_target": 0.29250000000000004
+    },
+    {
+      "E_MPa": 71700,
+      "cap": 5200,
+      "component": "chassis",
+      "free_residual_N": 1.117963360774965e-12,
+      "global_force_balance_N": [
+        7.815970093361102e-13,
+        1.2259436900970838e-12,
+        -1.1890499435757151e-13
+      ],
+      "hot_tet_edge_matrix_condition": 15.762145757623271,
+      "hotspot_xyz_mm": [
+        -7.4,
+        0.5850799188941956,
+        2.9272569858536586
+      ],
+      "linear_tets": 13883,
+      "mat": "7075-T6",
+      "max_vm_MPa": 20.322756868973663,
+      "nodes": 4796,
+      "nu": 0.33,
+      "patches": [
+        {
+          "area_mm2": 4.5639294057277064,
+          "average_traction_MPa": [
+            -4.275333949657696,
+            0.0,
+            0.0
+          ],
+          "x": -7.8
+        }
+      ],
+      "volume_p999_vm_MPa": 8.653727790032525,
+      "volume_ratio": 0.9999999999272464,
+      "volume_target": 1.26
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 5200,
+      "component": "shifted_barrel_coupon",
+      "free_residual_N": 8.974071485923218e-14,
+      "global_force_balance_N": [
+        3.552713678800501e-15,
+        7.739141463697485e-14,
+        1.1274377156693383e-13
+      ],
+      "hot_tet_edge_matrix_condition": 6.735909943759154,
+      "hotspot_xyz_mm": [
+        -14.012500000000001,
+        -1.843500658125,
+        7.138313049375
+      ],
+      "linear_tets": 17725,
+      "mat": "H1025",
+      "max_vm_MPa": 37.6736065808457,
+      "nodes": 5567,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000008,
+          "average_traction_MPa": [
+            -42.70552360029896,
+            0.0,
+            0.0
+          ],
+          "x": -13.9
+        },
+        {
+          "area_mm2": 0.760000000000004,
+          "average_traction_MPa": [
+            17.03141526852426,
+            0.0,
+            0.0
+          ],
+          "x": -12.05
+        }
+      ],
+      "volume_p999_vm_MPa": 14.49514412060341,
+      "volume_ratio": 1.0000000000796898,
+      "volume_target": 0.29250000000000004
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 8500,
+      "component": "dog",
+      "free_residual_N": 1.3278267374516872e-13,
+      "global_force_balance_N": [
+        -6.004086117172847e-13,
+        -3.2759832715480164e-14,
+        9.592326932761353e-14
+      ],
+      "hot_tet_edge_matrix_condition": 8.314696556211123,
+      "hotspot_xyz_mm": [
+        -14.26091990373494,
+        0.4870691248879714,
+        7.217784413880771
+      ],
+      "linear_tets": 8379,
+      "mat": "H1025",
+      "max_vm_MPa": 36.02443215358176,
+      "nodes": 2150,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.5639294057277064,
+          "average_traction_MPa": [
+            -4.275333949657696,
+            0.0,
+            -0.9833268084212702
+          ],
+          "x": -12.65
+        }
+      ],
+      "volume_p999_vm_MPa": 26.844457806433713,
+      "volume_ratio": 1.0000000000610918,
+      "volume_target": 0.008
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 8500,
+      "component": "guest",
+      "free_residual_N": 6.650235917504688e-14,
+      "global_force_balance_N": [
+        -1.1368683772161603e-13,
+        4.135756949581737e-15,
+        2.7533531010703882e-14
+      ],
+      "hot_tet_edge_matrix_condition": 9.965988818770661,
+      "hotspot_xyz_mm": [
+        -12.187485771073314,
+        -1.1101794847939443,
+        5.526111345982975
+      ],
+      "linear_tets": 15978,
+      "mat": "H1025",
+      "max_vm_MPa": 10.960119329123984,
+      "nodes": 4114,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 4.563929405727709,
+          "average_traction_MPa": [
+            4.275333949657694,
+            -0.0,
+            0.9833268084212696
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 6.714713913535124,
+      "volume_ratio": 1.0000000003215335,
+      "volume_target": 0.12
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 8500,
+      "component": "barrel",
+      "free_residual_N": 1.0746958878371515e-13,
+      "global_force_balance_N": [
+        -3.446132268436486e-13,
+        1.2468521495227064e-14,
+        6.022341913353157e-14
+      ],
+      "hot_tet_edge_matrix_condition": 11.154757381152363,
+      "hotspot_xyz_mm": [
+        -14.475,
+        -0.5909929055216159,
+        7.440671006124513
+      ],
+      "linear_tets": 27731,
+      "mat": "H1025",
+      "max_vm_MPa": 662.7788900511563,
+      "nodes": 9148,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000009,
+          "average_traction_MPa": [
+            -42.70552360029895,
+            0.0,
+            0.0
+          ],
+          "x": -14.45
+        },
+        {
+          "area_mm2": 0.7600000000000042,
+          "average_traction_MPa": [
+            17.031415268524253,
+            0.0,
+            0.0
+          ],
+          "x": -12.6
+        }
+      ],
+      "volume_p999_vm_MPa": 19.716090410908144,
+      "volume_ratio": 1.000000000083456,
+      "volume_target": 0.13
+    },
+    {
+      "E_MPa": 71700,
+      "cap": 8500,
+      "component": "chassis",
+      "free_residual_N": 1.2504441926353138e-12,
+      "global_force_balance_N": [
+        3.5988989566249074e-12,
+        5.355837301435074e-13,
+        5.571307304386153e-13
+      ],
+      "hot_tet_edge_matrix_condition": 14.75294362689917,
+      "hotspot_xyz_mm": [
+        -7.4,
+        -1.747477542677744,
+        6.289559253830064
+      ],
+      "linear_tets": 21661,
+      "mat": "7075-T6",
+      "max_vm_MPa": 25.876449057294533,
+      "nodes": 7301,
+      "nu": 0.33,
+      "patches": [
+        {
+          "area_mm2": 4.563929405727707,
+          "average_traction_MPa": [
+            -4.275333949657695,
+            0.0,
+            0.0
+          ],
+          "x": -7.8
+        }
+      ],
+      "volume_p999_vm_MPa": 9.486966345472066,
+      "volume_ratio": 0.9999999999272435,
+      "volume_target": 0.5599999999999999
+    },
+    {
+      "E_MPa": 197000,
+      "cap": 8500,
+      "component": "shifted_barrel_coupon",
+      "free_residual_N": 2.3282764605170314e-13,
+      "global_force_balance_N": [
+        -2.0961010704922955e-13,
+        3.880731161980665e-15,
+        -6.1937827371301435e-15
+      ],
+      "hot_tet_edge_matrix_condition": 3.571804999645915,
+      "hotspot_xyz_mm": [
+        -13.9375,
+        1.9146895149999998,
+        7.0825204471875
+      ],
+      "linear_tets": 31587,
+      "mat": "H1025",
+      "max_vm_MPa": 37.70729016694163,
+      "nodes": 9148,
+      "nu": 0.3,
+      "patches": [
+        {
+          "area_mm2": 0.7600000000000007,
+          "average_traction_MPa": [
+            -42.70552360029896,
+            0.0,
+            0.0
+          ],
+          "x": -13.9
+        },
+        {
+          "area_mm2": 0.760000000000004,
+          "average_traction_MPa": [
+            17.03141526852426,
+            0.0,
+            0.0
+          ],
+          "x": -12.05
+        }
+      ],
+      "volume_p999_vm_MPa": 15.567202435860677,
+      "volume_ratio": 1.0000000000799658,
+      "volume_target": 0.13
+    }
+  ],
+  "shift055_integration": {
+    "moved_dog_vs_unmodified_cam_mm3": 0.14886034019753688,
+    "moved_dog_vs_unmodified_guest_mm3": 2.281964702863855,
+    "moved_guest_vs_parked_ejector_mm3": 39.157857666015474
+  },
+  "witness_dog_normal_N": 19.512322332148738
+}

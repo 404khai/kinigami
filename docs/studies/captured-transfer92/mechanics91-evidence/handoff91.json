@@ -1,0 +1,133 @@
+{
+  "label": "exploratory",
+  "old_counterexample": [
+    2.62,
+    2.62
+  ],
+  "spacer_in": {
+    "parts_length": [
+      1.6165635624317587,
+      0.24,
+      1.4005635624317592
+    ],
+    "straight_land_free": 3.079957014275151,
+    "overfill": 0.17717011058836674,
+    "after_spacer_removed": 0.06282988941163326,
+    "depth_cases": {
+      "nominal": {
+        "excess": 0.17717011058836674,
+        "max_smaller_withdrawal": 0.09147164823527221,
+        "max_if_other_on_land": 0.061943296470544425,
+        "at_least_one_far_bush_engagement": 0.2785283517647278,
+        "if_other_is_clear_far_bush_engagement": 0.3080567035294556,
+        "far_bush_before_axial_tip_length_tolerance": true
+      },
+      "guide_axial_slack": {
+        "excess": 0.17717011058836674,
+        "max_smaller_withdrawal": 0.1094716482352722,
+        "max_if_other_on_land": 0.07994329647054443,
+        "at_least_one_far_bush_engagement": 0.2605283517647278,
+        "if_other_is_clear_far_bush_engagement": 0.29005670352945556,
+        "far_bush_before_axial_tip_length_tolerance": true
+      },
+      "design_stack": {
+        "excess": 0.10817011058836674,
+        "max_smaller_withdrawal": 0.1289716482352722,
+        "max_if_other_on_land": 0.1109432964705444,
+        "at_least_one_far_bush_engagement": 0.24102835176472778,
+        "if_other_is_clear_far_bush_engagement": 0.2590567035294556,
+        "far_bush_before_axial_tip_length_tolerance": true
+      }
+    }
+  },
+  "nominal_dwell_intervals_with_1deg_phase_allowance": [
+    [
+      0,
+      60
+    ],
+    [
+      59,
+      120
+    ]
+  ],
+  "protected_until_independent_authorization_if_fixed_catch": true,
+  "at_175_if_authorized": [
+    2.62,
+    2.617433148009016
+  ],
+  "at_176_if_authorized": [
+    2.62,
+    2.62
+  ],
+  "primary": {
+    "outer_q": [
+      -0.4888526066814687,
+      0.4309110378504884
+    ],
+    "max_lash_deg": 3.904362531337762,
+    "max_sleeve_drift_mm": 0.005422725737969114
+  },
+  "pilot": {
+    "outer_q": [
+      -0.9479554353732967,
+      0.07099698433240233
+    ],
+    "max_lash_deg": 4.327883365663404,
+    "max_sleeve_drift_mm": 0.0060109491189769505
+  },
+  "new_q_minus_036": {
+    "new_gap_and_overlap": [
+      0.05740838269335123,
+      0.0
+    ],
+    "old_control": [
+      0.0,
+      2.5973862675357344e-05
+    ]
+  },
+  "new_negative_seat_peer": [
+    -0.417388,
+    -0.417373
+  ],
+  "interposer_stack": {
+    "keeper_lost_V_travel_nominal": 0.24,
+    "spacer_first_pill_release_travel": 0.1,
+    "spacer_hits_keeper_at": 0.020000000000000004,
+    "keeper_hits_dog_at": 0.05199999999999999,
+    "superseded_self_opening_keeper_moment_per_N": [
+      -0.39499999999999996,
+      -0.2899999999999999
+    ],
+    "catch_min_axial_toe_keeper_overlap_at_head_endplay": 0.059,
+    "catch_min_axial_stop_overlap": 0.06399999999999997,
+    "keeper_lift_moment_Nmm_per_N": [
+      0.08199999999999999,
+      0.13999999999999999
+    ],
+    "min_toe_dip_angle_deg": 7.103581340731183,
+    "max_initial_toe_dip_mm": 0.014728771497101945,
+    "dog_authorized_rotation_deg": -90,
+    "flat_face_loaded_rotation": "Revised toe generates positive torque INTO a fixed stop at mu=0, not in the negative authorizing direction. With keeper already pressing there, initial opening rotation requires keeper retreat. UNLOADED nominal .052 initial gap exceeds eccentric dip; dog has no independent anti-coast keeper and can open with kinetic/external energy. Capture of free authorization coordinate is unproved."
+  },
+  "distal_probe": {
+    "nose_x": -20.32,
+    "probe_x": -20.225,
+    "beam_diam": 0.05,
+    "maximum_withdrawal_full_dark": 0.07,
+    "minimum_withdrawal_full_clear": 0.12,
+    "remaining_far_bush_depth_at_beam_clear_threshold": 0.25,
+    "caution": "Dark with illuminated reference and healthy near-seat flag indicates tip entered calibrated bore, not load at flank. A bright beam is NOT clearance of the flange (withdrawal >=2.50 required for .08 gap). Broken nose can remain dark; require clear/reseat transitions at both ends, fault inhibit, proof load and independent flange encoder."
+  },
+  "pill_area": 0.017279999999999997,
+  "nominal_jam_axial_pin_force_at_400MPa_pill": 20.735999999999997,
+  "per_pin_min_groove_diameters": [
+    1.12,
+    1.02
+  ],
+  "pilot_insertion_at_true_old_new_seat": [
+    0.09077271445988994,
+    0.09068086526167699
+  ],
+  "installed_power_off_both_signs": false,
+  "scope": "Straight guided sliders; no loss of capture by yaw, bending or fracture. No motor angle is counted as a pin. One captured pin through an enclosed flange slot bounds rotation in both signs with backlash, not zero take-up or contact preload. The design_stack is a proposed total debit on center distance/pin side play/short pill stack/elastic compression, not measured. Conditional proof also needs spacer remaining axially aligned and no out-of-plane bypass. Never count release after positive authorization as retained."
+}

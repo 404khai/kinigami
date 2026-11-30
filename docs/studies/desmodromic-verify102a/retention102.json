@@ -1,0 +1,1603 @@
+{
+  "centered_open_path": [
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 0.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 0.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 1.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 1.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 2.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 2.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 3.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 3.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 4.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 4.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 5.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 5.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 6.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 6.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 7.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 7.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 8.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 8.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 9.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 9.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 10.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 10.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 11.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 11.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 12.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 12.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 13.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 13.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 14.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 14.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 15.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 15.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 16.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 16.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 17.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 17.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 18.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 18.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 19.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 19.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 20.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 20.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 21.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 21.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 22.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 22.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 23.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 23.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 24.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 24.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 25.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 25.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 26.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 26.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 27.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 27.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 28.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 28.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 29.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 29.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 30.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 30.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 31.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 31.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 32.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 32.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 33.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 33.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 34.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 34.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 35.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 35.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 36.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 36.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 37.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 37.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 38.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 38.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 39.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 39.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 40.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 40.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 41.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 41.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 42.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 42.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 43.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 43.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 44.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 44.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 45.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 45.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 46.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 46.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 47.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 47.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 48.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 48.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 49.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 49.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 50.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 50.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 51.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 51.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 52.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 52.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 53.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 53.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 54.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 54.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 55.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 55.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 56.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 56.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 57.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 57.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 58.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 58.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 59.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 59.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 60.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 60.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 61.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 61.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 62.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 62.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 63.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 63.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 64.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 64.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 65.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 65.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 66.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 66.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 67.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 67.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 68.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 68.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 69.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 69.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 70.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 70.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 71.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 71.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 72.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 72.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 73.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 73.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 74.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 74.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 75.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 75.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 76.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 76.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 77.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 77.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 78.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 78.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 79.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 79.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 80.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 80.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 81.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 81.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 82.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 82.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 83.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 83.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 84.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 84.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 85.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 85.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 86.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 86.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 87.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 87.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 88.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 88.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 89.0
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 89.5
+    },
+    {
+      "pin_cam_overlap": 0.0,
+      "theta": 90.0
+    }
+  ],
+  "concentric_smooth_guest_torque_Nmm": 0.0,
+  "fixed_ring": [
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0,
+      "first_wall_radial_travel_mm": 0.055000538006424904,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.0,
+      "first_wall_radial_travel_mm": 0.05500044394284487,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.04748849102996122,
+      "first_wall_radial_travel_mm": 0.055177684314548975,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.05963875723323885,
+      "first_wall_radial_travel_mm": 0.05477794911712408,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0014380749853652715,
+      "first_wall_radial_travel_mm": 0.0553143125027418,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0018062648706293266,
+      "first_wall_radial_travel_mm": 0.054606363922357556,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.04604774800191166,
+      "first_wall_radial_travel_mm": 0.05518584419041872,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.057832492363205874,
+      "first_wall_radial_travel_mm": 0.05476770158857107,
+      "sign": 1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.035973218976301874,
+      "first_wall_radial_travel_mm": 0.055276120454072944,
+      "sign": -1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.04518063414273556,
+      "first_wall_radial_travel_mm": 0.05474494304507971,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0,
+      "first_wall_radial_travel_mm": 0.055314438417553895,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.4311460786569887,
+      "first_wall_radial_travel_mm": 0.05984515752643346,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.6373793795237985,
+      "first_wall_radial_travel_mm": 0.05350263211876155,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.342412316384983,
+      "first_wall_radial_travel_mm": 0.07170513253659012,
+      "sign": 1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.638833462764872,
+      "first_wall_radial_travel_mm": 0.05339126139879227,
+      "sign": -1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 0,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.8517870139523835,
+      "first_wall_radial_travel_mm": 0.07193926982581617,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -2.6680425849008306e-06,
+      "first_wall_radial_travel_mm": 0.055000536702573294,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -2.668042684293164e-06,
+      "first_wall_radial_travel_mm": 0.05500044580549,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.047488491030060614,
+      "first_wall_radial_travel_mm": 0.05517768319696188,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.05963608919075334,
+      "first_wall_radial_travel_mm": 0.05477795060724021,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0014380749853652715,
+      "first_wall_radial_travel_mm": 0.055314311385154705,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.001806264870430542,
+      "first_wall_radial_travel_mm": 0.05460636522620915,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.04604774800201105,
+      "first_wall_radial_travel_mm": 0.055185843259096146,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.057832492363205874,
+      "first_wall_radial_travel_mm": 0.05476770270615816,
+      "sign": 1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.035975887019085565,
+      "first_wall_radial_travel_mm": 0.05527612306177616,
+      "sign": -1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.04518063414273556,
+      "first_wall_radial_travel_mm": 0.054744946956634524,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0,
+      "first_wall_radial_travel_mm": 0.05531443711370229,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.4311460786569887,
+      "first_wall_radial_travel_mm": 0.05984515585005283,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.6373820475665822,
+      "first_wall_radial_travel_mm": 0.05350262913852931,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.342414984427866,
+      "first_wall_radial_travel_mm": 0.07170513104647401,
+      "sign": 1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.638833462764872,
+      "first_wall_radial_travel_mm": 0.05339125823229551,
+      "sign": -1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 120,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.8517683376535936,
+      "first_wall_radial_travel_mm": 0.07193926833570005,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 2.6680425849008306e-06,
+      "first_wall_radial_travel_mm": 0.055000536702573294,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.0,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 2.668042684293164e-06,
+      "first_wall_radial_travel_mm": 0.05500044580549,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.047488491030060614,
+      "first_wall_radial_travel_mm": 0.0551776833832264,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.17,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.05963875723343764,
+      "first_wall_radial_travel_mm": 0.05477795042097569,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0014407430280495646,
+      "first_wall_radial_travel_mm": 0.055314311943948244,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.49,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.001806264870430542,
+      "first_wall_radial_travel_mm": 0.054606364481151096,
+      "sign": 1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.04605041604459595,
+      "first_wall_radial_travel_mm": 0.05518584419041872,
+      "sign": -1
+    },
+    {
+      "cam_deg": 0.82,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.057832492363205874,
+      "first_wall_radial_travel_mm": 0.05476770158857107,
+      "sign": 1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.03597588701888678,
+      "first_wall_radial_travel_mm": 0.05527612064033746,
+      "sign": -1
+    },
+    {
+      "cam_deg": 7.25,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.04518063414273556,
+      "first_wall_radial_travel_mm": 0.05474494397640228,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": -0.0,
+      "first_wall_radial_travel_mm": 0.055314438045024866,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.5,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.4311460786569887,
+      "first_wall_radial_travel_mm": 0.059845150820910936,
+      "sign": 1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.6373793795237985,
+      "first_wall_radial_travel_mm": 0.053502628766000274,
+      "sign": -1
+    },
+    {
+      "cam_deg": 14.99,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.3424149844276674,
+      "first_wall_radial_travel_mm": 0.0717051260173321,
+      "sign": 1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 0.6388361308075563,
+      "first_wall_radial_travel_mm": 0.05339125785976649,
+      "sign": -1
+    },
+    {
+      "cam_deg": 15.0,
+      "dog_deg": 240,
+      "effective_signed_lever_mm_per_unit_outward_dog_N": 1.8517710056964767,
+      "first_wall_radial_travel_mm": 0.07193926330655813,
+      "sign": 1
+    }
+  ],
+  "label": "exploratory",
+  "loaded_release_geometry": [
+    {
+      "dog_radial_stroke_mm": 0.0,
+      "inward_reseat_from_first_contact_mm": 0.0,
+      "pull_to_load_shoulder_mm": 0.057706911396235225,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.04096774193548387,
+      "inward_reseat_from_first_contact_mm": 0.002023959718644615,
+      "pull_to_load_shoulder_mm": 0.05568295167759061,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.08193548387096775,
+      "inward_reseat_from_first_contact_mm": 0.00404791943728923,
+      "pull_to_load_shoulder_mm": 0.053658991958945995,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.12290322580645162,
+      "inward_reseat_from_first_contact_mm": 0.0060718791559338445,
+      "pull_to_load_shoulder_mm": 0.05163503224030138,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.1638709677419355,
+      "inward_reseat_from_first_contact_mm": 0.00809583887457848,
+      "pull_to_load_shoulder_mm": 0.049611072521656745,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.20483870967741935,
+      "inward_reseat_from_first_contact_mm": 0.010119798593223095,
+      "pull_to_load_shoulder_mm": 0.04758711280301213,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.24580645161290324,
+      "inward_reseat_from_first_contact_mm": 0.01214375831186771,
+      "pull_to_load_shoulder_mm": 0.045563153084367515,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.2867741935483871,
+      "inward_reseat_from_first_contact_mm": 0.014167717937380059,
+      "pull_to_load_shoulder_mm": 0.043539193458855166,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.327741935483871,
+      "inward_reseat_from_first_contact_mm": 0.016191677656024688,
+      "pull_to_load_shoulder_mm": 0.04151523374021054,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.36870967741935484,
+      "inward_reseat_from_first_contact_mm": 0.018215637374669316,
+      "pull_to_load_shoulder_mm": 0.03949127402156591,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.4096774193548387,
+      "inward_reseat_from_first_contact_mm": 0.020239597093313917,
+      "pull_to_load_shoulder_mm": 0.03746731430292131,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.4506451612903226,
+      "inward_reseat_from_first_contact_mm": 0.022263556811958546,
+      "pull_to_load_shoulder_mm": 0.03544335458427668,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.4916129032258065,
+      "inward_reseat_from_first_contact_mm": 0.024287516530603175,
+      "pull_to_load_shoulder_mm": 0.03341939486563205,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.5325806451612903,
+      "inward_reseat_from_first_contact_mm": 0.026311476249247776,
+      "pull_to_load_shoulder_mm": 0.03139543514698745,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.5735483870967742,
+      "inward_reseat_from_first_contact_mm": 0.028335435967892408,
+      "pull_to_load_shoulder_mm": 0.029371475428342817,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.614516129032258,
+      "inward_reseat_from_first_contact_mm": 0.030359395686537023,
+      "pull_to_load_shoulder_mm": 0.027347515709698202,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.655483870967742,
+      "inward_reseat_from_first_contact_mm": 0.03238335540518165,
+      "pull_to_load_shoulder_mm": 0.025323555991053577,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.6964516129032259,
+      "inward_reseat_from_first_contact_mm": 0.03440731512382626,
+      "pull_to_load_shoulder_mm": 0.023299596272408966,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.7374193548387097,
+      "inward_reseat_from_first_contact_mm": 0.03643127484247087,
+      "pull_to_load_shoulder_mm": 0.02127563655376435,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.7783870967741936,
+      "inward_reseat_from_first_contact_mm": 0.03848089864477514,
+      "pull_to_load_shoulder_mm": 0.019226012751460082,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.8193548387096774,
+      "inward_reseat_from_first_contact_mm": 0.04056609496474266,
+      "pull_to_load_shoulder_mm": 0.017140816431492567,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.8603225806451613,
+      "inward_reseat_from_first_contact_mm": 0.04265129119157791,
+      "pull_to_load_shoulder_mm": 0.015055620204657318,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.9012903225806452,
+      "inward_reseat_from_first_contact_mm": 0.044736487511545416,
+      "pull_to_load_shoulder_mm": 0.01297042388468981,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.942258064516129,
+      "inward_reseat_from_first_contact_mm": 0.046821683738380665,
+      "pull_to_load_shoulder_mm": 0.01088522765785456,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 0.983225806451613,
+      "inward_reseat_from_first_contact_mm": 0.04890688005834818,
+      "pull_to_load_shoulder_mm": 0.008800031337887046,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.0241935483870968,
+      "inward_reseat_from_first_contact_mm": 0.050990235246717926,
+      "pull_to_load_shoulder_mm": 0.006716676149517297,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.0651612903225807,
+      "inward_reseat_from_first_contact_mm": 0.05105063887313008,
+      "pull_to_load_shoulder_mm": 0.006656272523105145,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.1061290322580646,
+      "inward_reseat_from_first_contact_mm": 0.05105063887313008,
+      "pull_to_load_shoulder_mm": 0.006656272523105145,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.1470967741935485,
+      "inward_reseat_from_first_contact_mm": 0.05105063887313008,
+      "pull_to_load_shoulder_mm": 0.006656272523105145,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.1880645161290324,
+      "inward_reseat_from_first_contact_mm": 0.05105484277009964,
+      "pull_to_load_shoulder_mm": 0.006652068626135588,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.229032258064516,
+      "inward_reseat_from_first_contact_mm": 0.05105484277009964,
+      "pull_to_load_shoulder_mm": 0.006652068626135588,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.27,
+      "inward_reseat_from_first_contact_mm": 0.0510618663392961,
+      "pull_to_load_shoulder_mm": 0.006645045056939126,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.285,
+      "inward_reseat_from_first_contact_mm": 0.0510618663392961,
+      "pull_to_load_shoulder_mm": 0.006645045056939126,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.295,
+      "inward_reseat_from_first_contact_mm": 0.0510618663392961,
+      "pull_to_load_shoulder_mm": 0.006645045056939126,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.299,
+      "inward_reseat_from_first_contact_mm": 0.0510618663392961,
+      "pull_to_load_shoulder_mm": 0.006645045056939126,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.3,
+      "inward_reseat_from_first_contact_mm": null,
+      "pull_to_load_shoulder_mm": null,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.4,
+      "inward_reseat_from_first_contact_mm": null,
+      "pull_to_load_shoulder_mm": null,
+      "seated_overlap_mm3": 0.0
+    },
+    {
+      "dog_radial_stroke_mm": 1.9,
+      "inward_reseat_from_first_contact_mm": null,
+      "pull_to_load_shoulder_mm": null,
+      "seated_overlap_mm3": 0.0
+    }
+  ],
+  "max_facet_lever_mm": 1.8517870139523835,
+  "nominal_shoulder_pull_before_contact_mm": 0.057706911396235225,
+  "nominal_wall_limit_mm": 0.07193926982581617,
+  "residual_support_mm_at_1deg": 1.230770246082796,
+  "tilt_trials": [
+    {
+      "deg": -1.0,
+      "first_radial_wall_mm": 0.01992609333246947,
+      "guide_overlap": 0.0,
+      "parked_cam_overlap": 0.0,
+      "toe_tip_z": 5.464452277080537
+    },
+    {
+      "deg": 0.0,
+      "first_radial_wall_mm": 0.05500044394284487,
+      "guide_overlap": 0.0,
+      "parked_cam_overlap": 0.0,
+      "toe_tip_z": 5.5
+    },
+    {
+      "deg": 1.0,
+      "first_radial_wall_mm": 0.05487532764673233,
+      "guide_overlap": 0.0,
+      "parked_cam_overlap": 0.0,
+      "toe_tip_z": 5.506163528465644
+    }
+  ],
+  "undercut_facets": [
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.04933587194339454,
+      "tilted_elevation_deg": -1.827885225189383,
+      "tilted_radial_sine": -0.03189720417942778
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.050828569217728374,
+      "tilted_elevation_deg": -1.9135179477770976,
+      "tilted_radial_sine": -0.03339098044834726
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05183175958477318,
+      "tilted_elevation_deg": -1.9710723961231453,
+      "tilted_radial_sine": -0.03439491790396404
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.04933587194339453,
+      "tilted_elevation_deg": -1.827885225189383,
+      "tilted_radial_sine": -0.03189720417942778
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.050828569217728374,
+      "tilted_elevation_deg": -1.9135179477770976,
+      "tilted_radial_sine": -0.03339098044834726
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.051831759584773165,
+      "tilted_elevation_deg": -1.9710723961231447,
+      "tilted_radial_sine": -0.034394917903964026
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05233578177289465,
+      "tilted_elevation_deg": -1.9999899898840605,
+      "tilted_radial_sine": -0.03489932209944708
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05233578177289468,
+      "tilted_elevation_deg": -1.999989989884062,
+      "tilted_radial_sine": -0.03489932209944711
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.051831759584773165,
+      "tilted_elevation_deg": -1.9710723961231447,
+      "tilted_radial_sine": -0.034394917903964026
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.050828569217728374,
+      "tilted_elevation_deg": -1.9135179477770976,
+      "tilted_radial_sine": -0.03339098044834726
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.04933587194339453,
+      "tilted_elevation_deg": -1.827885225189383,
+      "tilted_radial_sine": -0.03189720417942778
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05233578177289468,
+      "tilted_elevation_deg": -1.999989989884062,
+      "tilted_radial_sine": -0.03489932209944711
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05233578177289465,
+      "tilted_elevation_deg": -1.9999899898840605,
+      "tilted_radial_sine": -0.03489932209944708
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05183175958477317,
+      "tilted_elevation_deg": -1.9710723961231447,
+      "tilted_radial_sine": -0.034394917903964026
+    },
+    {
+      "dog_deg": 0,
+      "radial_sine": -0.05082856921772837,
+      "tilted_elevation_deg": -1.9135179477770976,
+      "tilted_radial_sine": -0.03339098044834726
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05155244704452923,
+      "tilted_elevation_deg": -1.955047542234162,
+      "tilted_radial_sine": -0.03411539558478248
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05038477907767958,
+      "tilted_elevation_deg": -1.8880580227660682,
+      "tilted_radial_sine": -0.03294686543768889
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.052055569378609765,
+      "tilted_elevation_deg": -1.9839130874704738,
+      "tilted_radial_sine": -0.03461889677772432
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05239188431489265,
+      "tilted_elevation_deg": -2.003208844793589,
+      "tilted_radial_sine": -0.03495546743789728
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05121793085274198,
+      "tilted_elevation_deg": -1.9358558221580997,
+      "tilted_radial_sine": -0.033780629952069555
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05239188431489268,
+      "tilted_elevation_deg": -2.0032088447935905,
+      "tilted_radial_sine": -0.034955467437897306
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05205556937860974,
+      "tilted_elevation_deg": -1.9839130874704722,
+      "tilted_radial_sine": -0.03461889677772429
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.04988703565419329,
+      "tilted_elevation_deg": -1.8595035150055985,
+      "tilted_radial_sine": -0.03244876175289434
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.04988703565419328,
+      "tilted_elevation_deg": -1.8595035150055979,
+      "tilted_radial_sine": -0.03244876175289432
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05121793085274198,
+      "tilted_elevation_deg": -1.9358558221580997,
+      "tilted_radial_sine": -0.033780629952069555
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05222363676490588,
+      "tilted_elevation_deg": -1.9935557552910297,
+      "tilted_radial_sine": -0.0347870917097068
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05222363676490584,
+      "tilted_elevation_deg": -1.9935557552910272,
+      "tilted_radial_sine": -0.03478709170970676
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.051552447044529236,
+      "tilted_elevation_deg": -1.9550475422341629,
+      "tilted_radial_sine": -0.03411539558478249
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.05038477907767959,
+      "tilted_elevation_deg": -1.8880580227660686,
+      "tilted_radial_sine": -0.0329468654376889
+    },
+    {
+      "dog_deg": 120,
+      "radial_sine": -0.0487318781451899,
+      "tilted_elevation_deg": -1.7932372516790223,
+      "tilted_radial_sine": -0.03129278487669406
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.04988703565419329,
+      "tilted_elevation_deg": -1.8595035150055985,
+      "tilted_radial_sine": -0.03244876175289434
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.04988703565419331,
+      "tilted_elevation_deg": -1.8595035150055994,
+      "tilted_radial_sine": -0.03244876175289435
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.051217930852742,
+      "tilted_elevation_deg": -1.9358558221581004,
+      "tilted_radial_sine": -0.03378062995206957
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.051217930852742,
+      "tilted_elevation_deg": -1.9358558221581004,
+      "tilted_radial_sine": -0.03378062995206957
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05205556937860975,
+      "tilted_elevation_deg": -1.983913087470473,
+      "tilted_radial_sine": -0.034618896777724305
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05205556937860977,
+      "tilted_elevation_deg": -1.983913087470474,
+      "tilted_radial_sine": -0.034618896777724326
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05239188431489265,
+      "tilted_elevation_deg": -2.003208844793589,
+      "tilted_radial_sine": -0.03495546743789728
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.052391884314892674,
+      "tilted_elevation_deg": -2.00320884479359,
+      "tilted_radial_sine": -0.0349554674378973
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05222363676490588,
+      "tilted_elevation_deg": -1.9935557552910297,
+      "tilted_radial_sine": -0.0347870917097068
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.052223636764905865,
+      "tilted_elevation_deg": -1.9935557552910288,
+      "tilted_radial_sine": -0.034787091709706786
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05155244704452922,
+      "tilted_elevation_deg": -1.955047542234162,
+      "tilted_radial_sine": -0.03411539558478248
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05038477907767958,
+      "tilted_elevation_deg": -1.8880580227660682,
+      "tilted_radial_sine": -0.03294686543768889
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.04873187814518988,
+      "tilted_elevation_deg": -1.7932372516790211,
+      "tilted_radial_sine": -0.03129278487669404
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.05155244704452921,
+      "tilted_elevation_deg": -1.9550475422341613,
+      "tilted_radial_sine": -0.034115395584782465
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.050384779077679576,
+      "tilted_elevation_deg": -1.8880580227660677,
+      "tilted_radial_sine": -0.032946865437688884
+    },
+    {
+      "dog_deg": 240,
+      "radial_sine": -0.048731878145189915,
+      "tilted_elevation_deg": -1.7932372516790231,
+      "tilted_radial_sine": -0.031292784876694076
+    }
+  ]
+}

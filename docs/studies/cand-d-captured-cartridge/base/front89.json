@@ -1,0 +1,83 @@
+{
+  "label": "exploratory",
+  "single_cylindrical_pilot_box": {
+    "P_upper": 28.983277446827955,
+    "pilot_N_upper": 39.05772802968678,
+    "ring_shear_upper": 6.66615381277043,
+    "Nguide_upper": 106.51525638773482,
+    "F_upper": 53.48178641600697,
+    "T_upper": 24.17209252375057,
+    "needs_H_M_Q_and_redundant_preload_zero": true,
+    "not_a_witness_at_upper": true
+  },
+  "cheek": {
+    "actual_solid_section_area_mm2": [
+      0.14035858843056181,
+      0.14035858843056181
+    ],
+    "witness_contact_on_cheek_xy": [
+      22.659319436457338,
+      -3.393190471476842
+    ],
+    "witness_Mz_cuts": [
+      -29.446164231470235,
+      -18.58795472274434
+    ],
+    "mitigation_trial": {
+      "radial_cg": 5.45,
+      "radial_thickness": 0.9,
+      "t_width_each": 0.38,
+      "two_arm_area": 0.684,
+      "axial_plus_bending_nom_MPa": [
+        83.66516159728238,
+        88.42066042672441
+      ],
+      "require": "Rebuild at R5.45 and/or triangulate, rerun independent roller/ball/tail/sleeve and service sweeps; values for same one force, no Kt or live rating."
+    },
+    "necessary_peak_for_actual_85_witness_MPa": [
+      3848.6053272285167,
+      2429.440418992884
+    ],
+    "cuts": [
+      -8.4,
+      -5.2
+    ],
+    "wall_x": -3.7184999999999997,
+    "wall_radial_y": 4.977784867598867,
+    "section_minimax_required_M_Nmm": 7.0412165707617165,
+    "optimal_cancel_Fy": 4.400760356726073,
+    "abs_first_moment_both_mm3": 0.007651125986637659,
+    "necessary_peak_abs_axial_stress_any_distribution_MPa": 920.2850120438324,
+    "proof": "For each unsupported cut, |int (y-yc)*sigma_x dA| <= max|sigma_x|*int |y-yc|dA. Two cuts bound even most favorable wall shear. Specific 85 table equilibrium, not proof every equilibrium attains it.",
+    "one_arm_area": 0.07017929458912428,
+    "both_area": 0.14035858917824856,
+    "radial_cg": 4.379313978952815,
+    "tangential_cg": 3.120051281808868,
+    "I_about_radial_bend_axis_one": 0.0002846620373870845,
+    "roller0_wall_normal": 22.659319436457338,
+    "aggregate_pure_axial_mean_MPa": 161.4387802636083,
+    "centered_axial_force_only_moment_Nmm": 13.560943039251395,
+    "extreme_sigma_MPa_axial_only": 3241.6168026907685,
+    "correction_abs_M_from_unmeasured_wall_traction_at_x_minus7": 17.459005625790383,
+    "Euler_one_arm_pinned_3p3_N": 51.59782730980042,
+    "warning": "Screen only: no composite section modulus without common crossbar, no wall traction split/slot edge distribution or end-fixity; full L-bracket bending and notch required."
+  },
+  "head": {
+    "r": 3.2,
+    "axial_sigma": 0.22521046146499643,
+    "bending_MPa": 6.6987872586843755,
+    "beam_shear_MPa": 1.3055678925507037,
+    "pilot_gross_diametral_pressure": 1.5441176470588236,
+    "edge_patch_0p02_by_0p10": 15750.0,
+    "hoop_section": 0.48,
+    "one_web_mean_shear_if_full_at_0p28by0p58": 193.9655172413793,
+    "head_contact_patch_and_pilot_ring_bending_unknown": true
+  },
+  "rods": {
+    "column_Pcr_N_at_14": 324.3497788575369,
+    "column_Pcr_at_24p8_unbraced": 103.36328800740964,
+    "lateral_1N_simply_supported_center_deflection": 0.00887509350900088,
+    "max_bend_for_1N_center_MPa": 48.90357647816811,
+    "rod_A_PV_and_flex": "At minimum physical support overlap: rear rod end -25.53+8.10=-17.43 < -16.30; front rod end -.885 > -1.58. Presence is not stiffness; other original bush/spines must be relieved or independently bounded."
+  }
+}

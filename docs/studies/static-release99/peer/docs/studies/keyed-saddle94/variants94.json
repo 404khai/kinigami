@@ -1,0 +1,66 @@
+{
+  "label": "exploratory",
+  "rows": [
+    {
+      "centerline_radial_wall_at_farthest_corner_mm": 0.06703526268085547,
+      "max_radius_mm": 10.832964737319145,
+      "travel_checks": [
+        {
+          "part": "slotted sleeve and skirt",
+          "strict_inside_witness": null,
+          "travel_mm": -4.6
+        },
+        {
+          "part": "rail-free cage",
+          "strict_inside_witness": null,
+          "travel_mm": 0.245
+        },
+        {
+          "part": "draw driver",
+          "strict_inside_witness": null,
+          "travel_mm": 1.29
+        }
+      ],
+      "variant": "A"
+    },
+    {
+      "centerline_radial_wall_at_farthest_corner_mm": 0.03350907606323794,
+      "max_radius_mm": 10.866490923936762,
+      "travel_checks": [
+        {
+          "part": "slotted sleeve and skirt",
+          "strict_inside_witness": {
+            "dx": -4.6,
+            "inside_mm": 0.3460941182717825,
+            "stock_vertex_mm": [
+              -9.530000000000001,
+              9.6,
+              0.0
+            ]
+          },
+          "travel_mm": -4.6
+        },
+        {
+          "part": "rail-free cage",
+          "strict_inside_witness": {
+            "dx": 0.0,
+            "inside_mm": 0.03249783737004286,
+            "stock_vertex_mm": [
+              -9.48,
+              6.24,
+              0.0
+            ]
+          },
+          "travel_mm": 0.245
+        },
+        {
+          "part": "draw driver",
+          "strict_inside_witness": null,
+          "travel_mm": 1.29
+        }
+      ],
+      "variant": "B"
+    }
+  ],
+  "scope": "Take 93 flat-head controls against frozen Take 92 head at five travel samples. Positive depth proves that material intrudes; missing witnesses do not prove separation. Adapted curved B with a localized width transition is audited separately in the full installed book."
+}

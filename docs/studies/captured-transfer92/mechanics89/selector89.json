@@ -1,0 +1,926 @@
+{
+  "label": "exploratory",
+  "refined_directed": {
+    "primary": {
+      "remote_pin": [
+        -0.7065354092797419,
+        13.481498719186746
+      ],
+      "pressure_band": [
+        [
+          4.453278701436277,
+          20.52669502884802
+        ],
+        [
+          4.403278701436277,
+          20.613297569226464
+        ]
+      ],
+      "lever_max_with_reserve": 8.833411826849371,
+      "lever_l1_with_reserve": 11.69739299071554,
+      "overhang": 2.0,
+      "selector_clock": 30,
+      "pin_clock": 93,
+      "rows": {
+        "0.023": {
+          "gearhead": 12.564151567222838,
+          "allpower_through_two": 13.557201480020408,
+          "sun": 10.728952422568131,
+          "cam": 41.730060049985106,
+          "bearing_sum_upper": 90.90259166846752,
+          "per_spindle_bearing_upper": [
+            73.04457025024195,
+            34.44333706038839
+          ],
+          "full_load_mesh_normals": [
+            12.13596161782376,
+            22.53821443310127
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 12.13596161782376,
+              "Ft": 11.404073578410003,
+              "Lewis_nominal_MPa": [
+                477.33396838513335,
+                389.33902595967214
+              ],
+              "root_t_req_500MPa_K1p5": 0.339803244512764,
+              "pitch_pressure_MPa": 1787.9302351602666,
+              "single_tooth_full_path_edge_max_MPa": 4068.0890101805185,
+              "pitch_at_half_effective_face_MPa": 2528.5151871405665,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 22.53821443310127,
+              "Ft": 21.17899378847572,
+              "Lewis_nominal_MPa": [
+                1128.9997156847728,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.5001768328565104,
+              "pitch_pressure_MPa": 1917.0580047580947,
+              "single_tooth_full_path_edge_max_MPa": 3595.2412182757685,
+              "pitch_at_half_effective_face_MPa": 2711.1294301848034,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 72.56497720109576,
+          "pin_nominal_bending_MPa": 543.679136875903,
+          "max_pin_slope_deg": 0.1705504498257401,
+          "max_pin_deflection": 0.00243165023911591
+        },
+        "0.23": {
+          "gearhead": 17.97458385764345,
+          "allpower_through_two": 19.910914679144913,
+          "sun": 15.462118863905076,
+          "cam": 41.730060049985106,
+          "bearing_sum_upper": 119.8226037278896,
+          "per_spindle_bearing_upper": [
+            95.13524852816491,
+            41.27267084188751
+          ],
+          "full_load_mesh_normals": [
+            17.489841847734144,
+            32.481134860077695
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 17.489841847734144,
+              "Ft": 16.435075323028354,
+              "Lewis_nominal_MPa": [
+                687.9138117366901,
+                561.0991698576755
+              ],
+              "root_t_req_500MPa_K1p5": 0.40792785838388396,
+              "pitch_pressure_MPa": 2146.379010637508,
+              "single_tooth_full_path_edge_max_MPa": 4883.669783722792,
+              "pitch_at_half_effective_face_MPa": 3035.43830683651,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 32.481134860077695,
+              "Ft": 30.52228274276694,
+              "Lewis_nominal_MPa": [
+                1627.067314094256,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.600453549326619,
+              "pitch_pressure_MPa": 2301.3946420669804,
+              "single_tooth_full_path_edge_max_MPa": 4316.02427059701,
+              "pitch_at_half_effective_face_MPa": 3254.6635151838987,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 104.57761938432901,
+          "pin_nominal_bending_MPa": 783.5277021564355,
+          "max_pin_slope_deg": 0.24579019680906097,
+          "max_pin_deflection": 0.0035043929315564677
+        }
+      }
+    },
+    "pilot": {
+      "remote_pin": [
+        3.890086697662548,
+        12.93388284641039
+      ],
+      "pressure_band": [
+        [
+          5.588278701436277,
+          18.560817362257346
+        ],
+        [
+          5.638278701436277,
+          18.474214821878903
+        ]
+      ],
+      "lever_max_with_reserve": 5.937605645780503,
+      "lever_l1_with_reserve": 8.392969721705603,
+      "overhang": 2.0,
+      "selector_clock": 30,
+      "pin_clock": 75,
+      "rows": {
+        "0.023": {
+          "gearhead": 11.382605766691894,
+          "allpower_through_two": 12.279983838860927,
+          "sun": 9.695309890551359,
+          "cam": 37.69417799372857,
+          "bearing_sum_upper": 83.04628264853221,
+          "per_spindle_bearing_upper": [
+            66.8241817998483,
+            31.79934124822012
+          ],
+          "full_load_mesh_normals": [
+            10.966765819292753,
+            20.366850807257972
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 10.966765819292753,
+              "Ft": 10.305388914276527,
+              "Lewis_nominal_MPa": [
+                431.3469351439958,
+                351.8295505928711
+              ],
+              "root_t_req_500MPa_K1p5": 0.3230202203532309,
+              "pitch_pressure_MPa": 1699.623614147037,
+              "single_tooth_full_path_edge_max_MPa": 3867.1643949994937,
+              "pitch_at_half_effective_face_MPa": 2403.630766056316,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 20.366850807257972,
+              "Ft": 19.138579412227838,
+              "Lewis_nominal_MPa": [
+                1020.2302777374199,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.47547289019137706,
+              "pitch_pressure_MPa": 1822.3737092764109,
+              "single_tooth_full_path_edge_max_MPa": 3417.67075301376,
+              "pitch_at_half_effective_face_MPa": 2577.225615370864,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 65.57396411652789,
+          "pin_nominal_bending_MPa": 491.3003157653713,
+          "max_pin_slope_deg": 0.15411937698179135,
+          "max_pin_deflection": 0.0021973815974867463
+        },
+        "0.23": {
+          "gearhead": 16.32543831958241,
+          "allpower_through_two": 18.08109776798627,
+          "sun": 14.019409686774935,
+          "cam": 37.69417799372857,
+          "bearing_sum_upper": 109.46686595208652,
+          "per_spindle_bearing_upper": [
+            87.00566044082035,
+            38.038445910802366
+          ],
+          "full_load_mesh_normals": [
+            15.857933856185557,
+            29.450448590058894
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 15.857933856185557,
+              "Ft": 14.901583425568594,
+              "Lewis_nominal_MPa": [
+                623.7272938342888,
+                508.74522478980487
+              ],
+              "root_t_req_500MPa_K1p5": 0.388430858949031,
+              "pitch_pressure_MPa": 2043.7923657263916,
+              "single_tooth_full_path_edge_max_MPa": 4650.253739546552,
+              "pitch_at_half_effective_face_MPa": 2890.358882284856,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 29.450448590058894,
+              "Ft": 27.674369218913103,
+              "Lewis_nominal_MPa": [
+                1475.2520961080568,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.5717547432233606,
+              "pitch_pressure_MPa": 2191.3989918225493,
+              "single_tooth_full_path_edge_max_MPa": 4109.738965401081,
+              "pitch_at_half_effective_face_MPa": 3099.1061748061766,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 94.81989519813104,
+          "pin_nominal_bending_MPa": 710.4198301767676,
+          "max_pin_slope_deg": 0.22285648534905872,
+          "max_pin_deflection": 0.003177411882767037
+        }
+      }
+    }
+  },
+  "narrower_primary_at_0p22": {
+    "remote_pin": [
+      -0.7065354092797419,
+      13.481498719186746
+    ],
+    "pressure_band": [
+      [
+        4.453278701436277,
+        20.52669502884802
+      ],
+      [
+        4.403278701436277,
+        20.613297569226464
+      ]
+    ],
+    "lever_max_with_reserve": 8.833411826849371,
+    "lever_l1_with_reserve": null,
+    "overhang": 4.0,
+    "selector_clock": 30,
+    "pin_clock": 93,
+    "rows": {
+      "0.023": {
+        "gearhead": 12.497694046894331,
+        "allpower_through_two": 13.485362777438466,
+        "sun": 10.670813906436935,
+        "cam": 41.502999587790356,
+        "bearing_sum_upper": 90.46402152313082,
+        "per_spindle_bearing_upper": [
+          72.69770330377983,
+          34.29710425680222
+        ],
+        "full_load_mesh_normals": [
+          12.070198738793625,
+          22.416083372045303
+        ],
+        "teeth": [
+          {
+            "teeth": [
+              16,
+              26
+            ],
+            "module": 0.14,
+            "width": 0.56,
+            "Fn": 12.070198738793625,
+            "Ft": 11.342276686263748,
+            "Lewis_nominal_MPa": [
+              474.74737022271137,
+              387.22925863573033
+            ],
+            "root_t_req_500MPa_K1p5": 0.3388813235461944,
+            "pitch_pressure_MPa": 1783.0793975147299,
+            "single_tooth_full_path_edge_max_MPa": 4057.0518685024435,
+            "pitch_at_half_effective_face_MPa": 2521.6550667533784,
+            "engagement_tangent_range": [
+              0.04810661627862722,
+              0.6927748012707862
+            ]
+          },
+          {
+            "teeth": [
+              14,
+              56
+            ],
+            "module": 0.14,
+            "width": 0.48,
+            "Fn": 22.416083372045303,
+            "Ft": 21.064228131632674,
+            "Lewis_nominal_MPa": [
+              1122.881842699859,
+              null
+            ],
+            "root_t_req_500MPa_K1p5": 0.49881980193744413,
+            "pitch_pressure_MPa": 1911.8568302629808,
+            "single_tooth_full_path_edge_max_MPa": 3585.486961032708,
+            "pitch_at_half_effective_face_MPa": 2703.773858673544,
+            "engagement_tangent_range": [
+              0.11411578559042401,
+              0.637452318541761
+            ]
+          }
+        ],
+        "pin_mean_shear": 72.17175893230267,
+        "pin_nominal_bending_MPa": 540.7330246158685,
+        "max_pin_slope_deg": 0.16962626359694116,
+        "max_pin_deflection": 0.0024184735065623294
+      },
+      "0.23": {
+        "gearhead": 17.882023076314436,
+        "allpower_through_two": 19.808213444428528,
+        "sun": 15.38114463477627,
+        "cam": 41.502999587790356,
+        "bearing_sum_upper": 119.24450561465625,
+        "per_spindle_bearing_upper": [
+          94.68180253037859,
+          41.09348912172888
+        ],
+        "full_load_mesh_normals": [
+          17.398248549708796,
+          32.31103302088776
+        ],
+        "teeth": [
+          {
+            "teeth": [
+              16,
+              26
+            ],
+            "module": 0.14,
+            "width": 0.56,
+            "Fn": 17.398248549708796,
+            "Ft": 16.34900577676049,
+            "Lewis_nominal_MPa": [
+              684.3112465835744,
+              558.1607257062661
+            ],
+            "root_t_req_500MPa_K1p5": 0.40685830886157404,
+            "pitch_pressure_MPa": 2140.751401249372,
+            "single_tooth_full_path_edge_max_MPa": 4870.865248369424,
+            "pitch_at_half_effective_face_MPa": 3027.4796653160697,
+            "engagement_tangent_range": [
+              0.04810661627862722,
+              0.6927748012707862
+            ]
+          },
+          {
+            "teeth": [
+              14,
+              56
+            ],
+            "module": 0.14,
+            "width": 0.48,
+            "Fn": 32.31103302088776,
+            "Ft": 30.36243929969805,
+            "Lewis_nominal_MPa": [
+              1618.546455946734,
+              null
+            ],
+            "root_t_req_500MPa_K1p5": 0.5988792150573296,
+            "pitch_pressure_MPa": 2295.3605958760163,
+            "single_tooth_full_path_edge_max_MPa": 4304.708049843705,
+            "pitch_at_half_effective_face_MPa": 3246.1300852246513,
+            "engagement_tangent_range": [
+              0.11411578559042401,
+              0.637452318541761
+            ]
+          }
+        ],
+        "pin_mean_shear": 104.02995239325834,
+        "pin_nominal_bending_MPa": 779.4244125464138,
+        "max_pin_slope_deg": 0.24450300765411964,
+        "max_pin_deflection": 0.003486040626888855
+      }
+    }
+  },
+  "rejected_111": {
+    "remote_pin": [
+      -4.837967318861554,
+      12.603335757712223
+    ],
+    "pressure_band": [
+      [
+        4.453278701436277,
+        20.52669502884802
+      ],
+      [
+        4.403278701436277,
+        20.613297569226464
+      ]
+    ],
+    "lever_max_with_reserve": 12.289477348995215,
+    "lever_l1_with_reserve": null,
+    "overhang": 4.0,
+    "selector_clock": 30,
+    "pin_clock": 111,
+    "rows": {
+      "0.023": {
+        "gearhead": 14.459755370493932,
+        "allpower_through_two": 15.606295655717108,
+        "sun": 12.38726876886066,
+        "cam": 48.20510121329245,
+        "bearing_sum_upper": 103.5007002908738,
+        "per_spindle_bearing_upper": [
+          83.01867457034444,
+          38.68064802922571
+        ],
+        "full_load_mesh_normals": [
+          14.011751791567356,
+          26.02182475576795
+        ],
+        "teeth": [
+          {
+            "teeth": [
+              16,
+              26
+            ],
+            "module": 0.14,
+            "width": 0.56,
+            "Fn": 14.011751791567356,
+            "Ft": 13.166739762819576,
+            "Lewis_nominal_MPa": [
+              551.1129070211827,
+              449.51706064276283
+            ],
+            "root_t_req_500MPa_K1p5": 0.3651208568385929,
+            "pitch_pressure_MPa": 1921.1429848628827,
+            "single_tooth_full_path_edge_max_MPa": 4371.188824940664,
+            "pitch_at_half_effective_face_MPa": 2716.9064644510186,
+            "engagement_tangent_range": [
+              0.04810661627862722,
+              0.6927748012707862
+            ]
+          },
+          {
+            "teeth": [
+              14,
+              56
+            ],
+            "module": 0.14,
+            "width": 0.48,
+            "Fn": 26.02182475576795,
+            "Ft": 24.452516702379214,
+            "Lewis_nominal_MPa": [
+              1303.5031163654821,
+              null
+            ],
+            "root_t_req_500MPa_K1p5": 0.5374433491511961,
+            "pitch_pressure_MPa": 2059.891636144358,
+            "single_tooth_full_path_edge_max_MPa": 3863.1107129083525,
+            "pitch_at_half_effective_face_MPa": 2913.126688854256,
+            "engagement_tangent_range": [
+              0.11411578559042401,
+              0.637452318541761
+            ]
+          }
+        ],
+        "pin_mean_shear": 83.78095459771447,
+        "pin_nominal_bending_MPa": 627.7126906013386,
+        "max_pin_slope_deg": 0.19691151357867911,
+        "max_pin_deflection": 0.0028074973098429533
+      },
+      "0.23": {
+        "gearhead": 20.620014617856377,
+        "allpower_through_two": 22.84616437701465,
+        "sun": 17.776400500751308,
+        "cam": 48.20510121329245,
+        "bearing_sum_upper": 136.42871087485588,
+        "per_spindle_bearing_upper": [
+          108.1708801312617,
+          46.45645305229054
+        ],
+        "full_load_mesh_normals": [
+          20.107621479091424,
+          37.34272560402693
+        ],
+        "teeth": [
+          {
+            "teeth": [
+              16,
+              26
+            ],
+            "module": 0.14,
+            "width": 0.56,
+            "Fn": 20.107621479091424,
+            "Ft": 18.894983525458446,
+            "Lewis_nominal_MPa": [
+              790.8768219326316,
+              645.0812887820496
+            ],
+            "root_t_req_500MPa_K1p5": 0.4373919388777836,
+            "pitch_pressure_MPa": 2301.40907941091,
+            "single_tooth_full_path_edge_max_MPa": 5236.410683016368,
+            "pitch_at_half_effective_face_MPa": 3254.6839326714885,
+            "engagement_tangent_range": [
+              0.04810661627862722,
+              0.6927748012707862
+            ]
+          },
+          {
+            "teeth": [
+              14,
+              56
+            ],
+            "module": 0.14,
+            "width": 0.48,
+            "Fn": 37.34272560402693,
+            "Ft": 35.09068369013711,
+            "Lewis_nominal_MPa": [
+              1870.5974563771006,
+              null
+            ],
+            "root_t_req_500MPa_K1p5": 0.6438235015046785,
+            "pitch_pressure_MPa": 2467.621281381913,
+            "single_tooth_full_path_edge_max_MPa": 4627.764898036146,
+            "pitch_at_half_effective_face_MPa": 3489.7434829307767,
+            "engagement_tangent_range": [
+              0.11411578559042401,
+              0.637452318541761
+            ]
+          }
+        ],
+        "pin_mean_shear": 120.23020013968886,
+        "pin_nominal_bending_MPa": 900.8016533542856,
+        "max_pin_slope_deg": 0.28257866959204464,
+        "max_pin_deflection": 0.0040289104495744715
+      }
+    }
+  },
+  "trial": {
+    "primary": {
+      "remote_pin": [
+        -0.7065354092797419,
+        13.481498719186746
+      ],
+      "pressure_band": [
+        [
+          4.453278701436277,
+          20.52669502884802
+        ],
+        [
+          4.403278701436277,
+          20.613297569226464
+        ]
+      ],
+      "lever_max_with_reserve": 8.833411826849371,
+      "lever_l1_with_reserve": null,
+      "overhang": 4.0,
+      "selector_clock": 30,
+      "pin_clock": 93,
+      "rows": {
+        "0.023": {
+          "gearhead": 12.905302426413705,
+          "allpower_through_two": 13.925975924023756,
+          "sun": 11.02739877795722,
+          "cam": 42.8953700935012,
+          "bearing_sum_upper": 93.16985791431173,
+          "per_spindle_bearing_upper": [
+            74.83959661118425,
+            35.20591704200709
+          ],
+          "full_load_mesh_normals": [
+            12.473546628114486,
+            23.16515802364119
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 12.473546628114486,
+              "Ft": 11.721299721468132,
+              "Lewis_nominal_MPa": [
+                490.6119267129468,
+                400.16923647155625
+              ],
+              "root_t_req_500MPa_K1p5": 0.34449696614029107,
+              "pitch_pressure_MPa": 1812.6270176330604,
+              "single_tooth_full_path_edge_max_MPa": 4124.281756065475,
+              "pitch_at_half_effective_face_MPa": 2563.4417118605693,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 23.16515802364119,
+              "Ft": 21.768128054155106,
+              "Lewis_nominal_MPa": [
+                1160.4050045807028,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.507085804021082,
+              "pitch_pressure_MPa": 1943.5384364886957,
+              "single_tooth_full_path_edge_max_MPa": 3644.9024905999763,
+              "pitch_at_half_effective_face_MPa": 2748.5784158757137,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 74.5835109890735,
+          "pin_nominal_bending_MPa": 558.8026131027517,
+          "max_pin_slope_deg": 0.17529463715696492,
+          "max_pin_deflection": 0.00249929124663111
+        },
+        "0.23": {
+          "gearhead": 18.45068015988873,
+          "allpower_through_two": 20.439169490550327,
+          "sun": 15.87861849270956,
+          "cam": 42.8953700935012,
+          "bearing_sum_upper": 122.81118458059203,
+          "per_spindle_bearing_upper": [
+            97.48125422080771,
+            42.205586098663915
+          ],
+          "full_load_mesh_normals": [
+            17.96096179588274,
+            33.35607190663938
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 17.96096179588274,
+              "Ft": 16.877783261808627,
+              "Lewis_nominal_MPa": [
+                706.443991834235,
+                576.2133723822577
+              ],
+              "root_t_req_500MPa_K1p5": 0.41338548054547386,
+              "pitch_pressure_MPa": 2175.095180457425,
+              "single_tooth_full_path_edge_max_MPa": 4949.007867145499,
+              "pitch_at_half_effective_face_MPa": 3076.0491036552453,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 33.35607190663938,
+              "Ft": 31.344454629073173,
+              "Lewis_nominal_MPa": [
+                1670.8952615007488,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.608486951631608,
+              "pitch_pressure_MPa": 2332.184749050283,
+              "single_tooth_full_path_edge_max_MPa": 4373.767886839576,
+              "pitch_at_half_effective_face_MPa": 3298.2073020666035,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 107.39460326850471,
+          "pin_nominal_bending_MPa": 804.6334121809521,
+          "max_pin_slope_deg": 0.25241099222758095,
+          "max_pin_deflection": 0.0035987899781724764
+        }
+      }
+    },
+    "pilot": {
+      "remote_pin": [
+        3.890086697662548,
+        12.93388284641039
+      ],
+      "pressure_band": [
+        [
+          5.588278701436277,
+          18.560817362257346
+        ],
+        [
+          5.638278701436277,
+          18.474214821878903
+        ]
+      ],
+      "lever_max_with_reserve": 5.937605645780503,
+      "lever_l1_with_reserve": null,
+      "overhang": 4.0,
+      "selector_clock": 30,
+      "pin_clock": 75,
+      "rows": {
+        "0.023": {
+          "gearhead": 11.53495453358065,
+          "allpower_through_two": 12.44466855323406,
+          "sun": 9.828587978532175,
+          "cam": 38.21457614795175,
+          "bearing_sum_upper": 84.05865864410947,
+          "per_spindle_bearing_upper": [
+            67.62567983095849,
+            32.13979618122743
+          ],
+          "full_load_mesh_normals": [
+            11.117522174296234,
+            20.646826895121578
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 11.117522174296234,
+              "Ft": 10.447053548609878,
+              "Lewis_nominal_MPa": [
+                437.2765129936325,
+                356.6660303266304
+              ],
+              "root_t_req_500MPa_K1p5": 0.32523286608163543,
+              "pitch_pressure_MPa": 1711.2658108046508,
+              "single_tooth_full_path_edge_max_MPa": 3893.6539589353893,
+              "pitch_at_half_effective_face_MPa": 2420.095318465328,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 20.646826895121578,
+              "Ft": 19.401670875989776,
+              "Lewis_nominal_MPa": [
+                1034.2550322065365,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.47872981651723895,
+              "pitch_pressure_MPa": 1834.8567278285552,
+              "single_tooth_full_path_edge_max_MPa": 3441.081345033293,
+              "pitch_at_half_effective_face_MPa": 2594.879269506662,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 66.47538683095713,
+          "pin_nominal_bending_MPa": 498.0540521027104,
+          "max_pin_slope_deg": 0.15623800300992333,
+          "max_pin_deflection": 0.0022275882459779593
+        },
+        "0.23": {
+          "gearhead": 16.53804270378618,
+          "allpower_through_two": 18.316993926708516,
+          "sun": 14.205400728262703,
+          "cam": 38.21457614795175,
+          "bearing_sum_upper": 110.80132215971693,
+          "per_spindle_bearing_upper": [
+            88.0531808570365,
+            38.45495867075691
+          ],
+          "full_load_mesh_normals": [
+            16.06831601204326,
+            29.841158308080345
+          ],
+          "teeth": [
+            {
+              "teeth": [
+                16,
+                26
+              ],
+              "module": 0.14,
+              "width": 0.56,
+              "Fn": 16.06831601204326,
+              "Ft": 15.09927798497311,
+              "Lewis_nominal_MPa": [
+                632.0020851112727,
+                515.4945855920536
+              ],
+              "root_t_req_500MPa_K1p5": 0.39099896367874526,
+              "pitch_pressure_MPa": 2057.3048679389526,
+              "single_tooth_full_path_edge_max_MPa": 4680.99882158049,
+              "pitch_at_half_effective_face_MPa": 2909.4684461754564,
+              "engagement_tangent_range": [
+                0.04810661627862722,
+                0.6927748012707862
+              ]
+            },
+            {
+              "teeth": [
+                14,
+                56
+              ],
+              "module": 0.14,
+              "width": 0.48,
+              "Fn": 29.841158308080345,
+              "Ft": 28.041516257807206,
+              "Lewis_nominal_MPa": [
+                1494.8237956262606,
+                null
+              ],
+              "root_t_req_500MPa_K1p5": 0.5755348910321142,
+              "pitch_pressure_MPa": 2205.887393003695,
+              "single_tooth_full_path_edge_max_MPa": 4136.910442207774,
+              "pitch_at_half_effective_face_MPa": 3119.5958682536548,
+              "engagement_tangent_range": [
+                0.11411578559042401,
+                0.637452318541761
+              ]
+            }
+          ],
+          "pin_mean_shear": 96.07784053646421,
+          "pin_nominal_bending_MPa": 719.8447437116638,
+          "max_pin_slope_deg": 0.2258130513342497,
+          "max_pin_deflection": 0.003219565593837264
+        }
+      }
+    }
+  },
+  "scope": "14.12 mm local center, axial overhang <=4 mm, body-to-pinnose axial/collar line unchanged, no added bridge drag. Qualify pad/fork/tube deflection first."
+}

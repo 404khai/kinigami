@@ -1,0 +1,85 @@
+{
+  "broad_separated": 70157,
+  "cage_corridors": 50,
+  "clearance_minima_mm": {
+    "bridge_case": 0.4444669892637833,
+    "cam_vs_sector": 0.5,
+    "crosshead_shaft": 1.9400000000000013,
+    "own_flange_screw": 0.35,
+    "primary_flange": 0.05740838269335123,
+    "yoke_shell": 0.19451577184762187
+  },
+  "covered_diameter_mm": 59.989588015245516,
+  "finite_separated": 2365,
+  "internal_pairs": 73153,
+  "internal_parts": 383,
+  "isolated_station1_assumed_pressure_mesh_envelope": {
+    "aluminum_ratio": 9.059074895564406,
+    "installed_yield_proven": false,
+    "max_7075_vm_MPa": 55.52443332224617,
+    "max_steel_vm_MPa": 369.532362657054,
+    "steel_ratio": 2.7061229300992347
+  },
+  "label": "exploratory",
+  "ledger_mass_guide_broad_branch": {
+    "gearhead_Nmm": [
+      29.213412736526845,
+      28.893437757748906
+    ],
+    "load_model": "Single-ring/pilot table branch, Take 89 guide equations; not measured mass or measured stall.",
+    "rating_Nmm": 23.96,
+    "ring_push_N": 36.58559942957488,
+    "screw_thrust_N": 67.51007432419465
+  },
+  "mass": {
+    "base_g": 134.61851330689493,
+    "by_part_delta_g": {
+      "barrel": -1.7398735539514232,
+      "barrel mortise insert": 4.685089433143542,
+      "cage ground station 1": 0.03917648379380073,
+      "eject crosshead": -0.00153491324815469,
+      "eject crosshead bolt": 0.008880767999999989,
+      "insert draw screw 0": 0.024270308165132363,
+      "insert draw screw 1": 0.024270308165132363,
+      "insert draw screw 2": 0.024270308165132353,
+      "insert draw screw 3": 0.024270308165132343,
+      "slotted sleeve and skirt": -0.008371741180731362
+    },
+    "delta_g": 3.080447709217566,
+    "ideal_continuous_ring_replacement_delta_g": 2.945184302125957,
+    "remaining_projected_support_margin_mm": 3.2665554651652693,
+    "trial_g": 137.6989610161125
+  },
+  "narrow": {
+    "cam/follower working pair; sampled stroke only": 3,
+    "not separated": 26,
+    "phase-dependent index engagement; not independent free motion": 3,
+    "pilot hard-stop datum": 1,
+    "roller track or trunnion working contact": 6,
+    "strict positive": 248,
+    "working M18 thread envelopes": 1,
+    "working gear envelopes": 15
+  },
+  "power_off_positive_capture": false,
+  "registered_AABB_candidates": 201,
+  "registered_pairs": 146689,
+  "rejected_reverse_stroke_mm": -0.9,
+  "scope": "Nominal packaging. No installed strength, loaded retention, dynamic coast, fatigue, or zero-collision acceptance. Includes finite failed release/pre-stroke evidence separately from the nominal operating sweep.",
+  "service": {
+    "four_flange_head_gaps_mm": [
+      0.20000000000000284,
+      0.20000000000000284,
+      0.20000000000000284,
+      0.20000000000000284
+    ],
+    "front_pull_mm": 36,
+    "lid_pulls_mm": [
+      12,
+      12
+    ],
+    "nut_exit_x_gap_mm": 13.719999999999999,
+    "nut_to_skirt_after_12_turns_mm": 3.3800000000000026
+  },
+  "unintended_registered_findings": [],
+  "unresolved_or_contact": 631
+}

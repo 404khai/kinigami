@@ -1,0 +1,76 @@
+{
+  "conditional_gearhead_limit_Nmm": 23.96,
+  "label": "exploratory",
+  "lp_by_key_sign": {
+    "-1": {
+      "cage45_fault": 38.20369923865748,
+      "cage45_service": 36.549194800956705,
+      "cage45_table": 52.53729858879645,
+      "tail45_fault": 26.866411625395394,
+      "tail45_service": 25.240882827042967,
+      "tail45_table": 32.31074545635729
+    },
+    "1": {
+      "cage45_fault": 37.759338713765935,
+      "cage45_service": 36.1264207294435,
+      "cage45_table": 53.25662229741386,
+      "tail45_fault": 26.546302526083554,
+      "tail45_service": 24.94213999810142,
+      "tail45_table": 32.793685866827715
+    }
+  },
+  "mass_g": 137.7,
+  "primary_pilot_dormant_conditional_N": 15.174079835876995,
+  "scope": "No full mass scaling of preload, 20 N cap, parasitics or fixed 52.2 Nmm. Flat aligned keyed LP only; no skew pinch, end-stop windup, loaded pin extraction, hyperstatic preload, remote draw lock or material/duty qualification. New postgears are sensitivities, not CAD installations.",
+  "selector": {
+    "pilot": {
+      "all_power_two_meshes_Nmm": 19.55881472150638,
+      "gearhead_Nmm": 17.657249336058225,
+      "hypothetical_15to1_one_extra_mesh_Nmm": 11.642151619944274,
+      "one_planet_mesh_normal_N": [
+        17.175824236906394,
+        31.89795929711188
+      ],
+      "one_planet_pin_bending_screen_MPa": 769.46002223168
+    },
+    "primary": {
+      "all_power_two_meshes_Nmm": 21.388631632665017,
+      "gearhead_Nmm": 19.306394874119263,
+      "hypothetical_15to1_one_extra_mesh_Nmm": 12.731328352776796,
+      "one_planet_mesh_normal_N": [
+        18.807732228454977,
+        34.92864556713068
+      ],
+      "one_planet_pin_bending_screen_MPa": 842.5678942113478
+    }
+  },
+  "selector_actual_ratio": 7.5,
+  "sleeve": {
+    "fault": {
+      "flat_upper_axial_N": 38.20369923865748,
+      "gearhead_Nmm": 19.82751044106796,
+      "hypothetical_2x_one_extra_mesh_Nmm": 11.802089548254738,
+      "nut_Nmm": 101.92926567544215
+    },
+    "separate_45N_contingency": {
+      "flat_upper_axial_N": 45.0,
+      "gearhead_Nmm": 23.043309986867815,
+      "hypothetical_2x_one_extra_mesh_Nmm": 13.716255944564175,
+      "nut_Nmm": 118.46104798049004
+    },
+    "service": {
+      "flat_upper_axial_N": 36.549194800956705,
+      "gearhead_Nmm": 19.044650057733342,
+      "hypothetical_2x_one_extra_mesh_Nmm": 11.336101224841274,
+      "nut_Nmm": 97.90473701679554
+    },
+    "table": {
+      "flat_upper_axial_N": 53.25662229741386,
+      "gearhead_Nmm": 26.950088566310715,
+      "hypothetical_2x_one_extra_mesh_Nmm": 16.041719384708756,
+      "nut_Nmm": 138.54501530169009
+    }
+  },
+  "sleeve_actual_ratio": 7.285714285714286,
+  "source_cap_N": 45
+}

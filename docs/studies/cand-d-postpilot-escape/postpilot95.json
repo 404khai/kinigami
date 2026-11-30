@@ -1,0 +1,59 @@
+{
+  "label": "exploratory",
+  "pin_tail_x_mm": -6.76,
+  "pin_rear_profile_x_rmax_mm": [
+    [
+      -6.71,
+      4.6
+    ],
+    [
+      -6.251428571428572,
+      4.6
+    ],
+    [
+      -5.792857142857143,
+      4.6
+    ],
+    [
+      -4.417142857142857,
+      4.30248550460191
+    ]
+  ],
+  "taper_lip_outward_assist_mu0p23": [
+    {
+      "taper_half_angle_deg": 20.0,
+      "net_outward_axial_N_per_N_lip_normal_at_mu0p23": 0.12589084054490976
+    },
+    {
+      "taper_half_angle_deg": 30.0,
+      "net_outward_axial_N_per_N_lip_normal_at_mu0p23": 0.30081415712957904
+    },
+    {
+      "taper_half_angle_deg": 35.0,
+      "net_outward_axial_N_per_N_lip_normal_at_mu0p23": 0.3851714661645779
+    },
+    {
+      "taper_half_angle_deg": 45.0,
+      "net_outward_axial_N_per_N_lip_normal_at_mu0p23": 0.5444722215136415
+    }
+  ],
+  "phase_b_free_6d_escape_from_x6p77": {
+    "mu_0.00": {
+      "corners_tested": 64,
+      "escaped_clean": 64,
+      "recontact_corners": 0,
+      "min_gap_clean_mm": 0.17594412020435704,
+      "max_tilt_deg_at_exit": 7.19229422547654,
+      "worst_recontact": null
+    },
+    "mu_0.23": {
+      "corners_tested": 64,
+      "escaped_clean": 64,
+      "recontact_corners": 0,
+      "min_gap_clean_mm": 0.2365426815673995,
+      "max_tilt_deg_at_exit": 7.19229422547654,
+      "worst_recontact": null
+    }
+  },
+  "scope": "Exploratory 6D rigid-body corner sweep after pin clears host plane x=0 (x_guest>=6.77 mm, 0.73 mm before end-of-stroke), plus analytic taper-lip assist check for x in [3.60, 6.76] mm."
+}

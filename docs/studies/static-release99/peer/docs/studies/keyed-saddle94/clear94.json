@@ -1,0 +1,557 @@
+{
+  "label": "exploratory",
+  "pass_count": 50,
+  "rows": [
+    {
+      "bad": [],
+      "budget": 0.006919862174756998,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.08303194059811472
+    },
+    {
+      "bad": [],
+      "budget": 0.006919862174756998,
+      "cells": 2,
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.021781940598114745
+    },
+    {
+      "bad": [],
+      "budget": 0.006919862174756998,
+      "cells": 2,
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "RESET",
+      "remaining": 0.021781940598114745
+    },
+    {
+      "bad": [],
+      "budget": 0.006919862174756998,
+      "cells": 32,
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.01115694059811437
+    },
+    {
+      "bad": [],
+      "budget": 0.006919862174756998,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "phase": "PARK",
+      "remaining": 0.10308012772524122
+    },
+    {
+      "bad": [],
+      "budget": 0.04119861933517329,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "strengthened cage"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.04875318343769843
+    },
+    {
+      "bad": [],
+      "budget": 0.04119861933517329,
+      "cells": 4,
+      "parts": [
+        "slotted sleeve and skirt",
+        "strengthened cage"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.01812818343769841
+    },
+    {
+      "bad": [],
+      "budget": 0.04119861933517329,
+      "cells": 4,
+      "parts": [
+        "slotted sleeve and skirt",
+        "strengthened cage"
+      ],
+      "phase": "RESET",
+      "remaining": 0.01812818343769841
+    },
+    {
+      "bad": [],
+      "budget": 0.04119861933517329,
+      "cells": 64,
+      "parts": [
+        "slotted sleeve and skirt",
+        "strengthened cage"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.01281568343769815
+    },
+    {
+      "bad": [],
+      "budget": 0.04119861933517329,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "strengthened cage"
+      ],
+      "phase": "PARK",
+      "remaining": 0.06880137056482494
+    },
+    {
+      "bad": [],
+      "budget": 0.014654866317109392,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.019345124450147792
+    },
+    {
+      "bad": [],
+      "budget": 0.014654866317109392,
+      "cells": 8,
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.004032624450147784
+    },
+    {
+      "bad": [],
+      "budget": 0.014654866317109392,
+      "cells": 8,
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "RESET",
+      "remaining": 0.004032624450147784
+    },
+    {
+      "bad": [],
+      "budget": 0.014654866317109392,
+      "cells": 193,
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 2.2056869141294858e-05
+    },
+    {
+      "bad": [],
+      "budget": 0.014654866317109392,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "journal endplay hull"
+      ],
+      "phase": "PARK",
+      "remaining": 0.019345126861146304
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.028220680999130325
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.028220680999130325
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "RESET",
+      "remaining": 0.028220680999130325
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 128,
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.010251930999129785
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "fixed bridge & bush"
+      ],
+      "phase": "PARK",
+      "remaining": 0.028220680999130547
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.03826351400102306
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.03826351400102306
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "remaining": 0.03826351400102306
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 15,
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.01451351400101892
+    },
+    {
+      "bad": [],
+      "budget": 0.051736475898977695,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "remaining": 0.4482635140010223
+    },
+    {
+      "bad": [],
+      "budget": 0.0491986193351733,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.17580137056482678
+    },
+    {
+      "bad": [],
+      "budget": 0.0491986193351733,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.17580137056482684
+    },
+    {
+      "bad": [],
+      "budget": 0.0491986193351733,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "remaining": 0.17580137056482684
+    },
+    {
+      "bad": [],
+      "budget": 0.0491986193351733,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.17580137056482678
+    },
+    {
+      "bad": [],
+      "budget": 0.0491986193351733,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "remaining": 0.17580137056482678
+    },
+    {
+      "bad": [],
+      "budget": 0.035068582573404714,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.46493140732659527
+    },
+    {
+      "bad": [],
+      "budget": 0.035068582573404714,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.34243140732659527
+    },
+    {
+      "bad": [],
+      "budget": 0.035068582573404714,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "RESET",
+      "remaining": 0.34243140732659527
+    },
+    {
+      "bad": [],
+      "budget": 0.035068582573404714,
+      "cells": 6,
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.17743140732659474
+    },
+    {
+      "bad": [],
+      "budget": 0.035068582573404714,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "V plate"
+      ],
+      "phase": "PARK",
+      "remaining": 0.46493140732659527
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.20754382695863724
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.20754382695863724
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "remaining": 0.20754382695863724
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 13,
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.06379382695863714
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "slotted sleeve and skirt",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "remaining": 0.42658407233582485
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.42658407233582485
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.3040840723358249
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "remaining": 0.3040840723358249
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.42658407233582485
+    },
+    {
+      "bad": [],
+      "budget": 0.07341591756417512,
+      "cells": 1,
+      "parts": [
+        "strengthened cage",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "remaining": 0.42658407233582485
+    },
+    {
+      "bad": [],
+      "budget": 0.07141591756417512,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "LOCK",
+      "remaining": 0.42858407233582485
+    },
+    {
+      "bad": [],
+      "budget": 0.07141591756417512,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "DRAW",
+      "remaining": 0.3060840723358249
+    },
+    {
+      "bad": [],
+      "budget": 0.07141591756417512,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "RESET",
+      "remaining": 0.3060840723358249
+    },
+    {
+      "bad": [],
+      "budget": 0.07141591756417512,
+      "cells": 6,
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "UNLOCK",
+      "remaining": 0.14108407233582435
+    },
+    {
+      "bad": [],
+      "budget": 0.07141591756417512,
+      "cells": 1,
+      "parts": [
+        "journal endplay hull",
+        "guest tri-flat pin"
+      ],
+      "phase": "PARK",
+      "remaining": 0.42858407233582485
+    }
+  ],
+  "scope": "Rigid interval separation conditional on Take 85 relative translation, rotation, surface envelopes. Free curve is not loaded pose."
+}

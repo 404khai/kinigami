@@ -1,0 +1,59 @@
+{
+  "label": "exploratory",
+  "actual_mass_g": 137.56908335361555,
+  "W_actual_N": 1.349091851269734,
+  "curved_top_mortise_uniform_0p35mm_wall": {
+    "variant_A_hx0p60": {
+      "r_max_mm": 10.55,
+      "steel_wall_mm": 0.34999999999999964,
+      "div3_MPa": 299.2217386482901,
+      "sf_17_4PH": 3.3420031730228517
+    },
+    "variant_B_hx1p10": {
+      "r_max_mm": 10.55,
+      "steel_wall_mm": 0.34999999999999964,
+      "div3_MPa": 97.48309715421793,
+      "sf_17_4PH": 10.258188641852477
+    }
+  },
+  "ejector_drive_at_137p57g": {
+    "ring_push_N": 36.57100953524811,
+    "screw_thrust_N": 67.48315212349986,
+    "baseline_7p56to1_M3x0p35_Nmm": [
+      29.201882417411408,
+      28.88203504078298
+    ],
+    "M3x0p25_at_7p56to1_Nmm": [
+      28.922191315152958,
+      28.60540738710791
+    ],
+    "M3x0p35_at_10to1_Nmm": [
+      22.063774279299363,
+      21.82211039541399
+    ],
+    "M3x0p25_at_10to1_Nmm": [
+      21.852450870076968,
+      21.61310160540325
+    ],
+    "motor_rating_0615_Nmm": 23.96,
+    "passes_with_10to1_M3x0p35": true,
+    "passes_with_10to1_M3x0p25": true
+  },
+  "postpilot_6d_escape_at_137p57g": {
+    "mu_0.00": {
+      "corners": 64,
+      "escaped_clean": 64,
+      "recontact": 0,
+      "min_gap_mm": 0.18268412721935906,
+      "max_tilt_deg": 11.683486872296056
+    },
+    "mu_0.23": {
+      "corners": 64,
+      "escaped_clean": 64,
+      "recontact": 0,
+      "min_gap_mm": 0.22243498353344457,
+      "max_tilt_deg": 11.683486872296056
+    }
+  },
+  "scope": "Exploratory actual-mass (137.57 g) closure of curved-top mortise (0.35 mm wall), 10:1 ejector ratio, and 128-corner 6D post-pilot escape."
+}

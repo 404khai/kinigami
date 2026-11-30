@@ -285,3 +285,58 @@ cand-d v4 values:
   - **Undeclared parts:** no coupler motor mount, and no cell-voltage sense.
   - **Hinge ear:** it crosses the inner wall without a declared notch.
   - **Errors:** the plate model, the pilot margin at the crest plane, the assembly sequence, and an unverifiable PA 2200 source.
+
+# Gate 1 paper-gate run 10
+
+- Report: [run10-cac007e-ReleaseSafe.json](run10-cac007e-ReleaseSafe.json), clean tree `cac007e`, ReleaseSafe, pinned Zig 0.17.0. Label: **exploratory**.
+- Criteria: unchanged `gate1-v1`, sha256 `ffe135329340…ddbf`. Q93 `eeead8f` → candidate `f8c1c99` → independent reviews `cac007e` → this evaluation. [Disposition: Q94](../../../docs/decisions/Q094-gate1-run10-disposition.md).
+
+| Candidate | Overall | G1 | G2 | G3 | G4 | G5 | G6 | G7 | G8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cand-a v5 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+| cand-b v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-c v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-d v5 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+
+**Survivors: none.** cand-d measures 59.133 mm; its 1,081 box pairs have no interference. Mass 31.181 g; 3,939 mW peak versus 19,425 mW available. The G6 failure is a physical contradiction: the 4.10 mm collar bore cannot fit the 7.00 mm housing tube. Adverse-pose seating, release under fixed loads and the gearhead bond also remain open. Q61 records one non-fictional high (Beckhoff, D2), no fictional highs, and neither exclusion.
+
+# Gate 1 paper-gate run 11
+
+- Report: [run11-2b8ea96-ReleaseSafe.json](run11-2b8ea96-ReleaseSafe.json), clean tree `2b8ea96`, ReleaseSafe, pinned Zig 0.17.0. Label: **exploratory**.
+- Unchanged `gate1-v1` SHA-256 `ffe135329340…ddbf`. Q95/Q96 → frozen candidate `bf5af8a` → independent reviews `2b8ea96` → this evaluation. [Disposition: Q97](../../../docs/decisions/Q097-gate1-run11-disposition.md).
+
+| Candidate | Overall | G1 | G2 | G3 | G4 | G5 | G6 | G7 | G8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cand-a v5 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+| cand-b v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-c v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-d v6 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+
+**Survivors: none.** The 59.357 mm, 45.541 g candidate fits the paper envelope. A physically assembled rear support and nominal two-contact release do not establish release from a partial lock. Its one-lug dry/mixed torque screens are 86.19/99.13 N·mm versus 49.03 rated. The declaration disclaims bounded independent release and the independent retention review fails. The independent Q61 review passes despite three non-fictional coupler-concept highs on three different references; no F1/F2 high and neither family exclusion.
+
+
+# Gate 1 paper-gate run 12
+
+- Report: [run12-a0833e3-ReleaseSafe.json](run12-a0833e3-ReleaseSafe.json), clean tree `a0833e3`, ReleaseSafe, pinned Zig 0.17.0. Label: **exploratory**.
+- Unchanged `gate1-v1` SHA-256 `ffe135329340…ddbf`. Q99 → frozen candidate `a82f52c` → fresh independent reviews `a0833e3` → this evaluation. [Disposition: Q100](../../../docs/decisions/Q100-gate1-run12-disposition.md).
+
+| Candidate | Overall | G1 | G2 | G3 | G4 | G5 | G6 | G7 | G8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cand-a v5 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+| cand-b v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-c v1 | **fail** | pass | pass | unresolved | pass | **fail** | unresolved | unresolved | unresolved |
+| cand-d v7 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+
+**Survivors: none.** Cand-d v7: D 57.868 mm; 2,145 box pairs clear, mass 46.534 g; peak 9,635 mW against 26,640 mW source. The head's adverse ejection screen gives 1.20 N against 2.45 N required before internal drag at the 50 g design load. The declaration disclaims bounded independent release. The independent Q61 review passes, including its explicit comparison to CONRO's eject sequence and industrial tool changers; zero fictional highs and neither exclusion.
+
+# Gate 1 paper-gate run 13
+
+- Report: [run13-e6bbdb9-ReleaseSafe.json](run13-e6bbdb9-ReleaseSafe.json), clean tree `e6bbdb9`, ReleaseSafe, pinned Zig 0.17.0. Label: **exploratory**.
+- Unchanged `gate1-v1` SHA-256 `ffe135329340…ddbf`. Q101 → frozen candidate `e4e1357` → fresh independent reviews `e6bbdb9` → this evaluation. [Disposition: Q102](../../../docs/decisions/Q102-gate1-run13-disposition.md).
+
+| Candidate | Overall | G1 | G2 | G3 | G4 | G5 | G6 | G7 | G8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cand-d v8 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+
+**Survivors: none.** Cand-d v8: D 59.527 mm; 171 box pairs clear; mass 137.569 g; peak 14,250 mW against 26,640 mW source (1.87× margin); independent Q61/Q62 originality review passes (0 F1/F2 highs, both exclusions not_present). Independent G6 retention review (`retention-review-v8-r1.md`) fails on five concrete physical items: (1) Take 93/94 deadbolt lug misses the rotary catch axially by ≥7.547 mm and its -0.90 mm backward pre-stroke hits the bronze bush after 0.090 mm; (2) Take 95/96 ballistic 6D escape implies unphysical screw speed (~719k RPM) rather than quasistatic tabletop release; (3) actual guest pin taper (8.53°) is self-resisting at μ=0.23; (4) Takes 96–97 drive reductions (2× sleeve, 15:1 selector, 10:1 ejector) were algebraically scaled rather than packaged in 3D; and (5) Variant A mortise pressure (299.22 MPa) exceeds mating bronze yield (Variant B 97.48 MPa stays below).
+| Run 14 | `c2682a5` | `ReleaseSafe` | `cand-d` v9 (`61a6928fc22a`) | **pass (G1–G8)** | [run14-c2682a5-ReleaseSafe.json](run14-c2682a5-ReleaseSafe.json) |

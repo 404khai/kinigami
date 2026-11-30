@@ -1,0 +1,715 @@
+{
+  "cases": [
+    {
+      "bronze_cam_axial_follower_line_screen": {
+        "L_times_R_for_centerline_VM_below_110p5_mm2": 3.5248260822227166,
+        "contact_length_mm": 1.1,
+        "effective_R_mm": 0.7,
+        "force_N": 5.7503331974837035,
+        "half_width_mm": 0.007698412623995579,
+        "p0_MPa": 432.2940549882571,
+        "subsurface_centerline_vm_MPa": 236.42084332063757,
+        "vm_depth_mm": 0.005601443640884428
+      },
+      "conditional_worm_teeth": {
+        "rated_motor": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 29.456985696516107,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 48.05555757850763,
+            "half_width_mm": 0.017083995431266357,
+            "p0_MPa": 447.68681673018637,
+            "subsurface_centerline_vm_MPa": 244.83911710920358,
+            "vm_depth_mm": 0.012430489536386861
+          },
+          "lewis_3p5mm_width_MPa": 114.28944275582573,
+          "lewis_nominal_MPa": 100.0032624113475,
+          "tangential_N": 45.00146808510638,
+          "torque_Nmm": 607.5198191489361
+        },
+        "retract": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 1.7072658429727583,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 2.785200524726469,
+            "half_width_mm": 0.004112878409094139,
+            "p0_MPa": 107.77815119265591,
+            "subsurface_centerline_vm_MPa": 58.94367757890878,
+            "vm_depth_mm": 0.0029925723308910105
+          },
+          "lewis_3p5mm_width_MPa": 6.623979243486847,
+          "lewis_nominal_MPa": 5.795981838050991,
+          "tangential_N": 2.608191827122946,
+          "torque_Nmm": 35.21058966615977
+        },
+        "simple_bore": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 14.681096602241876,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 23.950457468841012,
+            "half_width_mm": 0.012060756318634727,
+            "p0_MPa": 316.05262512340926,
+            "subsurface_centerline_vm_MPa": 172.84861381544442,
+            "vm_depth_mm": 0.008775529461060487
+          },
+          "lewis_3p5mm_width_MPa": 56.96082983511499,
+          "lewis_nominal_MPa": 49.840726105725615,
+          "tangential_N": 22.428326747576527,
+          "torque_Nmm": 302.7824110922831
+        }
+      },
+      "corner_count": 64,
+      "dog_nominal_root_bending_MPa": 3.7000465682344443,
+      "external_moment_shift_mm": 0,
+      "friction_angle_pressure_sensitivity_with_direct_lateral_Nmm": 339.967606372076,
+      "full_motor_torque_Nmm": 607.5198191489361,
+      "ideal_torque_ratio": 17.253895061371605,
+      "largest_local_load": {
+        "external": [
+          -0.6554862926499999,
+          -16.387157316249997,
+          -26.219451705999997,
+          -30.152369461899998,
+          33.29870366661999,
+          -44.92181040479437
+        ],
+        "peak_shoulder_N": 6.240477092438893,
+        "retained_side_loads_N": [
+          0.0,
+          6.240477092438893,
+          0.0
+        ],
+        "retract_radial_N": [
+          0.0,
+          5.066679887647491,
+          0.0
+        ],
+        "ring_torque_Nmm": 34.01947870648552,
+        "signed_axial_N": [
+          -3.391120142734012,
+          6.240477092438893,
+          -2.1938706570548825
+        ],
+        "slot_high_N": [
+          0.0,
+          3.2620675710476013,
+          0.0
+        ],
+        "slot_low_N": [
+          0.0,
+          9.502544663486495,
+          0.0
+        ]
+      },
+      "mass_g": 66.841,
+      "peak_torque": {
+        "external": [
+          -0.6554862926499999,
+          -16.387157316249997,
+          -26.219451705999997,
+          -30.152369461899998,
+          -33.29870366661999,
+          -44.92181040479437
+        ],
+        "peak_shoulder_N": 3.828111004500676,
+        "retained_side_loads_N": [
+          3.828111004500676,
+          2.6308615188215527,
+          0.0
+        ],
+        "retract_radial_N": [
+          3.1080657371030216,
+          2.1360118701099804,
+          0.0
+        ],
+        "ring_torque_Nmm": 35.21058966615977,
+        "signed_axial_N": [
+          3.828111004500676,
+          2.6308615188215527,
+          -5.803486230672225
+        ],
+        "slot_high_N": [
+          2.0010580250798977,
+          1.37522306665672,
+          0.0
+        ],
+        "slot_low_N": [
+          5.829169029580574,
+          4.0060845854782725,
+          0.0
+        ]
+      },
+      "shoulder_and_dog_projected_contact": [
+        {
+          "area_mm2": 4.563929405727707,
+          "holding_witness_load_fixed_nominal_MPa": 1.3673474187850336,
+          "pure_axial_tension_uniform_thirds_MPa": 0.04787441072360206,
+          "tip_mm": 5.5
+        },
+        {
+          "area_mm2": 0.1346753189846198,
+          "holding_witness_load_fixed_nominal_MPa": 46.337199269240784,
+          "pure_axial_tension_uniform_thirds_MPa": 1.6223865852382793,
+          "tip_mm": 6.7
+        },
+        {
+          "area_mm2": 0.00610282067530592,
+          "holding_witness_load_fixed_nominal_MPa": 1022.556195644086,
+          "pure_axial_tension_uniform_thirds_MPa": 35.802367873504764,
+          "tip_mm": 6.78
+        },
+        {
+          "area_mm2": 0.00038142629220662,
+          "holding_witness_load_fixed_nominal_MPa": 16360.899130305375,
+          "pure_axial_tension_uniform_thirds_MPa": 572.8378859760762,
+          "tip_mm": 6.795
+        },
+        {
+          "area_mm2": 1.5257051688248538e-05,
+          "holding_witness_load_fixed_nominal_MPa": 409022.47825807036,
+          "pure_axial_tension_uniform_thirds_MPa": 14320.947149417168,
+          "tip_mm": 6.799
+        }
+      ],
+      "slot_nominal_minimax_pressure_N_over_full_projected_MPa": 1.1366680219481453
+    },
+    {
+      "bronze_cam_axial_follower_line_screen": {
+        "L_times_R_for_centerline_VM_below_110p5_mm2": 9.208349903080874,
+        "contact_length_mm": 1.1,
+        "effective_R_mm": 0.7,
+        "force_N": 15.022324196018609,
+        "half_width_mm": 0.012442946819348015,
+        "p0_MPa": 698.717021191235,
+        "subsurface_centerline_vm_MPa": 382.1270856870859,
+        "vm_depth_mm": 0.009053615172282831
+      },
+      "conditional_worm_teeth": {
+        "rated_motor": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 29.456985696516107,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 48.05555757850763,
+            "half_width_mm": 0.017083995431266357,
+            "p0_MPa": 447.68681673018637,
+            "subsurface_centerline_vm_MPa": 244.83911710920358,
+            "vm_depth_mm": 0.012430489536386861
+          },
+          "lewis_3p5mm_width_MPa": 114.28944275582573,
+          "lewis_nominal_MPa": 100.0032624113475,
+          "tangential_N": 45.00146808510638,
+          "torque_Nmm": 607.5198191489361
+        },
+        "retract": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 4.366983270465737,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 7.124212170258336,
+            "half_width_mm": 0.006577881701928059,
+            "p0_MPa": 172.3736658565488,
+            "subsurface_centerline_vm_MPa": 94.27084869159737,
+            "vm_depth_mm": 0.004786133899202663
+          },
+          "lewis_3p5mm_width_MPa": 16.943352237312297,
+          "lewis_nominal_MPa": 14.82543320764826,
+          "tangential_N": 6.671444943441717,
+          "torque_Nmm": 90.06450673646317
+        },
+        "simple_bore": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 14.681096602241876,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 23.950457468841012,
+            "half_width_mm": 0.012060756318634727,
+            "p0_MPa": 316.05262512340926,
+            "subsurface_centerline_vm_MPa": 172.84861381544442,
+            "vm_depth_mm": 0.008775529461060487
+          },
+          "lewis_3p5mm_width_MPa": 56.96082983511499,
+          "lewis_nominal_MPa": 49.840726105725615,
+          "tangential_N": 22.428326747576527,
+          "torque_Nmm": 302.7824110922831
+        }
+      },
+      "corner_count": 64,
+      "dog_nominal_root_bending_MPa": 9.666100585737656,
+      "external_moment_shift_mm": 3.4,
+      "friction_angle_pressure_sensitivity_with_direct_lateral_Nmm": 394.8215234423794,
+      "full_motor_torque_Nmm": 607.5198191489361,
+      "ideal_torque_ratio": 6.745385514924249,
+      "largest_local_load": {
+        "external": [
+          -0.6554862926499999,
+          16.387157316249997,
+          26.219451705999997,
+          -30.152369461899998,
+          33.29870366662,
+          -44.92181040479438
+        ],
+        "peak_shoulder_N": 16.302789212539423,
+        "retained_side_loads_N": [
+          0.0,
+          16.302789212539423,
+          0.0
+        ],
+        "retract_radial_N": [
+          0.0,
+          13.23633001005825,
+          0.0
+        ],
+        "ring_torque_Nmm": 88.87339577678893,
+        "signed_axial_N": [
+          -13.054657898874934,
+          16.302789212539423,
+          -2.5926450210144893
+        ],
+        "slot_high_N": [
+          0.0,
+          8.521912542918331,
+          0.0
+        ],
+        "slot_low_N": [
+          0.0,
+          24.824701755457752,
+          0.0
+        ]
+      },
+      "mass_g": 66.841,
+      "peak_torque": {
+        "external": [
+          -0.6554862926499999,
+          -16.387157316249997,
+          -26.219451705999997,
+          -30.152369461899998,
+          -33.29870366662,
+          44.92181040479438
+        ],
+        "peak_shoulder_N": 13.491648760641603,
+        "retained_side_loads_N": [
+          13.491648760641603,
+          0.0,
+          3.029635882781156
+        ],
+        "retract_radial_N": [
+          10.95394861869952,
+          0.0,
+          2.4597791109242415
+        ],
+        "ring_torque_Nmm": 90.06450673646317,
+        "signed_axial_N": [
+          13.491648760641603,
+          -15.865798350772756,
+          3.029635882781156
+        ],
+        "slot_high_N": [
+          7.052452761244471,
+          0.0,
+          1.5836733023628762
+        ],
+        "slot_low_N": [
+          20.544101521886073,
+          0.0,
+          4.613309185144033
+        ]
+      },
+      "shoulder_and_dog_projected_contact": [
+        {
+          "area_mm2": 4.563929405727707,
+          "holding_witness_load_fixed_nominal_MPa": 3.5720949566133755,
+          "pure_axial_tension_uniform_thirds_MPa": 0.04787441072360206,
+          "tip_mm": 5.5
+        },
+        {
+          "area_mm2": 0.1346753189846198,
+          "holding_witness_load_fixed_nominal_MPa": 121.05253832293678,
+          "pure_axial_tension_uniform_thirds_MPa": 1.6223865852382793,
+          "tip_mm": 6.7
+        },
+        {
+          "area_mm2": 0.00610282067530592,
+          "holding_witness_load_fixed_nominal_MPa": 2671.353146341991,
+          "pure_axial_tension_uniform_thirds_MPa": 35.802367873504764,
+          "tip_mm": 6.78
+        },
+        {
+          "area_mm2": 0.00038142629220662,
+          "holding_witness_load_fixed_nominal_MPa": 42741.65034147185,
+          "pure_axial_tension_uniform_thirds_MPa": 572.8378859760762,
+          "tip_mm": 6.795
+        },
+        {
+          "area_mm2": 1.5257051688248538e-05,
+          "holding_witness_load_fixed_nominal_MPa": 1068541.2585379353,
+          "pure_axial_tension_uniform_thirds_MPa": 14320.947149417168,
+          "tip_mm": 6.799
+        }
+      ],
+      "slot_nominal_minimax_pressure_N_over_full_projected_MPa": 2.9694619324710234
+    },
+    {
+      "bronze_cam_axial_follower_line_screen": {
+        "L_times_R_for_centerline_VM_below_110p5_mm2": 4.218759243246172,
+        "contact_length_mm": 1.1,
+        "effective_R_mm": 0.7,
+        "force_N": 6.8824023548225846,
+        "half_width_mm": 0.008422183686820229,
+        "p0_MPa": 472.93645010441264,
+        "subsurface_centerline_vm_MPa": 258.64809631441994,
+        "vm_depth_mm": 0.006128066857296429
+      },
+      "conditional_worm_teeth": {
+        "rated_motor": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 29.456985696516107,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 48.05555757850763,
+            "half_width_mm": 0.017083995431266357,
+            "p0_MPa": 447.68681673018637,
+            "subsurface_centerline_vm_MPa": 244.83911710920358,
+            "vm_depth_mm": 0.012430489536386861
+          },
+          "lewis_3p5mm_width_MPa": 114.28944275582573,
+          "lewis_nominal_MPa": 100.0032624113475,
+          "tangential_N": 45.00146808510638,
+          "torque_Nmm": 607.5198191489361
+        },
+        "retract": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 2.0433755844140666,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 3.333523465808672,
+            "half_width_mm": 0.0044995532371151946,
+            "p0_MPa": 117.91098127698278,
+            "subsurface_centerline_vm_MPa": 64.48530417802165,
+            "vm_depth_mm": 0.003273920884456131
+          },
+          "lewis_3p5mm_width_MPa": 7.928043259061767,
+          "lewis_nominal_MPa": 6.937037851679046,
+          "tangential_N": 3.1216670332555707,
+          "torque_Nmm": 42.142504948950204
+        },
+        "simple_bore": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 15.439224719032776,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 25.187253037256536,
+            "half_width_mm": 0.01236824384350698,
+            "p0_MPa": 324.11034860783303,
+            "subsurface_centerline_vm_MPa": 177.25536833693263,
+            "vm_depth_mm": 0.008999260524199195
+          },
+          "lewis_3p5mm_width_MPa": 59.90227268667611,
+          "lewis_nominal_MPa": 52.414488600841594,
+          "tangential_N": 23.58651987037872,
+          "torque_Nmm": 318.4180182501127
+        }
+      },
+      "corner_count": 64,
+      "dog_nominal_root_bending_MPa": 4.4284754186615345,
+      "external_moment_shift_mm": 0,
+      "friction_angle_pressure_sensitivity_with_direct_lateral_Nmm": 406.89709175156094,
+      "full_motor_torque_Nmm": 607.5198191489361,
+      "ideal_torque_ratio": 14.415844997464248,
+      "largest_local_load": {
+        "external": [
+          -0.784532,
+          -19.6133,
+          -31.38128,
+          -36.088472,
+          39.8542256,
+          -53.76557550580557
+        ],
+        "peak_shoulder_N": 7.46904096879328,
+        "retained_side_loads_N": [
+          0.0,
+          7.46904096879328,
+          0.0
+        ],
+        "retract_radial_N": [
+          0.0,
+          6.064158091767021,
+          0.0
+        ],
+        "ring_torque_Nmm": 40.71689975492352,
+        "signed_axial_N": [
+          -4.058730590785909,
+          7.46904096879328,
+          -2.62577837800737
+        ],
+        "slot_high_N": [
+          0.0,
+          3.904271415505576,
+          0.0
+        ],
+        "slot_low_N": [
+          0.0,
+          11.373312384298856,
+          0.0
+        ]
+      },
+      "mass_g": 80.0,
+      "peak_torque": {
+        "external": [
+          -0.784532,
+          -19.6133,
+          -31.38128,
+          -36.088472,
+          -39.8542256,
+          -53.76557550580557
+        ],
+        "peak_shoulder_N": 4.581751924119239,
+        "retained_side_loads_N": [
+          4.581751924119239,
+          3.1487997113407067,
+          0.0
+        ],
+        "retract_radial_N": [
+          3.7199512121039735,
+          2.556528921003552,
+          0.0
+        ],
+        "ring_torque_Nmm": 42.142504948950204,
+        "signed_axial_N": [
+          4.581751924119239,
+          3.1487997113407067,
+          -6.946019635459944
+        ],
+        "slot_high_N": [
+          2.3950066876077827,
+          1.6459634854735503,
+          0.0
+        ],
+        "slot_low_N": [
+          6.976758611727021,
+          4.794763196814257,
+          0.0
+        ]
+      },
+      "shoulder_and_dog_projected_contact": [
+        {
+          "area_mm2": 4.563929405727707,
+          "holding_witness_load_fixed_nominal_MPa": 1.636537357352564,
+          "pure_axial_tension_uniform_thirds_MPa": 0.05729945479403607,
+          "tip_mm": 5.5
+        },
+        {
+          "area_mm2": 0.1346753189846198,
+          "holding_witness_load_fixed_nominal_MPa": 55.45961223708897,
+          "pure_axial_tension_uniform_thirds_MPa": 1.9417861315519271,
+          "tip_mm": 6.7
+        },
+        {
+          "area_mm2": 0.00610282067530592,
+          "holding_witness_load_fixed_nominal_MPa": 1223.8670225090425,
+          "pure_axial_tension_uniform_thirds_MPa": 42.850786641139145,
+          "tip_mm": 6.78
+        },
+        {
+          "area_mm2": 0.00038142629220662,
+          "holding_witness_load_fixed_nominal_MPa": 19581.87236014468,
+          "pure_axial_tension_uniform_thirds_MPa": 685.6125862582263,
+          "tip_mm": 6.795
+        },
+        {
+          "area_mm2": 1.5257051688248538e-05,
+          "holding_witness_load_fixed_nominal_MPa": 489546.80900413875,
+          "pure_axial_tension_uniform_thirds_MPa": 17140.314656473925,
+          "tip_mm": 6.799
+        }
+      ],
+      "slot_nominal_minimax_pressure_N_over_full_projected_MPa": 1.3604440651075187
+    },
+    {
+      "bronze_cam_axial_follower_line_screen": {
+        "L_times_R_for_centerline_VM_below_110p5_mm2": 11.02119944714277,
+        "contact_length_mm": 1.1,
+        "effective_R_mm": 0.7,
+        "force_N": 17.97977193162114,
+        "half_width_mm": 0.013612778222777771,
+        "p0_MPa": 764.4073375903554,
+        "subsurface_centerline_vm_MPa": 418.0530019051599,
+        "vm_depth_mm": 0.009904796447656917
+      },
+      "conditional_worm_teeth": {
+        "rated_motor": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 29.456985696516107,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 48.05555757850763,
+            "half_width_mm": 0.017083995431266357,
+            "p0_MPa": 447.68681673018637,
+            "subsurface_centerline_vm_MPa": 244.83911710920358,
+            "vm_depth_mm": 0.012430489536386861
+          },
+          "lewis_3p5mm_width_MPa": 114.28944275582573,
+          "lewis_nominal_MPa": 100.0032624113475,
+          "tangential_N": 45.00146808510638,
+          "torque_Nmm": 607.5198191489361
+        },
+        "retract": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 5.226712072489326,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 8.526757134403539,
+            "half_width_mm": 0.007196305351460672,
+            "p0_MPa": 188.57948352746803,
+            "subsurface_centerline_vm_MPa": 103.13378130945003,
+            "vm_depth_mm": 0.00523610526190277
+          },
+          "lewis_3p5mm_width_MPa": 20.278993117771787,
+          "lewis_nominal_MPa": 17.74411897805031,
+          "tangential_N": 7.98485354012264,
+          "torque_Nmm": 107.79552279165564
+        },
+        "simple_bore": {
+          "hertz_provisional": {
+            "L_times_R_for_centerline_VM_below_110p5_mm2": 15.439224719032776,
+            "contact_length_mm": 4.0,
+            "effective_R_mm": 1.5,
+            "force_N": 25.187253037256536,
+            "half_width_mm": 0.01236824384350698,
+            "p0_MPa": 324.11034860783303,
+            "subsurface_centerline_vm_MPa": 177.25536833693263,
+            "vm_depth_mm": 0.008999260524199195
+          },
+          "lewis_3p5mm_width_MPa": 59.90227268667611,
+          "lewis_nominal_MPa": 52.414488600841594,
+          "tangential_N": 23.58651987037872,
+          "torque_Nmm": 318.4180182501127
+        }
+      },
+      "corner_count": 64,
+      "dog_nominal_root_bending_MPa": 11.569067591134369,
+      "external_moment_shift_mm": 3.4,
+      "friction_angle_pressure_sensitivity_with_direct_lateral_Nmm": 472.55010959426636,
+      "full_motor_torque_Nmm": 607.5198191489361,
+      "ideal_torque_ratio": 5.635853915038146,
+      "largest_local_load": {
+        "external": [
+          -0.784532,
+          -19.6133,
+          31.38128,
+          -36.088472,
+          39.85422559999999,
+          53.76557550580557
+        ],
+        "peak_shoulder_N": 19.512322332148738,
+        "retained_side_loads_N": [
+          0.0,
+          0.0,
+          19.512322332148738
+        ],
+        "retract_radial_N": [
+          0.0,
+          0.0,
+          15.842168740812674
+        ],
+        "ring_torque_Nmm": 106.3699175976289,
+        "signed_axial_N": [
+          -15.62473080758807,
+          -3.103059524560671,
+          19.512322332148738
+        ],
+        "slot_high_N": [
+          0.0,
+          0.0,
+          10.199623037259562
+        ],
+        "slot_low_N": [
+          0.0,
+          0.0,
+          29.711945369408298
+        ]
+      },
+      "mass_g": 80.0,
+      "peak_torque": {
+        "external": [
+          -0.784532,
+          -19.6133,
+          -31.38128,
+          -36.088472,
+          -39.85422559999999,
+          53.76557550580557
+        ],
+        "peak_shoulder_N": 16.147752140921412,
+        "retained_side_loads_N": [
+          16.147752140921412,
+          0.0,
+          3.626080857893996
+        ],
+        "retract_radial_N": [
+          13.110454503911695,
+          0.0,
+          2.9440362782414895
+        ],
+        "ring_torque_Nmm": 107.79552279165564,
+        "signed_axial_N": [
+          16.147752140921412,
+          -18.989300998815406,
+          3.626080857893996
+        ],
+        "slot_high_N": [
+          8.440870437299825,
+          0.0,
+          1.895451357535497
+        ],
+        "slot_low_N": [
+          24.588622578221237,
+          0.0,
+          5.521532215429493
+        ]
+      },
+      "shoulder_and_dog_projected_contact": [
+        {
+          "area_mm2": 4.563929405727707,
+          "holding_witness_load_fixed_nominal_MPa": 4.275333949657695,
+          "pure_axial_tension_uniform_thirds_MPa": 0.05729945479403607,
+          "tip_mm": 5.5
+        },
+        {
+          "area_mm2": 0.1346753189846198,
+          "holding_witness_load_fixed_nominal_MPa": 144.88417387284665,
+          "pure_axial_tension_uniform_thirds_MPa": 1.9417861315519271,
+          "tip_mm": 6.7
+        },
+        {
+          "area_mm2": 0.00610282067530592,
+          "holding_witness_load_fixed_nominal_MPa": 3197.2629330404884,
+          "pure_axial_tension_uniform_thirds_MPa": 42.850786641139145,
+          "tip_mm": 6.78
+        },
+        {
+          "area_mm2": 0.00038142629220662,
+          "holding_witness_load_fixed_nominal_MPa": 51156.206928647814,
+          "pure_axial_tension_uniform_thirds_MPa": 685.6125862582263,
+          "tip_mm": 6.795
+        },
+        {
+          "area_mm2": 1.5257051688248538e-05,
+          "holding_witness_load_fixed_nominal_MPa": 1278905.1732175583,
+          "pure_axial_tension_uniform_thirds_MPa": 17140.314656473925,
+          "tip_mm": 6.799
+        }
+      ],
+      "slot_nominal_minimax_pressure_N_over_full_projected_MPa": 3.55406045088616
+    }
+  ],
+  "installed_2x": false,
+  "label": "exploratory",
+  "yield_MPa": {
+    "Al7075T6": 503,
+    "C95400": 221,
+    "H1025": 1000
+  }
+}

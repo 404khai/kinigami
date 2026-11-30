@@ -1,0 +1,150 @@
+{
+  "ideal_capsule_minus_clearance_at_q_minus0p36_mm": -0.0579188675592614,
+  "label": "exploratory",
+  "negative_primary_q_scan": [
+    [
+      -0.35,
+      0.06741374612994254,
+      0.0
+    ],
+    [
+      -0.355,
+      0.062411051964789875,
+      0.0
+    ],
+    [
+      -0.359,
+      0.058408914556106854,
+      0.0
+    ],
+    [
+      -0.3595,
+      0.057908648500257114,
+      0.0
+    ],
+    [
+      -0.3599,
+      0.05750843583481682,
+      0.0
+    ],
+    [
+      -0.36,
+      0.05740838269335123,
+      0.0
+    ]
+  ],
+  "return_shoulder_to_bell_min_x_gap_at_reset": 0.0,
+  "scope": "q is actual flange shift, not drive phase. The assigned negative seating q is not an achievable nonpenetrating rigid pose if common volume is positive. A tiny error is not an installed pin rating or a proof of jam. Spring end faces meet their designated seat; complete coil here is an axial annular reserve, not a resolved helix.",
+  "selector_followers": [
+    {
+      "cam": "sleeve",
+      "cells": 512,
+      "first_unclosed": [],
+      "lower_mm": 0.0003184044501562122
+    },
+    {
+      "cam": "draw",
+      "cells": 512,
+      "first_unclosed": [],
+      "lower_mm": 0.0003170038400518646
+    },
+    {
+      "cam": "stop",
+      "cells": 512,
+      "first_unclosed": [],
+      "lower_mm": 0.0002756080760431476
+    }
+  ],
+  "spring_coupled_enclosures": [
+    {
+      "envelope_gap_mm": 1.0,
+      "other": "slotted sleeve and skirt",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -5.639999999999999
+      ],
+      "spring": "series spring 60"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "cage return bell",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -10.485
+      ],
+      "spring": "series spring 60"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "draw driver",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -17.205,
+        -11.53
+      ],
+      "spring": "series spring 60"
+    },
+    {
+      "envelope_gap_mm": 1.0,
+      "other": "slotted sleeve and skirt",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -5.639999999999999
+      ],
+      "spring": "series spring 180"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "cage return bell",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -10.485
+      ],
+      "spring": "series spring 180"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "draw driver",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -17.205,
+        -11.53
+      ],
+      "spring": "series spring 180"
+    },
+    {
+      "envelope_gap_mm": 1.0,
+      "other": "slotted sleeve and skirt",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -5.639999999999999
+      ],
+      "spring": "series spring 300"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "cage return bell",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -16.16,
+        -10.485
+      ],
+      "spring": "series spring 300"
+    },
+    {
+      "envelope_gap_mm": 0.0,
+      "other": "draw driver",
+      "raw_signed_envelope_overlap_mm3": 0.0,
+      "relative_x": [
+        -17.205,
+        -11.53
+      ],
+      "spring": "series spring 300"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+ "checks": [
+  [
+   "funnel and three dog guides",
+   "yaw compound wheel",
+   "yaw idler swept cylinder X gap",
+   2.5743431526681064
+  ],
+  [
+   "funnel and three dog guides",
+   "yoke",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "funnel and three dog guides",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 0",
+   "tail with three V keys",
+   "dog radial withdrawal past stationary guest",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 0",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 120",
+   "tail with three V keys",
+   "dog radial withdrawal past stationary guest",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 120",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 240",
+   "tail with three V keys",
+   "dog radial withdrawal past stationary guest",
+   false,
+   0.0
+  ],
+  [
+   "dog and axial pin 240",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "blind track plate",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   0.838043233237545
+  ],
+  [
+   "ejector fork and pins",
+   "tail with three V keys",
+   "axial contact plane: maximum possible penetration mm, incl mesh roundoff",
+   0
+  ],
+  [
+   "cam front sleeve",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "front metal frame",
+   "yaw compound wheel",
+   "yaw idler swept cylinder X gap",
+   2.794343152668107
+  ],
+  [
+   "front metal frame",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "cam optical head",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "upper cover",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "lower cover",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "head upper casting screw 0",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "head upper casting screw 1",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "head upper casting",
+   "yaw compound wheel",
+   "yaw idler swept cylinder X gap",
+   2.794343152668107
+  ],
+  [
+   "head upper casting",
+   "tail with three V keys",
+   "registered guest straight departure after take-up",
+   false,
+   0.0
+  ],
+  [
+   "crown clamp screw 0",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   1.34674266037599
+  ],
+  [
+   "crown clamp screw 1",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   1.346347242087187
+  ],
+  [
+   "crown clamp screw 2",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   1.3467426603759898
+  ],
+  [
+   "rim clamp screw 0",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   2.0
+  ],
+  [
+   "rim clamp screw 1",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   2.0
+  ],
+  [
+   "rim clamp screw 2",
+   "tail with three V keys",
+   "rotationally invariant outer bound of penetrating tail suffix; min gap",
+   2.0
+  ]
+ ],
+ "finite_test_selfcheck": [
+  false,
+  false,
+  true,
+  true,
+  true,
+  false,
+  false
+ ],
+ "label": "exploratory",
+ "scope": "All residual X candidates. Finite translation: project outward moving front and stationary back triangles; clip transverse triangles and test affine signed depth range [0,L). Separate initial Boolean. Ignores footprints of double-area <1e-11 mm2 and endpoint deviations <1e-8 mm. Nominal touching not preload. Rotations use exact-inscribed stock and circumscribed radial bounds; no tangential pose/fabrication error included."
+}

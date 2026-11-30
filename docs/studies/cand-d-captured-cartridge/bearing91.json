@@ -1,0 +1,269 @@
+{
+  "label": "exploratory",
+  "NSK": "692 open: 2 x 6 x 2.3, C0r 98 N, Cr 365 N; shaft abutment d>=3.2 mm; housing Da<=4.8 mm; r<=.15 mm.",
+  "source": "https://www.nsk.com/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/692-esm-md.html",
+  "baseline_direct_s0": 2.1990844627950814,
+  "shaft_shoulder_d": 3.23,
+  "housing_shoulder_D": 4.77,
+  "layouts": {
+    "old": {
+      "bands": [
+        [
+          -34.41,
+          -33.21
+        ],
+        [
+          -30.69,
+          -29.49
+        ]
+      ],
+      "relay_r": 0.749,
+      "rows": [
+        {
+          "F": 35.0,
+          "T": [
+            15.221397605618057,
+            15.05660654589094
+          ],
+          "relay": [
+            29.163904295348747,
+            15.949506058022546
+          ],
+          "motor": [
+            9.926072149882694,
+            10.078001825646176
+          ],
+          "static_margin": 1.3029805479803502,
+          "s0_motor": 3.770588719610947,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 22.430451690380014,
+            "torque_Nmm": 31.926946172091256,
+            "nominal_solid_VM_MPa": 107.8846480650068,
+            "key_min_area_at_200MPa": 0.21313048178966124
+          }
+        },
+        {
+          "F": 42.692,
+          "T": [
+            18.500694473687023,
+            18.299687047347888
+          ],
+          "relay": [
+            35.573297205057955,
+            19.454751789402813
+          ],
+          "motor": [
+            12.107539206365479,
+            12.292858684013897
+          ],
+          "static_margin": 1.068216976935076,
+          "s0_motor": 3.0912256438298322,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 27.360024101877244,
+            "torque_Nmm": 38.94357674225485,
+            "nominal_solid_VM_MPa": 131.59461129117912,
+            "key_min_area_at_200MPa": 0.2599704722446919
+          }
+        },
+        {
+          "F": 53.48178641600697,
+          "T": [
+            23.10065713634236,
+            22.848847986068268
+          ],
+          "relay": [
+            44.56393430230599,
+            24.37165932674203
+          ],
+          "motor": [
+            15.167544876282895,
+            15.399701175409627
+          ],
+          "static_margin": 0.8527074773564969,
+          "s0_motor": 2.4675803489407135,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 34.274875043413324,
+            "torque_Nmm": 48.78600331688959,
+            "nominal_solid_VM_MPa": 164.8532487251078,
+            "key_min_area_at_200MPa": 0.32567425445186643
+          }
+        }
+      ],
+      "F_at_s01p8": 25.3357328773957,
+      "F_at_23p96": 55.49748233290238
+    },
+    "rejected_aft": {
+      "bands": [
+        [
+          -37.6,
+          -35.3
+        ],
+        [
+          -30.94,
+          -28.64
+        ]
+      ],
+      "relay_r": 0.999,
+      "rows": [
+        {
+          "F": 35.0,
+          "T": [
+            15.24708313488555,
+            15.081882813033278
+          ],
+          "relay": [
+            19.10116221680953,
+            21.21815546270032
+          ],
+          "motor": [
+            9.943158781005039,
+            10.09534998683672
+          ],
+          "static_margin": 4.6186861139874065,
+          "s0_motor": 3.7641092235086475,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 52.66529799721589,
+            "torque_Nmm": 31.98190486510378,
+            "nominal_solid_VM_MPa": 75.99101121287397,
+            "key_min_area_at_200MPa": 0.1600695939194383
+          }
+        },
+        {
+          "F": 42.692,
+          "T": [
+            18.53202494841526,
+            18.33051831582905
+          ],
+          "relay": [
+            23.29905192457235,
+            25.88129980038863
+          ],
+          "motor": [
+            12.128380990819066,
+            12.314019475372383
+          ],
+          "static_margin": 3.786517707991175,
+          "s0_motor": 3.0859135862176195,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 64.239625774204,
+            "torque_Nmm": 39.01061378574315,
+            "nominal_solid_VM_MPa": 92.69166430571471,
+            "key_min_area_at_200MPa": 0.19524831724596173
+          }
+        },
+        {
+          "F": 53.48178641600697,
+          "T": [
+            23.139905936064253,
+            22.88747141237399
+          ],
+          "relay": [
+            29.18755079934026,
+            32.422424531364854
+          ],
+          "motor": [
+            15.193654120747306,
+            15.426210051166864
+          ],
+          "static_margin": 3.022599371160433,
+          "s0_motor": 2.4633399826631828,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 80.47526340064168,
+            "torque_Nmm": 48.869983004929544,
+            "nominal_solid_VM_MPa": 116.11814374923757,
+            "key_min_area_at_200MPa": 0.24459450953418188
+          }
+        }
+      ],
+      "F_at_s01p8": 89.80778554975514,
+      "F_at_23p96": 55.40211374534118
+    },
+    "dished": {
+      "bands": [
+        [
+          -35.74,
+          -33.44
+        ],
+        [
+          -30.94,
+          -28.64
+        ]
+      ],
+      "relay_r": 0.999,
+      "rows": [
+        {
+          "F": 35.0,
+          "T": [
+            15.289902705762008,
+            15.124014512491074
+          ],
+          "relay": [
+            26.853050875970613,
+            19.317216726507983
+          ],
+          "motor": [
+            9.971643388223518,
+            10.124270582941195
+          ],
+          "static_margin": 3.649492210499443,
+          "s0_motor": 3.7533568160483366,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 37.909108871993894,
+            "torque_Nmm": 32.07352484405065,
+            "nominal_solid_VM_MPa": 60.01716945939083,
+            "key_min_area_at_200MPa": 0.16052815237262588
+          }
+        },
+        {
+          "F": 42.692,
+          "T": [
+            18.58425503755404,
+            18.38190935906482
+          ],
+          "relay": [
+            32.75458422848392,
+            23.562589042516528
+          ],
+          "motor": [
+            12.163125700858235,
+            12.349295992197867
+          ],
+          "static_margin": 2.9919476100318683,
+          "s0_motor": 3.077098485938626,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 46.2404478846618,
+            "torque_Nmm": 39.122369218348865,
+            "nominal_solid_VM_MPa": 73.20722853029464,
+            "key_min_area_at_200MPa": 0.1958076537454898
+          }
+        },
+        {
+          "F": 53.48178641600697,
+          "T": [
+            23.20533642589395,
+            22.951850799566717
+          ],
+          "relay": [
+            41.03283233048083,
+            29.517693117680484
+          ],
+          "motor": [
+            15.237180054444513,
+            15.470402198134945
+          ],
+          "static_margin": 2.3883313540411315,
+          "s0_motor": 2.456303301835368,
+          "independent_mesh_force_and_station_shaft_bound": {
+            "moment_Nmm": 57.92705325466092,
+            "torque_Nmm": 49.009983009086,
+            "nominal_solid_VM_MPa": 91.70929823772676,
+            "key_min_area_at_200MPa": 0.24529521025568568
+          }
+        }
+      ],
+      "F_at_s01p8": 70.96234853748918,
+      "F_at_23p96": 55.24385423006679
+    }
+  },
+  "caveat": "Whole-face/two-sign radial statics, zero preload. Not actual fit, dish bending, preload, Hertz fatigue or installed bearing life. Rejected deep aft bearing intersects yaw flange. Gear material must transfer pressure to shaft through dished web; projected wheel and bearing overlap in x on final layout."
+}

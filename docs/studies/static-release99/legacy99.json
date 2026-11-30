@@ -1,0 +1,122 @@
+{
+  "benchmark_bronze_steel_best_pressure_MPa": [
+    34.577509189749144,
+    36.74581341288304
+  ],
+  "benchmark_tenon_feasible_MPa": 17.589079754238334,
+  "fixed_cap_actual_mass_support_witnesses": [
+    {
+      "F": [
+        0.0,
+        46.79006832782245,
+        10.875666775751828
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        9.858890720548354,
+        11.360493053693824
+      ],
+      "direction_deg": 0,
+      "tenon_feasible_MPa": 10.891503834670358
+    },
+    {
+      "F": [
+        0.0,
+        46.60075724779787,
+        11.657125463228505
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        10.338206744036418,
+        12.002608120866707
+      ],
+      "direction_deg": 45,
+      "tenon_feasible_MPa": 11.003344565143514
+    },
+    {
+      "F": [
+        0.0,
+        -3.8610364499660577,
+        41.25036547522254
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        34.190524490269,
+        43.59038636798331
+      ],
+      "direction_deg": 90,
+      "tenon_feasible_MPa": 8.520328513510849
+    },
+    {
+      "F": [
+        0.0,
+        -34.74891584863612,
+        31.54956367059543
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        28.459550914649714,
+        35.920043961166506
+      ],
+      "direction_deg": 135,
+      "tenon_feasible_MPa": 12.521996686933198
+    },
+    {
+      "F": [
+        0.0,
+        -39.62091354619968,
+        20.350715317831785
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        20.18088425037228,
+        25.157790205523177
+      ],
+      "direction_deg": 180,
+      "tenon_feasible_MPa": 11.327025044783316
+    },
+    {
+      "F": [
+        0.0,
+        -28.235423558818958,
+        -31.549563670595315
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        27.87477730205032,
+        35.29570319020202
+      ],
+      "direction_deg": 225,
+      "tenon_feasible_MPa": 11.291773468166957
+    },
+    {
+      "F": [
+        0.0,
+        -0.06271635955819121,
+        -41.250365475222544
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        33.97168404498029,
+        43.347925460101145
+      ],
+      "direction_deg": 270,
+      "tenon_feasible_MPa": 7.818809624292862
+    },
+    {
+      "F": [
+        0.0,
+        42.61496274042619,
+        -16.803841442382243
+      ],
+      "bronze_steel_best_pressure_MPa": [
+        13.829664220288187,
+        16.649246378429346
+      ],
+      "direction_deg": 315,
+      "tenon_feasible_MPa": 11.222611355707357
+    }
+  ],
+  "label": "exploratory",
+  "mass_g": 137.7,
+  "note": "Legacy 70 g front joint force times 137.7/70 on Take 98 stock, for direct comparison, not an attainable/full-box load bound (it scales capped quantities). The 8 fixed-cap rows use the actual-mass LP witnesses instead. No friction, preload, or compatibility in these interface pressure allocations.",
+  "old_witness_uniform_multiplier": 1.967142857142857,
+  "proportional_joint_force_N": [
+    0.0,
+    -63.9928659319099,
+    29.133595686257195
+  ]
+}

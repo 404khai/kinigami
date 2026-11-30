@@ -1,0 +1,470 @@
+{
+ "gap_to_either_guest_cover_mm": 0.19999999298023224,
+ "host_min_guest_max": {
+  "MCU and driver packages": [
+   0.0,
+   -22.626881626498147
+  ],
+  "PCB": [
+   -2.0,
+   -20.453299560777488
+  ],
+  "PCB standoffs": [
+   -1.4800000000000004,
+   -21.198301430180422
+  ],
+  "blind track plate": [
+   -11.78,
+   -41.846052519336936
+  ],
+  "cam front sleeve": [
+   -11.75,
+   -43.715763062383786
+  ],
+  "cam optical head": [
+   -11.7,
+   -43.96176384608855
+  ],
+  "cam rear sleeve": [
+   -1.69,
+   -36.31503926158425
+  ],
+  "cell": [
+   -2.5,
+   -19.97033664763295
+  ],
+  "cell cradle": [
+   -2.91,
+   -19.4681912503624
+  ],
+  "cell leads": [
+   12.27,
+   -19.39220460871359
+  ],
+  "coupler bush": [
+   -3.9000000000000004,
+   -37.65216458156804
+  ],
+  "coupler journal": [
+   -4.710000000000001,
+   -37.66075793317903
+  ],
+  "coupler motor": [
+   -2.6499999999999995,
+   -18.795248391553454
+  ],
+  "coupler motor saddle": [
+   -2.63,
+   -34.153097382122006
+  ],
+  "cover screw 0": [
+   -3.12,
+   -34.52577859353781
+  ],
+  "cover screw 1": [
+   -3.12,
+   -34.52577859353781
+  ],
+  "cover screw 2": [
+   4.08,
+   -27.669463881395473
+  ],
+  "cover screw 3": [
+   4.08,
+   -27.57111264425652
+  ],
+  "crown clamp screw 0": [
+   -11.73,
+   -44.1589049368193
+  ],
+  "crown clamp screw 1": [
+   -11.73,
+   -44.84968064741716
+  ],
+  "crown clamp screw 2": [
+   -11.73,
+   -44.1589049368193
+  ],
+  "crown strap 220": [
+   -9.2,
+   -37.048239909106556
+  ],
+  "crown strap 40": [
+   -9.2,
+   -37.048239909106556
+  ],
+  "dog and axial pin 0": [
+   -13.85,
+   -47.147282161701526
+  ],
+  "dog and axial pin 120": [
+   -13.85,
+   -44.63700941458909
+  ],
+  "dog and axial pin 240": [
+   -13.85,
+   -44.63700941458909
+  ],
+  "drum rear journal": [
+   -1.72,
+   -35.421591872702685
+  ],
+  "eject driving face crown": [
+   -7.445,
+   -36.29092511636284
+  ],
+  "eject return face crown": [
+   -9.41,
+   -37.54179906140718
+  ],
+  "ejector fork and pins": [
+   -10.8,
+   -39.56055361277103
+  ],
+  "fork end switch": [
+   -3.6,
+   -38.75462436438979
+  ],
+  "fork slide and rear bridge": [
+   -8.62,
+   -36.670699845885935
+  ],
+  "frame screw 0": [
+   -2.0,
+   -34.8207719243946
+  ],
+  "frame screw 1": [
+   14.75,
+   -18.879627855547017
+  ],
+  "front metal frame": [
+   -15.78,
+   -34.9237939823013
+  ],
+  "funnel and three dog guides": [
+   -16.0,
+   -46.218997542183
+  ],
+  "guide screw": [
+   -1.58,
+   -36.42113196184702
+  ],
+  "head harness": [
+   -10.2,
+   -30.665026656707237
+  ],
+  "head upper casting": [
+   -15.78,
+   -34.9237939823013
+  ],
+  "head upper casting screw 0": [
+   -13.899999999999999,
+   -46.31844411564614
+  ],
+  "head upper casting screw 1": [
+   -13.899999999999999,
+   -46.31844411564614
+  ],
+  "idler bottom bush": [
+   12.0,
+   -21.63514627365171
+  ],
+  "idler journal": [
+   12.3120606056066,
+   -21.83646911841907
+  ],
+  "idler thrust collar": [
+   11.576669553172591,
+   -20.778754054123095
+  ],
+  "idler top bush": [
+   12.0,
+   -21.63514627365171
+  ],
+  "idler top cap": [
+   11.0,
+   -17.891153729747074
+  ],
+  "idler top cap screw 0": [
+   14.82,
+   -18.765992287548947
+  ],
+  "lower cover": [
+   -14.990000002086163,
+   -16.200000002980232
+  ],
+  "machined chassis tie": [
+   -2.42,
+   -18.49320985341043
+  ],
+  "motor bevel": [
+   -4.890000000000001,
+   -38.263379516730986
+  ],
+  "motor harness": [
+   14.87,
+   -18.914875964984454
+  ],
+  "pivot bottom bush": [
+   12.3,
+   -20.199999999999996
+  ],
+  "pivot fork and idler bridge": [
+   11.3,
+   -17.477031192852184
+  ],
+  "pivot top bush": [
+   12.3,
+   -20.199999999999996
+  ],
+  "pivot upper cap": [
+   11.0,
+   -17.477031192852184
+  ],
+  "pivot upper cap screw 0": [
+   14.8,
+   -18.79566356587883
+  ],
+  "rim clamp screw 0": [
+   -11.755,
+   -43.14937935282279
+  ],
+  "rim clamp screw 1": [
+   -11.755,
+   -44.051571651547455
+  ],
+  "rim clamp screw 2": [
+   -11.755,
+   -43.14937935282279
+  ],
+  "sensor harness": [
+   6.47,
+   -22.020206593074185
+  ],
+  "service follower -1": [
+   -3.0,
+   -39.90441283530575
+  ],
+  "service follower 1": [
+   -3.0,
+   -39.90441283530575
+  ],
+  "switch harness": [
+   -1.5,
+   -31.94311174277108
+  ],
+  "tail with three V keys": [
+   18.809933832908897,
+   -10.8
+  ],
+  "upper cover": [
+   -14.990000002086163,
+   -16.200000002980232
+  ],
+  "wheel 108": [
+   -9.41,
+   -36.23962291334606
+  ],
+  "worm bevel": [
+   -10.226693606130592,
+   -38.26293935604452
+  ],
+  "worm bush 0": [
+   -7.790000000000001,
+   -40.98930406642475
+  ],
+  "worm bush 1": [
+   -7.790000000000001,
+   -41.57423510835645
+  ],
+  "worm shaft": [
+   -7.42823376690863,
+   -40.92980932226741
+  ],
+  "worm thread": [
+   -8.884873736152917,
+   -40.796192858273834
+  ],
+  "worm thrust collar 0": [
+   -8.276761904332487,
+   -40.42854150547284
+  ],
+  "worm thrust collar 1": [
+   -8.276761904332487,
+   -40.99535521424737
+  ],
+  "yaw compound pinion": [
+   11.179846522576849,
+   -20.292747082550893
+  ],
+  "yaw compound wheel": [
+   7.060721266168251,
+   -15.247869550144898
+  ],
+  "yaw harness": [
+   7.869999999999999,
+   -24.31396887302452
+  ],
+  "yaw motor": [
+   7.699999999999999,
+   -21.53773805064191
+  ],
+  "yaw motor clamp": [
+   7.3999999999999995,
+   -20.37930361381109
+  ],
+  "yaw motor journal": [
+   9.780761182457487,
+   -23.410298785701748
+  ],
+  "yaw output wheel": [
+   9.299999997615178,
+   -17.205557086780995
+  ],
+  "yaw pinion": [
+   8.324582448625835,
+   -21.62685134961193
+  ],
+  "yaw readhead": [
+   15.0,
+   -20.96932837041463
+  ],
+  "yaw spindle": [
+   13.75,
+   -22.115
+  ],
+  "yaw thrust collar": [
+   12.48,
+   -20.38
+  ],
+  "yoke": [
+   11.200000000000001,
+   -16.0
+  ]
+ },
+ "label": "exploratory",
+ "method": "Continuous projected bounds in the registered host frame; exact hull vertices for fixed shell/yaw arcs; conservative rotating stock boxes. Both independent yaw angles and guest cam phases covered; host and registered translation take-up coupled. A positive bound separates the complete solids. Remaining pairs require other tests.",
+ "separated": 7201,
+ "unresolved": [
+  [
+   "funnel and three dog guides",
+   "yaw compound wheel",
+   -0.7521304598551019
+  ],
+  [
+   "funnel and three dog guides",
+   "yoke",
+   -1e-08
+  ],
+  [
+   "funnel and three dog guides",
+   "tail with three V keys",
+   -5.200000009999999
+  ],
+  [
+   "dog and axial pin 0",
+   "tail with three V keys",
+   -3.050000009999999
+  ],
+  [
+   "dog and axial pin 120",
+   "tail with three V keys",
+   -3.050000009999999
+  ],
+  [
+   "dog and axial pin 240",
+   "tail with three V keys",
+   -3.050000009999999
+  ],
+  [
+   "blind track plate",
+   "tail with three V keys",
+   -0.9800000099999987
+  ],
+  [
+   "ejector fork and pins",
+   "tail with three V keys",
+   -1e-08
+  ],
+  [
+   "cam front sleeve",
+   "tail with three V keys",
+   -0.9500000099999993
+  ],
+  [
+   "front metal frame",
+   "yaw compound wheel",
+   -0.5321304598551012
+  ],
+  [
+   "front metal frame",
+   "tail with three V keys",
+   -4.980000009999999
+  ],
+  [
+   "cam optical head",
+   "tail with three V keys",
+   -0.9000000099999986
+  ],
+  [
+   "upper cover",
+   "tail with three V keys",
+   -4.190000012086162
+  ],
+  [
+   "lower cover",
+   "tail with three V keys",
+   -4.190000012086162
+  ],
+  [
+   "head upper casting screw 0",
+   "tail with three V keys",
+   -3.100000009999998
+  ],
+  [
+   "head upper casting screw 1",
+   "tail with three V keys",
+   -3.100000009999998
+  ],
+  [
+   "head upper casting",
+   "yaw compound wheel",
+   -0.5321304598551012
+  ],
+  [
+   "head upper casting",
+   "tail with three V keys",
+   -4.980000009999999
+  ],
+  [
+   "crown clamp screw 0",
+   "tail with three V keys",
+   -0.9300000099999998
+  ],
+  [
+   "crown clamp screw 1",
+   "tail with three V keys",
+   -0.9300000099999998
+  ],
+  [
+   "crown clamp screw 2",
+   "tail with three V keys",
+   -0.9300000099999998
+  ],
+  [
+   "rim clamp screw 0",
+   "tail with three V keys",
+   -0.9550000100000001
+  ],
+  [
+   "rim clamp screw 1",
+   "tail with three V keys",
+   -0.9550000100000001
+  ],
+  [
+   "rim clamp screw 2",
+   "tail with three V keys",
+   -0.9550000100000001
+  ]
+ ]
+}

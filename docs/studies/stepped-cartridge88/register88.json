@@ -1,0 +1,872 @@
+{
+  "label": "exploratory",
+  "rows": [
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "barrel",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 60",
+      "host": "barrel",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 69,
+      "separated_lower_gap": 6.938212268320495e-06,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 180",
+      "host": "barrel",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 60,
+      "separated_lower_gap": 7.956967027952116e-06,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 300",
+      "host": "barrel",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 69,
+      "separated_lower_gap": 6.938212268320495e-06,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "sleeve band 1",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "V plate",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 8,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": "V seat",
+      "first_unclosed": [
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own ball and stem 60",
+      "host": "V plate",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 4,
+      "separated_lower_gap": null,
+      "unclosed_count": 1,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": "V seat",
+      "first_unclosed": [
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own ball and stem 180",
+      "host": "V plate",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 4,
+      "separated_lower_gap": null,
+      "unclosed_count": 1,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": "V seat",
+      "first_unclosed": [
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own ball and stem 300",
+      "host": "V plate",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 4,
+      "separated_lower_gap": null,
+      "unclosed_count": 1,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "pilot",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 12,
+      "separated_lower_gap": 0.030982293638181058,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "slotted sleeve and skirt",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 9,
+      "separated_lower_gap": 0.05813246654688986,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "slotted sleeve and skirt",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 9,
+      "separated_lower_gap": 0.0105934117355167,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 60",
+      "host": "slotted sleeve and skirt",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 180",
+      "host": "slotted sleeve and skirt",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 300",
+      "host": "slotted sleeve and skirt",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": "working shoulder",
+      "first_unclosed": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own tri-flat pin",
+      "host": "roller 0",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 1,
+      "separated_lower_gap": null,
+      "unclosed_count": 4,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": "working shoulder",
+      "first_unclosed": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own tri-flat pin",
+      "host": "roller 120",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 1,
+      "separated_lower_gap": null,
+      "unclosed_count": 4,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": "working shoulder",
+      "first_unclosed": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ]
+      ],
+      "guest": "own tri-flat pin",
+      "host": "roller 240",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 1,
+      "separated_lower_gap": null,
+      "unclosed_count": 4,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "rail-free cage",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 7,
+      "separated_lower_gap": 0.01249999989999906,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "eject bush (60, 0)",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 11,
+      "separated_lower_gap": 0.09528557825357964,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 60",
+      "host": "eject bush (60, 0)",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "bush spine 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 9,
+      "separated_lower_gap": 0.11135389683225339,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 60",
+      "host": "bush bridge 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 13,
+      "separated_lower_gap": 0.00033467722809354256,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "pushrod 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "pushrod 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 180",
+      "host": "bush bridge 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 14,
+      "separated_lower_gap": 0.0012786868321385102,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 180",
+      "host": "pilot web 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.13218101258033643,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "pushrod 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "pushrod 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "eject bush (300, 0)",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 11,
+      "separated_lower_gap": 0.09528557825357997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 300",
+      "host": "eject bush (300, 0)",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "bush spine 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 9,
+      "separated_lower_gap": 0.11135389683225716,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 300",
+      "host": "bush bridge 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 13,
+      "separated_lower_gap": 0.00033467722809403175,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "pilot web 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 10,
+      "separated_lower_gap": 0.007534388989654084,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "pushrod 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "pushrod 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "annular ejector",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": "ejection face",
+      "first_unclosed": [
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ]
+      ],
+      "guest": "own eject boss",
+      "host": "annular ejector",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 3,
+      "separated_lower_gap": null,
+      "unclosed_count": 2,
+      "whole_branch_contact_swept_overlap_mm3": [
+        [
+          "DRAW",
+          0,
+          1,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0,
+          0.3333333333333333,
+          0.0
+        ],
+        [
+          "UNLOCK",
+          0.3333333333333333,
+          1,
+          0.0
+        ],
+        [
+          "EJECT",
+          0,
+          0.07407407407407407,
+          0.0
+        ],
+        [
+          "EJECT",
+          0.07407407407407407,
+          1,
+          0.0
+        ]
+      ]
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 60",
+      "host": "annular ejector",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.07999999989999851,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 300",
+      "host": "annular ejector",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.07999999989999851,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "annular ejector",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "eject rod tie 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.019999999900002237,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "eject rod tie 60",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "eject rod tie 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.019999999900002237,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "eject rod tie 180",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own eject boss",
+      "host": "eject rod tie 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.019999999900002237,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own flange",
+      "host": "eject rod tie 300",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.14999999999999997,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "clamshell 0",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own ball and stem 180",
+      "host": "clamshell 0",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    },
+    {
+      "designated_contact": null,
+      "first_unclosed": [],
+      "guest": "own tri-flat pin",
+      "host": "clamshell 1",
+      "largest_checked_volume": 0.0,
+      "sample_hits": [],
+      "separated_cells": 5,
+      "separated_lower_gap": 0.1499999999999999,
+      "unclosed_count": 0,
+      "whole_branch_contact_swept_overlap_mm3": []
+    }
+  ],
+  "scope": "Tail fixed under registration. Only designated V seat, roller shoulder and eject ring/boss may contact. No contact acceptance from mesh residual magnitude; interval bounds certify only strictly separated pairs. Curve coordinates monotone within each listed subinterval."
+}
