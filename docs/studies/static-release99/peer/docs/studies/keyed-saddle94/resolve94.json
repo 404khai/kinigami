@@ -1,0 +1,6910 @@
+{
+  "counts": {
+    "bearing/structural interface candidate; not air-gap proof": 123,
+    "cam/follower working pair; sampled stroke only": 3,
+    "designated spring/stop; endpoint or coupled trajectory": 18,
+    "phase-dependent index engagement; not independent free motion": 3,
+    "pilot hard-stop datum": 1,
+    "positive in narrower enclosure": 23,
+    "rigid construction overlap": 142,
+    "rigid construction tangent/fit": 105,
+    "roller track or trunnion working contact": 6,
+    "unresolved motion-envelope contact": 185,
+    "working M18 thread envelopes": 1,
+    "working gear envelopes": 21
+  },
+  "label": "exploratory",
+  "lid_exact_sweeps": {
+    "cell": [
+      [
+        "cell bulk",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 0)",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 1)",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 2)",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 3)",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 4)",
+        0.1,
+        0.0
+      ],
+      [
+        "folded tab (-3.55, 5)",
+        0.1,
+        0.0
+      ],
+      [
+        "cell screw lug 0",
+        0.0,
+        1.4807287882813436e-15
+      ],
+      [
+        "cell screw lug 1",
+        0.0,
+        1.6146074277925693e-15
+      ],
+      [
+        "cell cassette",
+        0.0,
+        0.0
+      ],
+      [
+        "clamshell 0",
+        0.1,
+        0.0
+      ]
+    ],
+    "pcb": [
+      [
+        "cross roller CRBT205A",
+        0.1,
+        0.0
+      ],
+      [
+        "cross roller front seat",
+        0.1,
+        0.0
+      ],
+      [
+        "cross roller removable rear cap",
+        0.1,
+        0.0
+      ],
+      [
+        "cross roller split shim",
+        0.1,
+        0.0
+      ],
+      [
+        "indexed journal hub",
+        0.1,
+        0.0
+      ],
+      [
+        "102T teeth",
+        0.1,
+        0.0
+      ],
+      [
+        "draw motor band 0",
+        0.1,
+        0.0
+      ],
+      [
+        "dpin return fork",
+        0.1,
+        0.0
+      ],
+      [
+        "yaw motor body",
+        0.1,
+        0.0
+      ],
+      [
+        "controller board incl LDO SWD",
+        0.1,
+        0.0
+      ],
+      [
+        "BMD antenna air reserve",
+        0.04068421293384875,
+        0.0
+      ],
+      [
+        "coupler H-bridge",
+        0.1,
+        0.0
+      ],
+      [
+        "independent cutoff",
+        0.1,
+        0.0
+      ],
+      [
+        "yaw H-bridge",
+        0.1,
+        0.0
+      ],
+      [
+        "parking motor bridge",
+        0.1,
+        0.0
+      ],
+      [
+        "bus connector",
+        0.1,
+        0.0
+      ],
+      [
+        "interface flex reserve",
+        0.1,
+        0.0
+      ],
+      [
+        "fourth H bridge",
+        0.1,
+        0.0
+      ],
+      [
+        "fixed hinge link -1",
+        0.1,
+        0.0
+      ],
+      [
+        "pcb screw lug 0",
+        0.0,
+        5.860218621402558e-17
+      ],
+      [
+        "pcb screw lug 1",
+        0.0,
+        1.181927751742022e-15
+      ],
+      [
+        "pcb cassette",
+        0.0,
+        3.0531133177191805e-15
+      ],
+      [
+        "foot 1",
+        0.1,
+        0.0
+      ],
+      [
+        "clamshell 1",
+        0.03999999999999915,
+        0.0
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "barrel",
+        "sleeve band 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "barrel",
+        "V plate"
+      ],
+      "refinement": null,
+      "sample": [
+        2.3132563873470593,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "barrel",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "barrel",
+        "front barrel ear 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1656375182932945,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "barrel",
+        "front barrel ear 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.16580216126930744,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "barrel",
+        "front barrel ear 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.16563751829329593,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve band 0",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve band 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "V plate",
+        "slotted sleeve and skirt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "V plate",
+        "bush bridge 60"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0007689596865273524,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "V plate",
+        "pilot web 60"
+      ],
+      "refinement": null,
+      "sample": [
+        0.07785991167324445,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "V plate",
+        "bush spine 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.001394226244451125,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "V plate",
+        "bush bridge 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0005463489596946278,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "V plate",
+        "pilot web 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.07785991167324445,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "V plate",
+        "bush bridge 300"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0010252795820364282,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "V plate",
+        "pilot web 300"
+      ],
+      "refinement": null,
+      "sample": [
+        0.07785991167324463,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "pilot",
+        "slotted sleeve and skirt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pilot",
+        "pilot web 60"
+      ],
+      "refinement": null,
+      "sample": [
+        0.013887136163140325,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "pilot",
+        "bush spine 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.001999296862208965,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pilot",
+        "pilot web 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.013887136163140315,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pilot",
+        "pilot web 300"
+      ],
+      "refinement": null,
+      "sample": [
+        0.01388713616314023,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "pilot",
+        "annular ejector"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 30"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 150"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 270"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 120"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 240"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (60, 0)"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 0)"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 1)"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush spine 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "annular ejector"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject crosshead"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage return bell"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw driver"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "return shoulder"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "slotted sleeve and skirt",
+        "sleeve service pickup lip"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw rear tension stem"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw receiver tie bolt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working M18 thread envelopes",
+      "parts": [
+        "slotted sleeve and skirt",
+        "rotating hollow nut"
+      ],
+      "refinement": null,
+      "sample": [
+        37.427088412059135,
+        "UNLOCK",
+        0.625,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut insert rear shoulder"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 0"
+      ],
+      "refinement": {
+        "lower_mm": 0.0799999999999983,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 1"
+      ],
+      "refinement": {
+        "lower_mm": 0.0799999999999983,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 2"
+      ],
+      "refinement": {
+        "lower_mm": 0.0799999999999983,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject M3 screw"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject nose bronze bush"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 3"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 4"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 5"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 6"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 7"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw fork hub -1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw fork hub 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject crosshead bolt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "spline 30",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "spline 150",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spline 150",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "spline 270",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "roller 0",
+        "rail-free cage"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "roller 120",
+        "rail-free cage"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "roller track or trunnion working contact",
+      "parts": [
+        "roller 240",
+        "rail-free cage"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "rail-free cage",
+        "pushrod 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "rail-free cage",
+        "bush spine 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "rail-free cage",
+        "pushrod 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "rail-free cage",
+        "pushrod 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "rail-free cage",
+        "cage return bell"
+      ],
+      "refinement": null,
+      "sample": [
+        3.3271015040677097,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject bush (60, 0)",
+        "bush bridge 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pushrod 60",
+        "eject crosshead"
+      ],
+      "refinement": null,
+      "sample": [
+        0.33693076054200566,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "pushrod 60",
+        "sleeve service pickup lip"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject bush (180, 1)",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "bush spine 180",
+        "bush bridge 180"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0057131521290487465,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "bush spine 180",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pushrod 180",
+        "eject crosshead"
+      ],
+      "refinement": null,
+      "sample": [
+        0.33693076054200566,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "pushrod 180",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pushrod 300",
+        "eject crosshead"
+      ],
+      "refinement": null,
+      "sample": [
+        0.3369307605420057,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "pushrod 300",
+        "sleeve service pickup lip"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "cage return bell"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "draw driver"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "return shoulder"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "sleeve service pickup lip"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "draw rear tension stem"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "draw receiver tie bolt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "eject M3 screw"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject crosshead",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject crosshead",
+        "eject crosshead bolt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cage return bell",
+        "draw driver"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "cage return bell",
+        "return shoulder"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "cage return bell",
+        "series spring 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "cage return bell",
+        "series spring 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "cage return bell",
+        "series spring 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cage return bell",
+        "cage ground station 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cage return bell",
+        "cage ground station 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cage return bell",
+        "cage ground station 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cage return bell",
+        "draw receiver tie bolt"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw driver",
+        "return shoulder"
+      ],
+      "refinement": null,
+      "sample": [
+        0.06077781993098807,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "draw driver",
+        "series spring 60"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "draw driver",
+        "series spring 180"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "draw driver",
+        "series spring 300"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw driver",
+        "cage ground station 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw driver",
+        "cage ground station 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw driver",
+        "cage ground station 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own tri-flat pin",
+        "own eject boss"
+      ],
+      "refinement": null,
+      "sample": [
+        1.3773823768397067,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "own eject boss",
+        "own flange"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own ball and stem 60",
+        "own flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.07128522506056778,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own ball and stem 180",
+        "own flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0712852250605687,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own ball and stem 300",
+        "own flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.07128522506056621,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject M3 screw"
+      ],
+      "refinement": {
+        "lower_mm": 0.35,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject F3-8M 0"
+      ],
+      "refinement": {
+        "lower_mm": 0.026387696635943536,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject F3-8M 0 seat"
+      ],
+      "refinement": {
+        "lower_mm": 0.07416981754397156,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject aft radial bush"
+      ],
+      "refinement": {
+        "lower_mm": 0.11310433892291094,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject aft radial bush seat"
+      ],
+      "refinement": {
+        "lower_mm": 0.026815358969842773,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "own flange",
+        "eject thrust abutment 0"
+      ],
+      "refinement": {
+        "lower_mm": 0.05801612583867774,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "own flange",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own flange",
+        "turn fork -1"
+      ],
+      "refinement": null,
+      "sample": [
+        1.7916714199243846,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own flange",
+        "turn fork 1"
+      ],
+      "refinement": null,
+      "sample": [
+        1.7916714199243857,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "own flange",
+        "tail fairing"
+      ],
+      "refinement": null,
+      "sample": [
+        0.28607328725270237,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cage ground station 0",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cage ground station 1",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cage ground station 2",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "insert draw screw 0",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "insert draw screw 1",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "insert draw screw 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "insert draw screw 2",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "insert draw screw 3",
+        "barrel mortise insert"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "barrel mortise insert",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "barrel mortise insert",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve service pickup lip",
+        "skirt pickup screw 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve service pickup lip",
+        "skirt pickup screw 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve service pickup lip",
+        "skirt pickup screw 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "draw rear tension stem"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "rotating hollow nut"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "eject thrust abutment 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 3"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 4"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 5"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 6"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 7"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw fork hub -1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw fork hub 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "skirt pickup screw 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw rear tension stem",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": [
+        1.6428166822586319,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "cross roller front seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "cross roller removable rear cap"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "removable nut journal keeper"
+      ],
+      "refinement": {
+        "closed_cells": 0,
+        "first_unclosed": [
+          [
+            0.0,
+            0.02197265625,
+            0.010986328125,
+            0.0,
+            0.002195510999297881,
+            0.0
+          ]
+        ],
+        "lower_mm": null,
+        "method": "angle/finite-solid subdivision"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "indexed journal hub"
+      ],
+      "refinement": {
+        "lower_mm": null,
+        "method": "axial shoulder coincides with race end; journal separate from seating face"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller CRBT205A",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller front seat",
+        "cross roller removable rear cap"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller front seat",
+        "cross roller split shim"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "cross roller front seat",
+        "indexed journal hub"
+      ],
+      "refinement": {
+        "lower_mm": 0.08999999999999986,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller front seat",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "cross roller front seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cross roller removable rear cap",
+        "cross roller split shim"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cross roller removable rear cap",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cross roller removable rear cap",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cross roller removable rear cap",
+        "lower yaw motor rail"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cross roller removable rear cap",
+        "upper yaw motor rail"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cross roller removable rear cap",
+        "fixed hinge link -1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cross roller removable rear cap",
+        "fixed hinge link 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cross roller split shim",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "cross roller split shim",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "removable nut journal keeper",
+        "indexed journal hub"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "removable nut journal keeper",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "removable nut journal keeper",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "indexed journal hub",
+        "nut insert rear shoulder"
+      ],
+      "refinement": null,
+      "sample": [
+        0.5089685711691078,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "indexed journal hub",
+        "nut clip rear boss 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.021347087052536382,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "indexed journal hub",
+        "nut clip rear boss 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.021347087052536105,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "indexed journal hub",
+        "nut clip rear boss 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.02134708705253633,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "indexed journal hub",
+        "102T teeth"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "indexed journal hub",
+        "sleeve lock bushing 0"
+      ],
+      "refinement": {
+        "lower_mm": 0.05000000000000071,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "indexed journal hub",
+        "sleeve lock bushing 0 seat"
+      ],
+      "refinement": {
+        "lower_mm": 0.05000000000000071,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "indexed journal hub",
+        "stop bushing 0"
+      ],
+      "refinement": {
+        "lower_mm": 0.05000000000000071,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "indexed journal hub",
+        "stop bushing 0 seat"
+      ],
+      "refinement": {
+        "lower_mm": 0.05000000000000071,
+        "method": "union of individual complete rotational annuli"
+      },
+      "sample": null
+    },
+    {
+      "category": "phase-dependent index engagement; not independent free motion",
+      "parts": [
+        "indexed journal hub",
+        "stop pilot"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "phase-dependent index engagement; not independent free motion",
+      "parts": [
+        "indexed journal hub",
+        "sleeve index pin"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "indexed journal hub",
+        "nut angular scale"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "indexed journal hub",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "indexed journal hub",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "indexed journal hub",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "indexed journal hub",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "rotating hollow nut",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "rotating hollow nut",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut insert rear shoulder",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut insert rear shoulder",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "nut service clip 0",
+        "nut clip rear boss 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 0",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 0",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "nut service clip 1",
+        "nut clip rear boss 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 1",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 1",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "nut service clip 2",
+        "nut clip rear boss 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 2",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut service clip 2",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 2",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut clip rear boss 2",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "102T teeth",
+        "sleeve reduction teeth 0"
+      ],
+      "refinement": null,
+      "sample": [
+        2.414989324820906,
+        "UNLOCK",
+        0.625,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "102T teeth",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "102T teeth",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "102T teeth",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "102T teeth",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve 0615/06-1",
+        "sleeve wire"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve 0615/06-1",
+        "sleeve gearhead axle"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "sleeve gearhead axle",
+        "sleeve coupling key"
+      ],
+      "refinement": null,
+      "sample": [
+        0.13004562453656865,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve pinion L415 0",
+        "sleeve pinion L415 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve pinion L415 1",
+        "sleeve pinion L415 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve transfer root 0",
+        "sleeve transfer teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "sleeve transfer teeth 0",
+        "sleeve transfer teeth 1"
+      ],
+      "refinement": null,
+      "sample": [
+        1.037649010284778,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve transfer root 1",
+        "sleeve transfer teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve relay axle",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 0",
+        "relay L415 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 1",
+        "relay L415 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 2",
+        "relay L415 2 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 2",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 2",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 2 seat",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "relay L415 2 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve reduction root 0",
+        "sleeve reduction teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve reduction root 0",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve reduction root 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve reduction teeth 0",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve reduction teeth 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 0",
+        "sleeve lock bushing 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 0 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1",
+        "sleeve lock bushing 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1",
+        "transfer guide block"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "transfer guide block"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "primary readhead rail"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0055874997714631235,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 0",
+        "stop bushing 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1",
+        "stop bushing 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1 seat",
+        "stop depth datum"
+      ],
+      "refinement": null,
+      "sample": [
+        0.024228316312614434,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1 seat",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1 seat",
+        "transfer guide block"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop bushing 1 seat",
+        "pilot readhead rail"
+      ],
+      "refinement": null,
+      "sample": [
+        0.005313173803252817,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "stop pilot",
+        "pilot seat indication flag"
+      ],
+      "refinement": null,
+      "sample": [
+        0.42381227741132427,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "stop pilot",
+        "stop thrust collar"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05263748485448691,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop pilot",
+        "transfer pilot pill"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "sleeve index pin",
+        "primary seat indication flag"
+      ],
+      "refinement": null,
+      "sample": [
+        0.40183682599000137,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "sleeve index pin",
+        "spin thrust collar"
+      ],
+      "refinement": null,
+      "sample": [
+        0.052637484854486924,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve index pin",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve index pin",
+        "transfer primary pill"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut angular scale",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut angular scale",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut scale pickup 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 0",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0010128853687193541,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut scale pickup 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 1",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": [
+        0.001012518911757853,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut scale pickup 2",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut scale pickup 2",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 2",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 2",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 2",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0010114265818858175,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "nut scale pickup 3",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 3",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "scale ferrule seat 3",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0010117114823690102,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "primary seat indication flag",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "primary near pickup",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "primary far pickup",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "pilot hard-stop datum",
+      "parts": [
+        "pilot seat indication flag",
+        "stop depth datum"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop depth datum",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "primary distal tip probe",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject 0615/06-1",
+        "eject wire"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject 0615/06-1",
+        "eject gearhead axle"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject motor band 0",
+        "eject train mount web 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.018005798572154282,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject gearhead axle",
+        "eject coupling key"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1300456245365704,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject floating torque tube",
+        "eject pinion flanged driver"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0014089403711275155,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject pinion L415 0",
+        "eject pinion L415 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject pinion L415 0 seat",
+        "eject train mount web 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.028536777686741246,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject pinion L415 1",
+        "eject pinion L415 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject train root 0",
+        "eject train teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train root 0",
+        "eject relay axle"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0495779369336014,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "eject train teeth 0",
+        "eject train teeth 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.2454773422633929,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject train root 1",
+        "eject train teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train root 1",
+        "eject pinion flanged driver"
+      ],
+      "refinement": null,
+      "sample": [
+        0.002359661186618273,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "eject train teeth 1",
+        "eject train teeth 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.19515718935797124,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject train root 2",
+        "eject train teeth 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject train root 2",
+        "eject train idler bush"
+      ],
+      "refinement": null,
+      "sample": [
+        0.029074275674463988,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train fixed idler pin",
+        "eject train idler pad 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.002341955251472947,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train fixed idler pin",
+        "eject train idler pad 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.002341955251472933,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train idler pad 0",
+        "eject train mount web 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.036708763036652596,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject train idler pad 1",
+        "eject train mount web 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.011008405776168819,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject thrust mesh root 0",
+        "eject thrust mesh teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh root 0",
+        "eject thrust flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1423656075204207,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "eject thrust mesh teeth 0",
+        "eject thrust mesh teeth 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.5698672871790481,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject thrust mesh root 1",
+        "eject thrust mesh teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh root 1",
+        "eject relay axle"
+      ],
+      "refinement": null,
+      "sample": [
+        0.17116192512790937,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "eject thrust mesh teeth 1",
+        "eject thrust mesh teeth 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.4611086000284403,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject thrust mesh root 2",
+        "eject thrust mesh teeth 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject thrust mesh root 2",
+        "eject thrust mesh idler bush"
+      ],
+      "refinement": null,
+      "sample": [
+        0.014844260467596508,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh fixed idler pin",
+        "eject thrust mesh idler pad 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.0017798859911195447,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh fixed idler pin",
+        "eject thrust mesh idler pad 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.002341955251472998,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh idler pad 0",
+        "eject thrust mesh mount web 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.026112706421814305,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject thrust mesh idler pad 1",
+        "eject thrust mesh mount web 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.030302020518851253,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay NSK692 front",
+        "eject relay NSK692 front seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject relay NSK692 front",
+        "eject relay axle"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay NSK692 front seat",
+        "eject relay housing brace 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.047148822215943194,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "eject relay axle",
+        "eject relay NSK692 aft"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay NSK692 aft",
+        "eject relay NSK692 aft seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay NSK692 aft seat",
+        "eject relay housing brace 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.04714882221594348,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject relay NSK692 aft seat",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.0980964634754184,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject thrust mesh mount web 0",
+        "eject F3-8M 0 seat"
+      ],
+      "refinement": null,
+      "sample": [
+        0.029140811456172633,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject thrust mesh mount web 1",
+        "eject F3-8M 1 seat"
+      ],
+      "refinement": null,
+      "sample": [
+        0.03588153365705184,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay housing brace 0",
+        "eject F3-8M 0 seat"
+      ],
+      "refinement": null,
+      "sample": [
+        0.027678302996624212,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject relay housing brace 1",
+        "eject F3-8M 1 seat"
+      ],
+      "refinement": null,
+      "sample": [
+        0.046452135701365825,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "eject M3 screw",
+        "eject thrust flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.10236516879277359,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject M3 screw",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject M3 screw",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 0",
+        "eject F3-8M 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 0",
+        "eject thrust flange"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 0",
+        "eject thrust abutment 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject F3-8M 0",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 0 seat",
+        "eject thrust abutment 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject F3-8M 0 seat",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1",
+        "eject F3-8M 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1",
+        "eject thrust flange"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1",
+        "eject thrust abutment 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1 seat",
+        "eject thrust abutment 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject aft radial bush",
+        "eject aft radial bush seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject aft radial bush",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject aft radial bush seat",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "eject thrust abutment 0",
+        "tail fairing"
+      ],
+      "refinement": {
+        "lower_mm": 0.3500000000000001,
+        "method": "yaw94 row"
+      },
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "eject thrust abutment 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "eject nose bronze bush",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "draw 0615/06-1",
+        "draw wire"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "draw 0615/06-1",
+        "draw gearhead axle"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw gearhead axle",
+        "draw coupling key"
+      ],
+      "refinement": null,
+      "sample": [
+        0.13004562453656923,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw pinion L415 0",
+        "draw pinion L415 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw pinion L415 1",
+        "draw pinion L415 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "draw train teeth 0",
+        "draw train teeth 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.8918889499612787,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw train teeth 0",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "draw train root 1",
+        "draw train teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw M3 screw",
+        "draw thrust flange"
+      ],
+      "refinement": null,
+      "sample": [
+        0.039371218766453,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw M3 screw",
+        "draw nut"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw rear L730",
+        "draw rear L730 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0",
+        "draw F3-8M 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0",
+        "draw thrust flange"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0",
+        "draw thrust abutment 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0 seat",
+        "draw thrust abutment 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0 seat",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 0 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1",
+        "draw F3-8M 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1",
+        "draw thrust flange"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1",
+        "draw thrust abutment 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1 seat",
+        "draw thrust abutment 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw thrust flange",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw thrust abutment 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw nose L730",
+        "draw nose L730 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw nut",
+        "draw wrap yoke"
+      ],
+      "refinement": null,
+      "sample": [
+        0.24624270704334147,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "draw runner way 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "draw runner way 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "draw wrap yoke",
+        "draw input stop 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "designated spring/stop; endpoint or coupled trajectory",
+      "parts": [
+        "draw wrap yoke",
+        "draw input stop 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "draw index disc"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 3"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "cell bulk"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "tail fairing"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "cell cassette"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "clamshell 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw wrap yoke",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw runner way 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw runner way 1",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "cam/follower working pair; sampled stroke only",
+      "parts": [
+        "sleeve closed cam",
+        "spin follower"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve closed cam",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "sleeve closed cam",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "sleeve closed cam",
+        "stop closed cam"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "sleeve closed cam",
+        "stop cam drive tube"
+      ],
+      "refinement": null,
+      "sample": [
+        0.15783867983369043,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "sleeve closed cam",
+        "cam spindle"
+      ],
+      "refinement": null,
+      "sample": [
+        2.1808673441791213,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "spin follower",
+        "spin slider shoe"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05548939914005369,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin slider shoe",
+        "spin cam follower guide 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin slider shoe",
+        "spin cam follower guide 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "spin slider shoe",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05884309777697608,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin cam follower guide 0",
+        "spin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin thrust collar",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin return fork",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin return fork",
+        "stop closed cam"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin return fork",
+        "transfer rotary catch"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "spin return fork",
+        "transfer guide block"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "cam/follower working pair; sampled stroke only",
+      "parts": [
+        "draw closed cam",
+        "dpin follower"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "draw closed cam",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw closed cam",
+        "cam spindle"
+      ],
+      "refinement": null,
+      "sample": [
+        2.2250144564094723,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "dpin follower",
+        "dpin slider shoe"
+      ],
+      "refinement": null,
+      "sample": [
+        0.055489399140053644,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin slider shoe",
+        "dpin cam follower guide 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin slider shoe",
+        "dpin cam follower guide 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "dpin slider shoe",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05423347937677347,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin cam follower guide 0",
+        "dpin return fork"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "phase-dependent index engagement; not independent free motion",
+      "parts": [
+        "draw index pin",
+        "draw index disc"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "draw index pin",
+        "dpin thrust collar"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05263748485448764,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw lock bush 0",
+        "draw lock bush 0 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "draw lock bush 1",
+        "draw lock bush 1 seat"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin return fork",
+        "stop closed cam"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin return fork",
+        "transfer primary pill"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin return fork",
+        "cell cassette"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin return fork",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "dpin return fork",
+        "primary readhead rail"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "cam/follower working pair; sampled stroke only",
+      "parts": [
+        "stop closed cam",
+        "stop follower"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "stop closed cam",
+        "stop cam drive tube"
+      ],
+      "refinement": null,
+      "sample": [
+        2.293303171701244,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "stop follower",
+        "stop slider shoe"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05548939914005362,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop slider shoe",
+        "stop cam follower guide 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop slider shoe",
+        "stop cam follower guide 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "stop slider shoe",
+        "stop return fork"
+      ],
+      "refinement": null,
+      "sample": [
+        0.045172866625800535,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop slider shoe",
+        "stop cam drive tube"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "selector 0615/06-1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "selector ring case"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "planet root 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "planet teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "planet root 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "stop return fork",
+        "planet teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "selector 0615/06-1",
+        "selector motor key"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "selector motor key",
+        "selector sun tang"
+      ],
+      "refinement": null,
+      "sample": [
+        0.09455551405674036,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "selector motor key",
+        "cam spindle"
+      ],
+      "refinement": {
+        "closed_cells": 64,
+        "first_unclosed": [],
+        "lower_mm": 0.004290855206983572,
+        "method": "angle/finite-solid subdivision"
+      },
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "selector sun torque sleeve",
+        "selector sun tang"
+      ],
+      "refinement": null,
+      "sample": [
+        0.02156083879260272,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "selector sun torque sleeve",
+        "selector sun root"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "positive in narrower enclosure",
+      "parts": [
+        "selector sun torque sleeve",
+        "cam spindle"
+      ],
+      "refinement": {
+        "closed_cells": 128,
+        "first_unclosed": [],
+        "lower_mm": 0.007268111343372359,
+        "method": "angle/finite-solid subdivision"
+      },
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "selector sun tang",
+        "selector sun root"
+      ],
+      "refinement": null,
+      "sample": [
+        0.004257088319314116,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "selector sun root",
+        "selector sun teeth"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "selector sun teeth",
+        "planet teeth 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1339899229508002,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "selector sun teeth",
+        "planet teeth 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1339899229508005,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "selector ring teeth",
+        "selector ring case"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "selector ring teeth",
+        "compound teeth 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1043695069757851,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "selector ring teeth",
+        "compound teeth 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1043695069757853,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "selector carrier sun bush",
+        "cam carrier"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "planet pivot 0",
+        "cam carrier"
+      ],
+      "refinement": null,
+      "sample": [
+        0.15757340474153075,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 0",
+        "planet root 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 0",
+        "compound hub 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 0",
+        "compound root 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "planet root 0",
+        "planet teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "planet root 0",
+        "compound hub 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound hub 0",
+        "compound root 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound hub 0",
+        "compound teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound root 0",
+        "compound teeth 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "planet pivot 1",
+        "cam carrier"
+      ],
+      "refinement": null,
+      "sample": [
+        0.157573404741531,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 1",
+        "planet root 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 1",
+        "compound hub 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "bearing/structural interface candidate; not air-gap proof",
+      "parts": [
+        "planet bush 1",
+        "compound root 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "planet root 1",
+        "planet teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "planet root 1",
+        "compound hub 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound hub 1",
+        "compound root 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound hub 1",
+        "compound teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "compound root 1",
+        "compound teeth 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cam carrier",
+        "stop cam drive tube"
+      ],
+      "refinement": null,
+      "sample": [
+        0.037138512902046894,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cam carrier",
+        "cam carrier boss"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cam spindle",
+        "cam carrier boss"
+      ],
+      "refinement": null,
+      "sample": [
+        0.04367620969988941,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "transfer primary pill",
+        "transfer spacer"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "transfer pilot pill",
+        "transfer spacer"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "transfer spacer",
+        "transfer keeper"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "transfer keeper",
+        "transfer rotary catch"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "unresolved motion-envelope contact",
+      "parts": [
+        "transfer rotary catch",
+        "transfer guide block"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 0",
+        "yaw main steel knuckle 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 0",
+        "yaw main steel knuckle 15"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 1",
+        "yaw main steel knuckle 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 2",
+        "yaw main steel knuckle 3"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 3",
+        "yaw main steel knuckle 4"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 4",
+        "yaw main steel knuckle 5"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 5",
+        "yaw main steel knuckle 6"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 6",
+        "yaw main steel knuckle 7"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 7",
+        "yaw main steel knuckle 8"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 8",
+        "yaw main steel knuckle 9"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 8",
+        "fixed hinge link -1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.29997881167818724,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 8",
+        "fixed hinge link 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.2999788116781869,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 9",
+        "yaw main steel knuckle 10"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 9",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        0.027504000000000653,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 9",
+        "fixed hinge link -1"
+      ],
+      "refinement": null,
+      "sample": [
+        1.3533017184289942,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 9",
+        "fixed hinge link 1"
+      ],
+      "refinement": null,
+      "sample": [
+        1.353301718428994,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 10",
+        "yaw main steel knuckle 11"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 10",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        4.22348990565724,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 11",
+        "yaw main steel knuckle 12"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 11",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        6.163523057802822,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 12",
+        "yaw main steel knuckle 13"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 12",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        6.163523057802802,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 13",
+        "yaw main steel knuckle 14"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 13",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        4.2234899056572335,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw main steel knuckle 14",
+        "yaw main steel knuckle 15"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw main steel knuckle 14",
+        "knuckle tang"
+      ],
+      "refinement": null,
+      "sample": [
+        0.02750399999999973,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw motor body",
+        "yaw pinion shaft"
+      ],
+      "refinement": null,
+      "sample": [
+        0.189736091290107,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw pinion",
+        "yaw pinion shaft"
+      ],
+      "refinement": null,
+      "sample": [
+        1.9922289585461046,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.49173869129430503,
+        "LOCK",
+        0,
+        15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.8072789789182273,
+        "LOCK",
+        0,
+        15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 2"
+      ],
+      "refinement": null,
+      "sample": [
+        0.12568438788130337,
+        "LOCK",
+        0,
+        15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 3"
+      ],
+      "refinement": null,
+      "sample": [
+        0.021271702158248387,
+        "LOCK",
+        0,
+        0.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 4"
+      ],
+      "refinement": null,
+      "sample": [
+        0.691982094758753,
+        "LOCK",
+        0,
+        0.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 5"
+      ],
+      "refinement": null,
+      "sample": [
+        0.6922697736923136,
+        "LOCK",
+        0,
+        0.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 6"
+      ],
+      "refinement": null,
+      "sample": [
+        0.021371089122103216,
+        "LOCK",
+        0,
+        0.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 7"
+      ],
+      "refinement": null,
+      "sample": [
+        0.12541936460627442,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 8"
+      ],
+      "refinement": null,
+      "sample": [
+        0.8071458270200831,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "working gear envelopes",
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 9"
+      ],
+      "refinement": null,
+      "sample": [
+        0.4921366798787297,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw motor lower saddle",
+        "lower yaw motor rail"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1749406681605712,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw motor upper saddle",
+        "upper yaw motor rail"
+      ],
+      "refinement": null,
+      "sample": [
+        0.17494066816057097,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "upper yaw motor rail",
+        "fixed hinge link 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.4325768050367988,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw shaft",
+        "yaw fork hub -1"
+      ],
+      "refinement": null,
+      "sample": [
+        23.16859218078815,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw shaft",
+        "yaw fork hub 1"
+      ],
+      "refinement": null,
+      "sample": [
+        23.16859218078815,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw shaft",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        13.921934314913072,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw shaft",
+        "turn fork -1"
+      ],
+      "refinement": null,
+      "sample": [
+        5.7968295728740795,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw shaft",
+        "turn fork 1"
+      ],
+      "refinement": null,
+      "sample": [
+        5.796829572874079,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw fork hub -1",
+        "turn fork -1"
+      ],
+      "refinement": null,
+      "sample": [
+        7.354901803601378,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw fork hub 1",
+        "turn fork 1"
+      ],
+      "refinement": null,
+      "sample": [
+        7.354901803601378,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 0",
+        "yaw 114T sector 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 0",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11816564870223309,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 1",
+        "yaw 114T sector 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 1",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11829586853796852,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 2",
+        "yaw 114T sector 3"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 2",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11821814162731467,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 3",
+        "yaw 114T sector 4"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 3",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11808119060392727,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 4",
+        "yaw 114T sector 5"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 4",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11826162618772293,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 5",
+        "yaw 114T sector 6"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 5",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11827985584204796,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 6",
+        "yaw 114T sector 7"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 6",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11810192496232114,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 7",
+        "yaw 114T sector 8"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 7",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11818305921571494,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "yaw 114T sector 8",
+        "yaw 114T sector 9"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 8",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11829727044522417,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "yaw 114T sector 9",
+        "yaw keyed sector hub"
+      ],
+      "refinement": null,
+      "sample": [
+        0.11820354396279989,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cell bulk",
+        "folded tab (-3.55, 0)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.802158977474658,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cell bulk",
+        "folded tab (3.55, 0)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.802158977474649,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 0)",
+        "folded tab (-3.55, 1)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18669317402064783,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 1)",
+        "folded tab (-3.55, 2)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18681046603860363,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 2)",
+        "folded tab (-3.55, 3)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18687540557676732,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 3)",
+        "folded tab (-3.55, 4)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18681046603860402,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 4)",
+        "folded tab (-3.55, 5)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1868677409157445,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 5)",
+        "folded tab (-3.55, 6)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1868104660386033,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 6)",
+        "folded tab (-3.55, 7)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18687540557676732,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 6)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.014592422799587938,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 7)",
+        "folded tab (-3.55, 8)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1868104660386042,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 7)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.19106048625603375,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 8)",
+        "folded tab (-3.55, 9)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18669317402064667,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 8)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.028919402256457706,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 8)",
+        "spot joint reserve"
+      ],
+      "refinement": null,
+      "sample": [
+        0.15744148409297123,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (-3.55, 9)",
+        "spot joint reserve"
+      ],
+      "refinement": null,
+      "sample": [
+        0.7717832457924281,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 0)",
+        "folded tab (3.55, 1)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18669317402064636,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 1)",
+        "folded tab (3.55, 2)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18681046603860335,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 2)",
+        "folded tab (3.55, 3)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18687540557676757,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 3)",
+        "folded tab (3.55, 4)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.1868104660386037,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 4)",
+        "folded tab (3.55, 5)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18686774091574518,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 5)",
+        "folded tab (3.55, 6)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18681046603860424,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 6)",
+        "folded tab (3.55, 7)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18687540557676774,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 6)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.014592422799587662,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 7)",
+        "folded tab (3.55, 8)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18681046603860432,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 7)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.19106048625603617,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 8)",
+        "folded tab (3.55, 9)"
+      ],
+      "refinement": null,
+      "sample": [
+        0.18669317402064756,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 8)",
+        "tab insulator"
+      ],
+      "refinement": null,
+      "sample": [
+        0.02891940225646096,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 8)",
+        "spot joint reserve"
+      ],
+      "refinement": null,
+      "sample": [
+        0.15744148409297043,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "folded tab (3.55, 9)",
+        "spot joint reserve"
+      ],
+      "refinement": null,
+      "sample": [
+        0.7717832457924321,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "protection board",
+        "spot joint reserve"
+      ],
+      "refinement": null,
+      "sample": [
+        2.4144000000000667,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cell screw lug 0",
+        "cell cassette"
+      ],
+      "refinement": null,
+      "sample": [
+        1.4077439999999837,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cell screw lug 0",
+        "cell lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cell M2 screw 0",
+        "cell lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cell screw lug 1",
+        "cell cassette"
+      ],
+      "refinement": null,
+      "sample": [
+        1.4077439999999806,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cell screw lug 1",
+        "cell lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cell M2 screw 1",
+        "cell lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "cell cassette",
+        "cell lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "cell cassette",
+        "scale stationary mounting comb"
+      ],
+      "refinement": null,
+      "sample": [
+        0.05088961920041944,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pcb screw lug 0",
+        "pcb cassette"
+      ],
+      "refinement": null,
+      "sample": [
+        1.407743999999988,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "pcb screw lug 0",
+        "pcb lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "pcb M2 screw 0",
+        "pcb lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "pcb screw lug 1",
+        "pcb cassette"
+      ],
+      "refinement": null,
+      "sample": [
+        1.4077439999999992,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "pcb screw lug 1",
+        "pcb lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "pcb M2 screw 1",
+        "pcb lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "pcb cassette",
+        "pcb lid"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "foot 0",
+        "clamshell 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.45912771720865797,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "foot 1",
+        "clamshell 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.41987769023500743,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "foot 2",
+        "clamshell 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.4591277172086578,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "foot 3",
+        "clamshell 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.4618392834644751,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front receiver boss 0",
+        "front barrel ear 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "front receiver boss 0",
+        "clamshell 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.5310240000000024,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front barrel ear 0",
+        "front receiver screw 0"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front receiver boss 1",
+        "front barrel ear 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "front receiver boss 1",
+        "clamshell 0"
+      ],
+      "refinement": null,
+      "sample": [
+        0.40156946684516825,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front barrel ear 1",
+        "front receiver screw 1"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front receiver boss 2",
+        "front barrel ear 2"
+      ],
+      "refinement": null,
+      "sample": null
+    },
+    {
+      "category": "rigid construction overlap",
+      "parts": [
+        "front receiver boss 2",
+        "clamshell 1"
+      ],
+      "refinement": null,
+      "sample": [
+        0.5310240000000036,
+        "LOCK",
+        0,
+        -15.0
+      ]
+    },
+    {
+      "category": "rigid construction tangent/fit",
+      "parts": [
+        "front barrel ear 2",
+        "front receiver screw 2"
+      ],
+      "refinement": null,
+      "sample": null
+    }
+  ],
+  "scope": "Every remaining internal broad-sweep pair has a row. Rigid construction includes integral unions, seats and stock/fastener reserves: co-motion alone does not prove a manufacturable joint. Candidate groups are not exemptions; clutch/teeth/thread and contact-contingent handoff require actual state, working geometry and load. Rotation enclosures with a zero lower gap are not material collision witnesses."
+}

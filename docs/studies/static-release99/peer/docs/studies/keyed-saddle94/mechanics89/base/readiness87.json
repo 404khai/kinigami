@@ -1,0 +1,54 @@
+{
+  "label": "exploratory",
+  "q_sensor_total_error_assumed_mm": 0.012,
+  "angle_equivalent_deg": 0.0509295884961851,
+  "working_shortfall_from_seat_not_sensor_spec_deg": 0.42014837200334554,
+  "acceptance_bands": {
+    "stop_insertion_actual_q": {
+      "actual_mm": [
+        -0.46,
+        -0.25
+      ],
+      "indicated_safe_mm": [
+        -0.448,
+        -0.262
+      ],
+      "remaining_halfwidth_mm": 0.09300000000000001
+    },
+    "primary_permitted_actual_q": {
+      "actual_mm": [
+        -0.17,
+        0.12
+      ],
+      "indicated_safe_mm": [
+        -0.158,
+        0.108
+      ],
+      "remaining_halfwidth_mm": 0.133
+    },
+    "stop_withdraw_actual_q": {
+      "actual_mm": [
+        -0.235,
+        -0.185
+      ],
+      "indicated_safe_mm": [
+        -0.22299999999999998,
+        -0.197
+      ],
+      "remaining_halfwidth_mm": 0.012999999999999994
+    }
+  },
+  "constraints": [
+    "Verify actual flange registration and each full-depth/retracted dog; phase, commanded motor or drive-side hub angle is insufficient.",
+    "Separate torque carry and flank-load-off indication; fail closed on partial insertion, jam, lost encoder or welded drive.",
+    "Show passive seated two-sign force path, actual take-up force independent of retention and bounded backlash with a recessed contact.",
+    "Provide a positive safe transition or enforce and validate fail-safe/recovery if main drive loses power between pins.",
+    "Prove force-limited six-DOF alignment before seating and safe reverse under the SAME service/table/fault wrenches, not prescribed pose.",
+    "Bound loaded skew, equilibrium and compliance through DRAW, unlock, eject and return; ring capture and physical neighbour clearance.",
+    "Qualify tip/cheek/pin/gear edge, shaft, housing, attachment, wear and fatigue; verify overhung loads and shock.",
+    "Prove toleranced gear, guide, bridge and extraction/tool access with sleeve, bearing, keys, ties and leads installed.",
+    "Characterize efficiency, self-stress, minimum supply, duty, drag, calibrated observables and actual phase fault discrimination.",
+    "Independent reviewer records G6 rationale on frozen successor; no automatic pass from Take 88 packaging."
+  ],
+  "official_status": "Q100 prior v7 failed G6; R10 blocked. This study changes no decision, criteria or declaration."
+}

@@ -1,0 +1,482 @@
+{
+  "label": "exploratory",
+  "linear": [
+    {
+      "closed_cells": 13,
+      "first_unclosed": [],
+      "lower_mm": 0.4444669892637833,
+      "parts": [
+        "stop return fork",
+        "selector ring case"
+      ]
+    },
+    {
+      "closed_cells": 18,
+      "first_unclosed": [],
+      "lower_mm": 0.4467081593769849,
+      "parts": [
+        "stop return fork",
+        "selector 0615/06-1"
+      ]
+    },
+    {
+      "closed_cells": 4,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "parts": [
+        "dpin return fork",
+        "clamshell 1"
+      ]
+    },
+    {
+      "closed_cells": 128,
+      "first_unclosed": [],
+      "lower_mm": 0.19451577184762187,
+      "parts": [
+        "draw wrap yoke",
+        "clamshell 0"
+      ]
+    },
+    {
+      "closed_cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "parts": [
+        "draw wrap yoke",
+        "clamshell 1"
+      ]
+    },
+    {
+      "closed_cells": 128,
+      "first_unclosed": [],
+      "lower_mm": 0.19466491043691334,
+      "parts": [
+        "draw wrap yoke",
+        "cell cassette"
+      ]
+    }
+  ],
+  "linear_pair_yaw": [
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 0",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 1",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "spin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 0",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 1",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "spin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 0",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 1",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "dpin slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 0",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 1",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "dpin return fork"
+    },
+    {
+      "cells": 2,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 0",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.3555672759801558,
+      "sector": "yaw 114T sector 1",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "stop slider shoe"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.17384541345050675,
+      "sector": "yaw 114T sector 0",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 1",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 2",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 3",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 4",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 5",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 6",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 7",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 8",
+      "stock": "stop return fork"
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "lower_mm": 0.5,
+      "sector": "yaw 114T sector 9",
+      "stock": "stop return fork"
+    }
+  ],
+  "note": "Independent positive spacing via convex endpoint hull or midpoint finite solids minus joint-displacement bounds. Prior face-prism Boolean sweeps can contain numerical slivers and should not be used alone at tangencies."
+}

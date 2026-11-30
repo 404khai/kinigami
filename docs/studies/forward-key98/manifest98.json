@@ -1,0 +1,32 @@
+{
+  "base": "5faafd56b0176612f2e0dc335721aa0ad7729531",
+  "compare": "check-clean98.sh compares the data results and this manifest in an empty output directory",
+  "frozen_take94_checksum_list_sha256": "7e87f62990c67fa32deeef991ac9ca6dabb38f3ca2564433245cd4d462ba536e",
+  "frozen_take94_files": 153,
+  "label": "exploratory",
+  "result_count": 21,
+  "result_sha256": {
+    "allstock98.json": "b7fea40cfa7f83a448618f06a5919c59de8a4eb6edd6ff503f2ede365529ed33",
+    "bindings98.json": "0cdadb3ce380400513977228853b9e8a2bb109fcf2a844a3c05b86e7165de279",
+    "bridge98.json": "a4b4163b58d8bbcb7264dfe102e69a4a704f75fb957e66a27d2b49618baadb59",
+    "clear98.json": "64d2dcc521929c7d4146a661f2e3fc016702a601e25333b91aacc08f9b423f90",
+    "enclose98.json": "6cd2ff4b10c23823059524316f75670c8bea7e67f72e34d3497981413d40ed29",
+    "frontier98.json": "55fdf5366a386d8e20ec854d6b3ebef774ae71f159454181b7c85c5cf96251bd",
+    "gages98.json": "5602f0cb239a1fa1ba3e6cbf283ac6c5dba48a3a2435ff4e5ee83ee4a04e3341",
+    "key98.json": "22fc2aba374af3d214ebf447b7af455ed0acfc5b7b0b51644f256da605f051f7",
+    "local98.json": "f469743df3da8890687cceab4becd32692a54892e421676bfa87a7b27e5ca238",
+    "narrow98.json": "7fcdde9dc59e819c9a9e7e03a75e8838709caf4432bc83c0a8ea12683731dc41",
+    "neighbor98.json": "864c7f39a3e660feca747d98edb2be8d7b11e4b340a3f7608068576ff45b4f59",
+    "package98.json": "84abaa03bafa9a1ba9f00676c1a1e3fa0ccec5e27cb66b657d1a81f1ba4e7228",
+    "phase-pairs98.json": "9ca7d0fa4b2560eaca1af4c586b8b70164979d429044e6fdc763a0dd7e950b75",
+    "register98.json": "de85269dab5a161ab2713b7e402dfc9b97c6f6de98353e3ee786dc662981dfaa",
+    "resolve98.json": "7629b1a0ca2df639dd5d3fef0103e2cc7e5da8ef959a77b86e8f4cbc6eab6258",
+    "servicecontrol98.json": "ed3a91116e438a145b3a6b32f37c892d7b2c81ee1544538cf137f94b8bb5ff98",
+    "servicepath98.json": "7688d594600c296a54bb3f7510389c57a93cdded4bccf2154889168534295637",
+    "sphere98.json": "d5e4bdf77e94c3daf0fd589d9821ee789c6b068a80b3acaa4c6bee4916dad238",
+    "train98.json": "ee6c4dd6c3c8519024c9cb2125591589bd5311027ab6aba5ac5ee05c4458a6e0",
+    "verdict98.json": "f739f675575f15bde8383d74b11262b52f9cc81ac03b2dbc24717f5544e3fc17",
+    "yaw98.json": "461807a6246ef770852dc7f81c20f4cba5b65678d0406015da36daa13e9c73a0"
+  },
+  "scope": "Counterexamples and conditional signed gearing screen; no installed power-off or service closure."
+}

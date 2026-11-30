@@ -1,0 +1,4009 @@
+{
+  "counts": {
+    "cam/follower working pair; sampled stroke only": 3,
+    "not separated": 26,
+    "phase-dependent index engagement; not independent free motion": 3,
+    "pilot hard-stop datum": 1,
+    "roller track or trunnion working contact": 6,
+    "strict positive": 248,
+    "working M18 thread envelopes": 1,
+    "working gear envelopes": 15
+  },
+  "label": "exploratory",
+  "note": "Complete internal moving-pair residual ledger. All same-group stock stays in resolve94. Independent axial travel of both stocks is the entire relative interval, bounded by midpoint separation less travel debit. Full nut/draw/cam rotation uses construction annuli; yaw uses independent angle/translation cells. Zero in an enclosure or in the independent Cartesian product is NOT evidence of a legal co-phased collision. Boundary contacts and sub-resolution cases remain explicit.",
+  "rows": [
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve band 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve band 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04749999900000121,
+      "nodes": 29,
+      "order": [
+        "V plate",
+        "slotted sleeve and skirt"
+      ],
+      "parts": [
+        "V plate",
+        "slotted sleeve and skirt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.013124998999998347,
+      "nodes": 21,
+      "order": [
+        "pilot",
+        "slotted sleeve and skirt"
+      ],
+      "parts": [
+        "pilot",
+        "slotted sleeve and skirt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.028327249248581238,
+      "nodes": 35,
+      "order": [
+        "pilot",
+        "annular ejector"
+      ],
+      "parts": [
+        "pilot",
+        "annular ejector"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.00406249899999854,
+      "nodes": 127,
+      "order": [
+        "slotted sleeve and skirt",
+        "spline 30"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 30"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.004062498999998214,
+      "nodes": 127,
+      "order": [
+        "slotted sleeve and skirt",
+        "spline 150"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 150"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.004062498999999803,
+      "nodes": 127,
+      "order": [
+        "slotted sleeve and skirt",
+        "spline 270"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "spline 270"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 0"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 120"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "roller 240"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.014248686872871619,
+      "nodes": 63,
+      "order": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "rail-free cage"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject bush (60, 0)"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (60, 0)"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 60"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "bush bridge 60"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "pilot web 60"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 63,
+      "order": [
+        "slotted sleeve and skirt",
+        "pushrod 60"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 0)"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 0)"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.02964207630025631,
+      "nodes": 11,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 1)"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject bush (180, 1)"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.008082165998107654,
+      "nodes": 63,
+      "order": [
+        "slotted sleeve and skirt",
+        "bush spine 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush spine 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "bush bridge 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "pilot web 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 63,
+      "order": [
+        "slotted sleeve and skirt",
+        "pushrod 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 300"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage reset abutment 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "bush bridge 300"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "bush bridge 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "pilot web 300"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pilot web 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 63,
+      "order": [
+        "slotted sleeve and skirt",
+        "pushrod 300"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "pushrod 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.021887223927995858,
+      "nodes": 35,
+      "order": [
+        "slotted sleeve and skirt",
+        "annular ejector"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "annular ejector"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.024062499000001653,
+      "nodes": 113,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject crosshead"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject crosshead"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage return bell"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage return bell"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 5,
+      "order": [
+        "slotted sleeve and skirt",
+        "draw driver"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw driver"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "return shoulder"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "return shoulder"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": null,
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 60"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 180"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "slotted sleeve and skirt",
+        "series spring 300"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.016657314214124558,
+      "nodes": 31,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage ground station 0"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 31,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage ground station 1"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.016657314214123226,
+      "nodes": 31,
+      "order": [
+        "slotted sleeve and skirt",
+        "cage ground station 2"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "cage ground station 2"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject rod tie 60"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject rod tie 180"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject rod tie 300"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject rod tie 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "draw rear tension stem"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw rear tension stem"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "draw receiver tie bolt"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw receiver tie bolt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "slotted sleeve and skirt",
+        "rotating hollow nut"
+      ],
+      "status": "working M18 thread envelopes"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 31,
+      "order": [
+        "slotted sleeve and skirt",
+        "nut insert rear shoulder"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut insert rear shoulder"
+      ],
+      "rotor_enclosures": [
+        "nut insert rear shoulder"
+      ]
+    },
+    {
+      "lower_mm": 0.0799999999999983,
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 0"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.0799999999999983,
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 1"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.0799999999999983,
+      "parts": [
+        "slotted sleeve and skirt",
+        "nut service clip 2"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.026656710008769013,
+      "nodes": 35,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject M3 screw"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject M3 screw"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.004149787294499413,
+      "nodes": 11,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject nose bronze bush"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject nose bronze bush"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "slotted sleeve and skirt",
+        "dpin return fork"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 3"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 3"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 4"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 4"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 5"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 5"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 6"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 6"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 7"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw main steel knuckle 7"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw fork hub -1"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw fork hub -1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "slotted sleeve and skirt",
+        "yaw fork hub 1"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "yaw fork hub 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.033577462358659244,
+      "nodes": 49,
+      "order": [
+        "slotted sleeve and skirt",
+        "eject crosshead bolt"
+      ],
+      "parts": [
+        "slotted sleeve and skirt",
+        "eject crosshead bolt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "spline 150",
+        "dpin return fork"
+      ],
+      "parts": [
+        "spline 150",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "roller 0",
+        "rail-free cage"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "parts": [
+        "roller 120",
+        "rail-free cage"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "parts": [
+        "roller 240",
+        "rail-free cage"
+      ],
+      "status": "roller track or trunnion working contact"
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 4.6830041503018074e-07,
+            "dx": 0.24499953269958497,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 4.673004134758685e-07,
+            "signed_midpoint_volume": null
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 37,
+        "order": [
+          "rail-free cage",
+          "cage reset abutment 60"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 60"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 31,
+      "order": [
+        "rail-free cage",
+        "pushrod 60"
+      ],
+      "parts": [
+        "rail-free cage",
+        "pushrod 60"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05,
+      "nodes": 3,
+      "order": [
+        "rail-free cage",
+        "bush spine 180"
+      ],
+      "parts": [
+        "rail-free cage",
+        "bush spine 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 4.6830041503018074e-07,
+            "dx": 0.24499953269958497,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 4.673004134758685e-07,
+            "signed_midpoint_volume": null
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 37,
+        "order": [
+          "rail-free cage",
+          "cage reset abutment 180"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 180"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 31,
+      "order": [
+        "rail-free cage",
+        "pushrod 180"
+      ],
+      "parts": [
+        "rail-free cage",
+        "pushrod 180"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 4.6830041503018074e-07,
+            "dx": 0.24499953269958497,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 4.673004134758685e-07,
+            "signed_midpoint_volume": null
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 37,
+        "order": [
+          "rail-free cage",
+          "cage reset abutment 300"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "rail-free cage",
+        "cage reset abutment 300"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 31,
+      "order": [
+        "rail-free cage",
+        "pushrod 300"
+      ],
+      "parts": [
+        "rail-free cage",
+        "pushrod 300"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "pushrod 60",
+        "sleeve service pickup lip"
+      ],
+      "parts": [
+        "pushrod 60",
+        "sleeve service pickup lip"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject bush (180, 1)",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject bush (180, 1)",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "bush spine 180",
+        "dpin return fork"
+      ],
+      "parts": [
+        "bush spine 180",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 3,
+      "order": [
+        "pushrod 180",
+        "dpin return fork"
+      ],
+      "parts": [
+        "pushrod 180",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "pushrod 300",
+        "sleeve service pickup lip"
+      ],
+      "parts": [
+        "pushrod 300",
+        "sleeve service pickup lip"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.0011718739999989347,
+      "nodes": 21,
+      "order": [
+        "eject crosshead",
+        "cage return bell"
+      ],
+      "parts": [
+        "eject crosshead",
+        "cage return bell"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.023250971145941435,
+      "nodes": 3,
+      "order": [
+        "eject crosshead",
+        "draw driver"
+      ],
+      "parts": [
+        "eject crosshead",
+        "draw driver"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 5,
+      "order": [
+        "eject crosshead",
+        "return shoulder"
+      ],
+      "parts": [
+        "eject crosshead",
+        "return shoulder"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 7,
+      "order": [
+        "eject crosshead",
+        "sleeve service pickup lip"
+      ],
+      "parts": [
+        "eject crosshead",
+        "sleeve service pickup lip"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.02325097114594099,
+      "nodes": 3,
+      "order": [
+        "eject crosshead",
+        "draw rear tension stem"
+      ],
+      "parts": [
+        "eject crosshead",
+        "draw rear tension stem"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 3,
+      "order": [
+        "eject crosshead",
+        "draw receiver tie bolt"
+      ],
+      "parts": [
+        "eject crosshead",
+        "draw receiver tie bolt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.003041172987333261,
+      "nodes": 2047,
+      "order": [
+        "eject crosshead",
+        "eject M3 screw"
+      ],
+      "parts": [
+        "eject crosshead",
+        "eject M3 screw"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 7,
+      "order": [
+        "eject crosshead",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "eject crosshead",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "eject crosshead",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject crosshead",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.032987880585584994,
+      "nodes": 31,
+      "order": [
+        "cage return bell",
+        "draw driver"
+      ],
+      "parts": [
+        "cage return bell",
+        "draw driver"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 0.19187500100000002,
+            "dx": -1.098125,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 0.0,
+            "signed_midpoint_volume": 0.2719815290287091
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 3,
+        "order": [
+          "cage return bell",
+          "return shoulder"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "cage return bell",
+        "return shoulder"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "cage return bell",
+        "series spring 60"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "cage return bell",
+        "series spring 180"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "cage return bell",
+        "series spring 300"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.001357865799242186,
+      "nodes": 7,
+      "order": [
+        "cage return bell",
+        "cage ground station 0"
+      ],
+      "parts": [
+        "cage return bell",
+        "cage ground station 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.0013578657992422138,
+      "nodes": 7,
+      "order": [
+        "cage return bell",
+        "cage ground station 1"
+      ],
+      "parts": [
+        "cage return bell",
+        "cage ground station 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.0013749989999996756,
+      "nodes": 7,
+      "order": [
+        "cage return bell",
+        "cage ground station 2"
+      ],
+      "parts": [
+        "cage return bell",
+        "cage ground station 2"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cage return bell",
+        "draw receiver tie bolt"
+      ],
+      "parts": [
+        "cage return bell",
+        "draw receiver tie bolt"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": null,
+      "parts": [
+        "draw driver",
+        "series spring 60"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "draw driver",
+        "series spring 180"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "draw driver",
+        "series spring 300"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw driver",
+        "cage ground station 0"
+      ],
+      "parts": [
+        "draw driver",
+        "cage ground station 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.017902380914545296,
+      "nodes": 29,
+      "order": [
+        "draw driver",
+        "cage ground station 1"
+      ],
+      "parts": [
+        "draw driver",
+        "cage ground station 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.029650020123344917,
+      "nodes": 23,
+      "order": [
+        "draw driver",
+        "cage ground station 2"
+      ],
+      "parts": [
+        "draw driver",
+        "cage ground station 2"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "lower_mm": 0.35,
+      "parts": [
+        "own flange",
+        "eject M3 screw"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.026387696635943536,
+      "parts": [
+        "own flange",
+        "eject F3-8M 0"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.07416981754397156,
+      "parts": [
+        "own flange",
+        "eject F3-8M 0 seat"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.11310433892291094,
+      "parts": [
+        "own flange",
+        "eject aft radial bush"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.026815358969842773,
+      "parts": [
+        "own flange",
+        "eject aft radial bush seat"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.05801612583867774,
+      "parts": [
+        "own flange",
+        "eject thrust abutment 0"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 7,
+      "order": [
+        "draw wrap yoke",
+        "own flange"
+      ],
+      "parts": [
+        "own flange",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "insert draw screw 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "insert draw screw 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "barrel mortise insert",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "barrel mortise insert",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.05000000000000002,
+      "nodes": 15,
+      "order": [
+        "barrel mortise insert",
+        "dpin return fork"
+      ],
+      "parts": [
+        "barrel mortise insert",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "draw rear tension stem"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "draw rear tension stem"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.014999998999997738,
+      "nodes": 9,
+      "order": [
+        "sleeve service pickup lip",
+        "rotating hollow nut"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "rotating hollow nut"
+      ],
+      "rotor_enclosures": [
+        "rotating hollow nut"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1 seat"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "eject F3-8M 1 seat"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "eject thrust abutment 1"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "eject thrust abutment 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 3"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 3"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 4"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 4"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 5"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 5"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 6"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 6"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 7"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw main steel knuckle 7"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw fork hub -1"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw fork hub -1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve service pickup lip",
+        "yaw fork hub 1"
+      ],
+      "parts": [
+        "sleeve service pickup lip",
+        "yaw fork hub 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "skirt pickup screw 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "skirt pickup screw 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 1e-09,
+            "dx": 0.0,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 0.0,
+            "signed_midpoint_volume": 0.0
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 1,
+        "order": [
+          "cross roller CRBT205A",
+          "removable nut journal keeper"
+        ],
+        "rotor_enclosures": [
+          "removable nut journal keeper"
+        ]
+      },
+      "parts": [
+        "cross roller CRBT205A",
+        "removable nut journal keeper"
+      ],
+      "review": "bearing/structural interface candidate; not air-gap proof",
+      "status": "not separated"
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 1e-09,
+            "dx": 0.0,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 0.0,
+            "signed_midpoint_volume": 0.0
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 1,
+        "order": [
+          "cross roller CRBT205A",
+          "indexed journal hub"
+        ],
+        "rotor_enclosures": [
+          "indexed journal hub"
+        ]
+      },
+      "parts": [
+        "cross roller CRBT205A",
+        "indexed journal hub"
+      ],
+      "review": "bearing/structural interface candidate; not air-gap proof",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller CRBT205A",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "cross roller CRBT205A",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller CRBT205A",
+        "dpin return fork"
+      ],
+      "parts": [
+        "cross roller CRBT205A",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "lower_mm": 0.08999999999999986,
+      "parts": [
+        "cross roller front seat",
+        "indexed journal hub"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller front seat",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "cross roller front seat",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller front seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "cross roller front seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller removable rear cap",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "cross roller removable rear cap",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller removable rear cap",
+        "dpin return fork"
+      ],
+      "parts": [
+        "cross roller removable rear cap",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller split shim",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "cross roller split shim",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "cross roller split shim",
+        "dpin return fork"
+      ],
+      "parts": [
+        "cross roller split shim",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "removable nut journal keeper",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "removable nut journal keeper",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "removable nut journal keeper"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "removable nut journal keeper",
+        "dpin return fork"
+      ],
+      "parts": [
+        "removable nut journal keeper",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "removable nut journal keeper"
+      ]
+    },
+    {
+      "lower_mm": 0.05000000000000071,
+      "parts": [
+        "indexed journal hub",
+        "sleeve lock bushing 0"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.05000000000000071,
+      "parts": [
+        "indexed journal hub",
+        "sleeve lock bushing 0 seat"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.05000000000000071,
+      "parts": [
+        "indexed journal hub",
+        "stop bushing 0"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.05000000000000071,
+      "parts": [
+        "indexed journal hub",
+        "stop bushing 0 seat"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "parts": [
+        "indexed journal hub",
+        "stop pilot"
+      ],
+      "status": "phase-dependent index engagement; not independent free motion"
+    },
+    {
+      "parts": [
+        "indexed journal hub",
+        "sleeve index pin"
+      ],
+      "status": "phase-dependent index engagement; not independent free motion"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "indexed journal hub",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "indexed journal hub",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "indexed journal hub"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "indexed journal hub",
+        "spin return fork"
+      ],
+      "parts": [
+        "indexed journal hub",
+        "spin return fork"
+      ],
+      "rotor_enclosures": [
+        "indexed journal hub"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "indexed journal hub",
+        "dpin return fork"
+      ],
+      "parts": [
+        "indexed journal hub",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "indexed journal hub"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "indexed journal hub",
+        "stop return fork"
+      ],
+      "parts": [
+        "indexed journal hub",
+        "stop return fork"
+      ],
+      "rotor_enclosures": [
+        "indexed journal hub"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "rotating hollow nut",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "rotating hollow nut",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "rotating hollow nut"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "rotating hollow nut",
+        "dpin return fork"
+      ],
+      "parts": [
+        "rotating hollow nut",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "rotating hollow nut"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut insert rear shoulder",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut insert rear shoulder",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut insert rear shoulder"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut insert rear shoulder",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut insert rear shoulder",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut insert rear shoulder"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 0",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut service clip 0",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut service clip 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 0",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut clip rear boss 0",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut clip rear boss 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 1",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut service clip 1",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 1"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut service clip 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 1"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 1",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut clip rear boss 1",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 1"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut clip rear boss 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 1"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 2",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut service clip 2",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 2"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut service clip 2",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut service clip 2",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut service clip 2"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 2",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut clip rear boss 2",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 2"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut clip rear boss 2",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut clip rear boss 2",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut clip rear boss 2"
+      ]
+    },
+    {
+      "parts": [
+        "102T teeth",
+        "sleeve reduction teeth 0"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "102T teeth",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "102T teeth",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "102T teeth"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.03189077243934835,
+      "nodes": 5,
+      "order": [
+        "102T teeth",
+        "spin return fork"
+      ],
+      "parts": [
+        "102T teeth",
+        "spin return fork"
+      ],
+      "rotor_enclosures": [
+        "102T teeth"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "102T teeth",
+        "dpin return fork"
+      ],
+      "parts": [
+        "102T teeth",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "102T teeth"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "102T teeth",
+        "stop return fork"
+      ],
+      "parts": [
+        "102T teeth",
+        "stop return fork"
+      ],
+      "rotor_enclosures": [
+        "102T teeth"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve relay axle",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve relay axle",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "relay L415 2",
+        "spin return fork"
+      ],
+      "parts": [
+        "relay L415 2",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "relay L415 2",
+        "dpin return fork"
+      ],
+      "parts": [
+        "relay L415 2",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "relay L415 2 seat",
+        "spin return fork"
+      ],
+      "parts": [
+        "relay L415 2 seat",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "relay L415 2 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "relay L415 2 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve reduction root 0",
+        "spin return fork"
+      ],
+      "parts": [
+        "sleeve reduction root 0",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve reduction root 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve reduction root 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve reduction teeth 0",
+        "spin return fork"
+      ],
+      "parts": [
+        "sleeve reduction teeth 0",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve reduction teeth 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve reduction teeth 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve lock bushing 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve lock bushing 0 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 0 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve lock bushing 1",
+        "spin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 1",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve lock bushing 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve lock bushing 1 seat",
+        "spin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve lock bushing 1 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve lock bushing 1 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop bushing 1",
+        "stop return fork"
+      ],
+      "parts": [
+        "stop bushing 1",
+        "stop return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "stop bushing 1 seat",
+        "stop return fork"
+      ],
+      "parts": [
+        "stop bushing 1 seat",
+        "stop return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": null,
+      "parts": [
+        "stop pilot",
+        "transfer pilot pill"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "sleeve index pin",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve index pin",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": null,
+      "parts": [
+        "sleeve index pin",
+        "transfer primary pill"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut angular scale",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut angular scale",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": [
+        "nut angular scale"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut angular scale",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut angular scale",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "nut angular scale"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut scale pickup 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut scale pickup 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "scale ferrule seat 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "scale ferrule seat 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut scale pickup 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut scale pickup 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "scale ferrule seat 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "scale ferrule seat 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut scale pickup 2",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut scale pickup 2",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut scale pickup 2",
+        "dpin return fork"
+      ],
+      "parts": [
+        "nut scale pickup 2",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "scale ferrule seat 2",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "scale ferrule seat 2",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "scale ferrule seat 2",
+        "dpin return fork"
+      ],
+      "parts": [
+        "scale ferrule seat 2",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "nut scale pickup 3",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "nut scale pickup 3",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "scale ferrule seat 3",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "scale ferrule seat 3",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "primary seat indication flag",
+        "dpin return fork"
+      ],
+      "parts": [
+        "primary seat indication flag",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "primary near pickup",
+        "dpin return fork"
+      ],
+      "parts": [
+        "primary near pickup",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "primary far pickup",
+        "dpin return fork"
+      ],
+      "parts": [
+        "primary far pickup",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "pilot seat indication flag",
+        "stop depth datum"
+      ],
+      "status": "pilot hard-stop datum"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop depth datum",
+        "stop return fork"
+      ],
+      "parts": [
+        "stop depth datum",
+        "stop return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "primary distal tip probe",
+        "dpin return fork"
+      ],
+      "parts": [
+        "primary distal tip probe",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "lower_mm": 0.0980964634754184,
+      "parts": [
+        "eject relay NSK692 aft seat",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject M3 screw",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject M3 screw",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject M3 screw",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject F3-8M 0",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject F3-8M 0 seat",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject F3-8M 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject F3-8M 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "eject F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "eject F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject aft radial bush",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject aft radial bush seat",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.3500000000000001,
+      "parts": [
+        "eject thrust abutment 0",
+        "tail fairing"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "eject thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "eject thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject thrust abutment 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject thrust abutment 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "eject nose bronze bush",
+        "dpin return fork"
+      ],
+      "parts": [
+        "eject nose bronze bush",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "draw train teeth 0",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "draw train teeth 0",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.0019571886123293638,
+      "nodes": 255,
+      "order": [
+        "draw M3 screw",
+        "draw nut"
+      ],
+      "parts": [
+        "draw M3 screw",
+        "draw nut"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.014980448634579757,
+      "nodes": 7,
+      "order": [
+        "draw F3-8M 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw F3-8M 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw F3-8M 0 seat",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "draw F3-8M 0 seat",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.03402234306072417,
+      "nodes": 63,
+      "order": [
+        "draw F3-8M 0 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw F3-8M 0 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw F3-8M 1",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "draw F3-8M 1",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "draw F3-8M 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw F3-8M 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "draw F3-8M 1 seat",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "draw F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw F3-8M 1 seat",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw thrust flange",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw thrust flange",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "parts": [
+        "draw thrust abutment 1",
+        "draw wrap yoke"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "draw thrust abutment 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw thrust abutment 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.019843748999995414,
+      "nodes": 63,
+      "order": [
+        "draw wrap yoke",
+        "draw runner way 0"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "draw runner way 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.019843748999996982,
+      "nodes": 63,
+      "order": [
+        "draw wrap yoke",
+        "draw runner way 1"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "draw runner way 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 2.461479736328125e-06,
+            "dx": 2.460479736328125e-06,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 2.4604797363991793e-06,
+            "signed_midpoint_volume": null
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 19,
+        "order": [
+          "draw wrap yoke",
+          "draw input stop 0"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "draw wrap yoke",
+        "draw input stop 0"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "detail": {
+        "first_unclosed": [
+          {
+            "debit": 2.4614797363991793e-06,
+            "dx": 1.2899975395202636,
+            "guest_yaw": 0.0,
+            "midpoint_gap": 2.4604797346228224e-06,
+            "signed_midpoint_volume": null
+          }
+        ],
+        "lower_mm": null,
+        "nodes": 37,
+        "order": [
+          "draw wrap yoke",
+          "draw input stop 1"
+        ],
+        "rotor_enclosures": []
+      },
+      "parts": [
+        "draw wrap yoke",
+        "draw input stop 1"
+      ],
+      "review": "designated spring/stop; endpoint or coupled trajectory",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw wrap yoke",
+        "draw index disc"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "draw index disc"
+      ],
+      "rotor_enclosures": [
+        "draw index disc"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 7,
+      "order": [
+        "draw wrap yoke",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 0"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 1"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 3,
+      "order": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 2"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 2"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 3"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "yaw main steel knuckle 3"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw wrap yoke",
+        "cell bulk"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "cell bulk"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 9,
+      "order": [
+        "draw wrap yoke",
+        "tail fairing"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "tail fairing"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.038453972036913364,
+      "nodes": 7,
+      "order": [
+        "draw wrap yoke",
+        "cell cassette"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "cell cassette"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.03840161236157852,
+      "nodes": 7,
+      "order": [
+        "draw wrap yoke",
+        "clamshell 0"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "clamshell 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw wrap yoke",
+        "scale stationary mounting comb"
+      ],
+      "parts": [
+        "draw wrap yoke",
+        "scale stationary mounting comb"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "draw runner way 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw runner way 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 7,
+      "order": [
+        "draw runner way 1",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw runner way 1",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "sleeve closed cam",
+        "spin follower"
+      ],
+      "status": "cam/follower working pair; sampled stroke only"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "sleeve closed cam",
+        "spin return fork"
+      ],
+      "parts": [
+        "sleeve closed cam",
+        "spin return fork"
+      ],
+      "rotor_enclosures": [
+        "sleeve closed cam"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 7,
+      "order": [
+        "sleeve closed cam",
+        "dpin return fork"
+      ],
+      "parts": [
+        "sleeve closed cam",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "sleeve closed cam"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999996279,
+      "nodes": 127,
+      "order": [
+        "spin slider shoe",
+        "spin cam follower guide 0"
+      ],
+      "parts": [
+        "spin slider shoe",
+        "spin cam follower guide 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999993677,
+      "nodes": 127,
+      "order": [
+        "spin slider shoe",
+        "spin cam follower guide 1"
+      ],
+      "parts": [
+        "spin slider shoe",
+        "spin cam follower guide 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.03484198632428323,
+      "nodes": 15,
+      "order": [
+        "spin cam follower guide 0",
+        "spin return fork"
+      ],
+      "parts": [
+        "spin cam follower guide 0",
+        "spin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999982,
+      "nodes": 1,
+      "order": [
+        "spin thrust collar",
+        "dpin return fork"
+      ],
+      "parts": [
+        "spin thrust collar",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 5,
+      "order": [
+        "spin return fork",
+        "dpin return fork"
+      ],
+      "parts": [
+        "spin return fork",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "spin return fork",
+        "stop closed cam"
+      ],
+      "parts": [
+        "spin return fork",
+        "stop closed cam"
+      ],
+      "rotor_enclosures": [
+        "stop closed cam"
+      ]
+    },
+    {
+      "detail": null,
+      "parts": [
+        "spin return fork",
+        "transfer rotary catch"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.02645664240203821,
+      "nodes": 5,
+      "order": [
+        "spin return fork",
+        "transfer guide block"
+      ],
+      "parts": [
+        "spin return fork",
+        "transfer guide block"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "draw closed cam",
+        "dpin follower"
+      ],
+      "status": "cam/follower working pair; sampled stroke only"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 7,
+      "order": [
+        "draw closed cam",
+        "dpin return fork"
+      ],
+      "parts": [
+        "draw closed cam",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": [
+        "draw closed cam"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999994156,
+      "nodes": 127,
+      "order": [
+        "dpin slider shoe",
+        "dpin cam follower guide 0"
+      ],
+      "parts": [
+        "dpin slider shoe",
+        "dpin cam follower guide 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999996279,
+      "nodes": 127,
+      "order": [
+        "dpin slider shoe",
+        "dpin cam follower guide 1"
+      ],
+      "parts": [
+        "dpin slider shoe",
+        "dpin cam follower guide 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 7,
+      "order": [
+        "dpin cam follower guide 0",
+        "dpin return fork"
+      ],
+      "parts": [
+        "dpin cam follower guide 0",
+        "dpin return fork"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "draw index pin",
+        "draw index disc"
+      ],
+      "status": "phase-dependent index engagement; not independent free motion"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "dpin return fork",
+        "stop closed cam"
+      ],
+      "parts": [
+        "dpin return fork",
+        "stop closed cam"
+      ],
+      "rotor_enclosures": [
+        "stop closed cam"
+      ]
+    },
+    {
+      "detail": null,
+      "parts": [
+        "dpin return fork",
+        "transfer primary pill"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.008841975686891601,
+      "nodes": 7,
+      "order": [
+        "dpin return fork",
+        "cell cassette"
+      ],
+      "parts": [
+        "dpin return fork",
+        "cell cassette"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "dpin return fork",
+        "scale stationary mounting comb"
+      ],
+      "parts": [
+        "dpin return fork",
+        "scale stationary mounting comb"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 1,
+      "order": [
+        "dpin return fork",
+        "primary readhead rail"
+      ],
+      "parts": [
+        "dpin return fork",
+        "primary readhead rail"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "parts": [
+        "stop closed cam",
+        "stop follower"
+      ],
+      "status": "cam/follower working pair; sampled stroke only"
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999994121,
+      "nodes": 127,
+      "order": [
+        "stop slider shoe",
+        "stop cam follower guide 0"
+      ],
+      "parts": [
+        "stop slider shoe",
+        "stop cam follower guide 0"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.005531248999993677,
+      "nodes": 127,
+      "order": [
+        "stop slider shoe",
+        "stop cam follower guide 1"
+      ],
+      "parts": [
+        "stop slider shoe",
+        "stop cam follower guide 1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.0006200156620403963,
+      "nodes": 1,
+      "order": [
+        "stop slider shoe",
+        "stop cam drive tube"
+      ],
+      "parts": [
+        "stop slider shoe",
+        "stop cam drive tube"
+      ],
+      "rotor_enclosures": [
+        "stop cam drive tube"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.04999999999999999,
+      "nodes": 5,
+      "order": [
+        "stop return fork",
+        "selector 0615/06-1"
+      ],
+      "parts": [
+        "stop return fork",
+        "selector 0615/06-1"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop return fork",
+        "selector ring case"
+      ],
+      "parts": [
+        "stop return fork",
+        "selector ring case"
+      ],
+      "rotor_enclosures": []
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop return fork",
+        "planet root 0"
+      ],
+      "parts": [
+        "stop return fork",
+        "planet root 0"
+      ],
+      "rotor_enclosures": [
+        "planet root 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop return fork",
+        "planet teeth 0"
+      ],
+      "parts": [
+        "stop return fork",
+        "planet teeth 0"
+      ],
+      "rotor_enclosures": [
+        "planet teeth 0"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop return fork",
+        "planet root 1"
+      ],
+      "parts": [
+        "stop return fork",
+        "planet root 1"
+      ],
+      "rotor_enclosures": [
+        "planet root 1"
+      ]
+    },
+    {
+      "first_unclosed": [],
+      "lower_mm": 0.050000000000000044,
+      "nodes": 3,
+      "order": [
+        "stop return fork",
+        "planet teeth 1"
+      ],
+      "parts": [
+        "stop return fork",
+        "planet teeth 1"
+      ],
+      "rotor_enclosures": [
+        "planet teeth 1"
+      ]
+    },
+    {
+      "lower_mm": 0.004290855206983572,
+      "parts": [
+        "selector motor key",
+        "cam spindle"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "lower_mm": 0.007268111343372359,
+      "parts": [
+        "selector sun torque sleeve",
+        "cam spindle"
+      ],
+      "source": "resolve94"
+    },
+    {
+      "parts": [
+        "selector sun teeth",
+        "planet teeth 0"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "selector sun teeth",
+        "planet teeth 1"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "selector ring teeth",
+        "compound teeth 0"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "selector ring teeth",
+        "compound teeth 1"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "transfer primary pill",
+        "transfer spacer"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "transfer pilot pill",
+        "transfer spacer"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "transfer spacer",
+        "transfer keeper"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "transfer keeper",
+        "transfer rotary catch"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "detail": null,
+      "parts": [
+        "transfer rotary catch",
+        "transfer guide block"
+      ],
+      "review": "unresolved motion-envelope contact",
+      "status": "not separated"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 0"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 1"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 2"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 3"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 4"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 5"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 6"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 7"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 8"
+      ],
+      "status": "working gear envelopes"
+    },
+    {
+      "parts": [
+        "yaw pinion",
+        "yaw 114T sector 9"
+      ],
+      "status": "working gear envelopes"
+    }
+  ]
+}

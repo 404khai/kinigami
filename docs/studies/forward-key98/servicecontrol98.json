@@ -1,0 +1,54 @@
+{
+  "alternative_pulling_rod_with_receiver": {
+    "note": "Even a hypothetical detachable crosshead joint leaves shell/receiver-boss interference; the alternative was not installed.",
+    "swept_hits": {
+      "clamshell 1": 0.22843426,
+      "eject crosshead": 0.33693076,
+      "front receiver boss 0": 0.36434683
+    }
+  },
+  "catch_axial_drift_samples_mm_guide_overlap_mm3_keeper_sweep_obstruction_mm3": [
+    [
+      -0.08,
+      0.009637362377040555,
+      0.0
+    ],
+    [
+      -0.04,
+      0.003018453377980805,
+      0.0014217319476535891
+    ],
+    [
+      -0.025,
+      0.0006968284339963529,
+      0.0019685519275203693
+    ],
+    [
+      -0.015,
+      0.0,
+      0.0023330985807647974
+    ],
+    [
+      0,
+      0.0,
+      0.002333098580764781
+    ],
+    [
+      0.012,
+      0.0,
+      0.0023330985807647818
+    ],
+    [
+      0.03,
+      0.0005853452665538712,
+      0.00182273326622252
+    ],
+    [
+      0.06,
+      0.003294617396193018,
+      0.000729093306489081
+    ]
+  ],
+  "label": "exploratory",
+  "limit": "Rigid diagnostic geometry only; do not infer permissible joint drift from samples."
+}

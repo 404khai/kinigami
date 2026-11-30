@@ -1,0 +1,198 @@
+{
+  "broad_separated": 70121,
+  "cage_pass": 50,
+  "covered_diameter_mm": 59.989588015245516,
+  "delta_from_94_g": -0.15848320686905026,
+  "finite_separated": 2372,
+  "first_contact_held_deg": 1.5112806133550822,
+  "free_selector_reaches_ramp": true,
+  "gear_ratio": 9.96376811594203,
+  "internal_contact_or_unresolved": 660,
+  "internal_pairs": 73153,
+  "label": "exploratory",
+  "ledger_mass_g": 137.54047780924344,
+  "lids_mm": [
+    12,
+    12
+  ],
+  "limit": "The phase schedule is a test path, not passive retention. Not a collision-free installed design, Gate evaluation, load qualification, or guarantee of ejection.",
+  "local_minima_mm": {
+    "bridge_case": 0.4444669892637833,
+    "cam_vs_sector": 0.5,
+    "crosshead_shaft": 1.9400000000000013,
+    "own_flange_screw": 0.35,
+    "primary_flange": 0.05740838269335123,
+    "yoke_shell": 0.19451577184762187
+  },
+  "projected_support_margin_mm": 3.2733402994224727,
+  "registered_candidate_count": 201,
+  "registered_designated_contacts": 7,
+  "registered_pairs": 146689,
+  "release_band_mm": [
+    0.9440000000000008,
+    1.15
+  ],
+  "routed_key_preserves_M18_service": false,
+  "sensor_gaps_mm": [
+    0.20000000000000284,
+    0.20000000000000284,
+    0.20000000000000284,
+    0.20000000000000284
+  ],
+  "service_interferences": [
+    {
+      "after_0p065_lift": {
+        "closest": "pushrod 60",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "pushrod 60",
+        "lower_or_capped_gap_mm": 0.0,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.0,
+        "overlap_mm3": [
+          [
+            0.15232912995049072,
+            "swept",
+            "pushrod 60"
+          ]
+        ],
+        "step": "slotted sleeve and skirt",
+        "zero_or_tangent_parts": [
+          "pushrod 60"
+        ]
+      },
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.0,
+      "other_than_designated_seat": {
+        "closest": "102T teeth",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "102T teeth",
+        "lower_or_capped_gap_mm": 0.3,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.3,
+        "overlap_mm3": [],
+        "step": "slotted sleeve and skirt",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [
+        [
+          0.1523291299504908,
+          "swept",
+          "pushrod 60"
+        ]
+      ],
+      "step": "slotted sleeve and skirt",
+      "zero_or_tangent_parts": [
+        "pushrod 60"
+      ]
+    },
+    {
+      "after_0p065_lift": {
+        "closest": "pushrod 60",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "pushrod 60",
+        "lower_or_capped_gap_mm": 0.0,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.0,
+        "overlap_mm3": [
+          [
+            0.11958446263574862,
+            "swept",
+            "pushrod 60"
+          ]
+        ],
+        "step": "barrel mortise insert",
+        "zero_or_tangent_parts": [
+          "pushrod 60"
+        ]
+      },
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.0,
+      "other_than_designated_seat": {
+        "closest": "clamshell 0",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "clamshell 0",
+        "lower_or_capped_gap_mm": 0.19989291749527027,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.19989291749527027,
+        "overlap_mm3": [],
+        "step": "barrel mortise insert",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [
+        [
+          0.11958446263574884,
+          "swept",
+          "pushrod 60"
+        ]
+      ],
+      "step": "barrel mortise insert",
+      "zero_or_tangent_parts": [
+        "pushrod 60"
+      ]
+    },
+    {
+      "after_0p065_lift": {
+        "closest": "pushrod 60",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "pushrod 60",
+        "lower_or_capped_gap_mm": 0.0,
+        "other_parts": 330,
+        "other_stock_gap_mm": 0.0,
+        "overlap_mm3": [
+          [
+            0.06406219634204835,
+            "swept",
+            "pushrod 60"
+          ]
+        ],
+        "step": "rotating hollow nut",
+        "zero_or_tangent_parts": [
+          "pushrod 60"
+        ]
+      },
+      "closest": "pushrod 60",
+      "designated_seating_faces": [],
+      "limiting_nonworking": "pushrod 60",
+      "lower_or_capped_gap_mm": 0.0,
+      "other_parts": 330,
+      "other_stock_gap_mm": 0.0,
+      "other_than_designated_seat": {
+        "closest": "nut insert rear shoulder",
+        "designated_seating_faces": [],
+        "limiting_nonworking": "nut insert rear shoulder",
+        "lower_or_capped_gap_mm": 0.019999999999999574,
+        "other_parts": 329,
+        "other_stock_gap_mm": 0.019999999999999574,
+        "overlap_mm3": [],
+        "step": "rotating hollow nut",
+        "zero_or_tangent_parts": []
+      },
+      "overlap_mm3": [
+        [
+          0.06406219634204854,
+          "swept",
+          "pushrod 60"
+        ]
+      ],
+      "step": "rotating hollow nut",
+      "zero_or_tangent_parts": [
+        "pushrod 60"
+      ]
+    }
+  ],
+  "signed_torques_Nmm": [
+    23.266482971566376,
+    23.016331744515316
+  ],
+  "straight_forward_finger_fits": false,
+  "unintended_registered_findings": 0,
+  "whole_system_positive_poweroff": false
+}

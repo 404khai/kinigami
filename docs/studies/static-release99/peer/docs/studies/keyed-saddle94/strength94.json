@@ -1,0 +1,164 @@
+{
+  "assumptions": "Module .16 spur 20 deg; trial E200 GPa nu=.30, 20deg full-depth empirical y=.154-.912/z for comparison only. Relieved roots, unequal tooth sharing and actual profile not captured. Pitch Hertz ideal single normal line contact. Shaft screen gross solid cylinders, two transverse force components, static simply supported; enumerates finite band extremes, not stress concentrations, local web strength, fatigue or a solver-native acceptance result. Pin bending isolates the two bearing lines and ground-pad reactions; no allowance for local edge or jetting pressure.",
+  "label": "exploratory",
+  "rows": [
+    {
+      "relay_gross_VM_M_T_and_stations": [
+        60.01716945939081,
+        37.90910887199387,
+        32.07352484405065,
+        -35.74,
+        -28.64,
+        -34.580000000000005,
+        -32.8,
+        -32.8
+      ],
+      "station_edge_idler_pin_gross_bending_MPa_M_and_stations": {
+        "24T": [
+          318.1439960013008,
+          13.176722996473366,
+          -31.35,
+          -31.35,
+          -32.8,
+          -31.495,
+          -33.06,
+          -31.03,
+          -31.495
+        ],
+        "split 27T": [
+          109.42811940696657,
+          4.53223708626805,
+          -37.42,
+          -35.18,
+          -37.36,
+          -34.64,
+          -37.74,
+          -34.26,
+          -37.36
+        ]
+      },
+      "teeth": [
+        {
+          "face_mm": 0.5999999999999943,
+          "lewis_nominal_MPa": 329.8172747043555,
+          "pitch_line_Hertz_MPa": 1468.9959292883912,
+          "tangent_N": 10.278623150202945,
+          "teeth": [
+            18,
+            27
+          ]
+        },
+        {
+          "face_mm": 0.5999999999999943,
+          "lewis_nominal_MPa": 216.81067965910339,
+          "pitch_line_Hertz_MPa": 1004.8207467186018,
+          "tangent_N": 7.861158050012414,
+          "teeth": [
+            27,
+            51
+          ]
+        },
+        {
+          "face_mm": 1.4499999999999957,
+          "lewis_nominal_MPa": 241.92250514572638,
+          "pitch_line_Hertz_MPa": 1289.189257520503,
+          "tangent_N": 18.22025990529498,
+          "teeth": [
+            18,
+            24
+          ]
+        },
+        {
+          "face_mm": 1.4499999999999957,
+          "lewis_nominal_MPa": 158.68254552741757,
+          "pitch_line_Hertz_MPa": 881.037435141491,
+          "tangent_N": 13.416060419713455,
+          "teeth": [
+            24,
+            50
+          ]
+        }
+      ],
+      "thrust_N": 35.0
+    },
+    {
+      "relay_gross_VM_M_T_and_stations": [
+        91.70966448648966,
+        57.9272845911993,
+        49.01017873455761,
+        -35.74,
+        -28.64,
+        -34.580000000000005,
+        -32.8,
+        -32.8
+      ],
+      "station_edge_idler_pin_gross_bending_MPa_M_and_stations": {
+        "24T": [
+          486.1422055469017,
+          20.13478569421109,
+          -31.35,
+          -31.35,
+          -32.8,
+          -31.495,
+          -33.06,
+          -31.03,
+          -31.495
+        ],
+        "split 27T": [
+          167.21241948923947,
+          6.9255172527939335,
+          -37.42,
+          -35.18,
+          -37.36,
+          -34.64,
+          -37.74,
+          -34.26,
+          -37.36
+        ]
+      },
+      "teeth": [
+        {
+          "face_mm": 0.5999999999999943,
+          "lewis_nominal_MPa": 503.97964244966664,
+          "pitch_line_Hertz_MPa": 1815.8935665120816,
+          "tangent_N": 15.70632352340439,
+          "teeth": [
+            18,
+            27
+          ]
+        },
+        {
+          "face_mm": 0.5999999999999943,
+          "lewis_nominal_MPa": 331.2991077008047,
+          "pitch_line_Hertz_MPa": 1242.1052319376188,
+          "tangent_N": 12.012298709450395,
+          "teeth": [
+            27,
+            51
+          ]
+        },
+        {
+          "face_mm": 1.4499999999999957,
+          "lewis_nominal_MPa": 369.67141200582097,
+          "pitch_line_Hertz_MPa": 1593.626253193232,
+          "tangent_N": 27.841598292999596,
+          "teeth": [
+            18,
+            24
+          ]
+        },
+        {
+          "face_mm": 1.4499999999999957,
+          "lewis_nominal_MPa": 242.47599713992415,
+          "pitch_line_Hertz_MPa": 1089.0909759734639,
+          "tangent_N": 20.50050695334614,
+          "teeth": [
+            24,
+            50
+          ]
+        }
+      ],
+      "thrust_N": 53.482
+    }
+  ]
+}

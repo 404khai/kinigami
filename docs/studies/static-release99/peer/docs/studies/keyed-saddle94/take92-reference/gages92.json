@@ -1,0 +1,347 @@
+{
+  "distal_optical_ray": {
+    "pilot": {
+      "near_solid_mm3": 0.0014677405671151217,
+      "other_static_obstructions": {},
+      "withdrawn_solid_mm3": 0.0
+    },
+    "primary": {
+      "near_solid_mm3": 0.0015655929971112091,
+      "other_static_obstructions": {},
+      "withdrawn_solid_mm3": 0.0
+    }
+  },
+  "full_land_if_each_axial_withdrawal_at_least_mm": 0.193,
+  "label": "exploratory",
+  "legal": [
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.031999999900001,
+      "parts": [
+        "transfer primary pill",
+        "transfer pilot pill"
+      ]
+    },
+    {
+      "cells": 166,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.0006758065591861797,
+      "parts": [
+        "transfer primary pill",
+        "transfer spacer"
+      ]
+    },
+    {
+      "cells": 13,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.0027499998999974892,
+      "parts": [
+        "transfer primary pill",
+        "transfer keeper"
+      ]
+    },
+    {
+      "cells": 17,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.004624999899997116,
+      "parts": [
+        "transfer primary pill",
+        "transfer guide block"
+      ]
+    },
+    {
+      "cells": 152,
+      "first_unclosed": [],
+      "lower_gap_mm": 2.9598896992697604e-05,
+      "parts": [
+        "transfer primary pill",
+        "sleeve index pin"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.13862051841269385,
+      "parts": [
+        "transfer primary pill",
+        "stop pilot"
+      ]
+    },
+    {
+      "cells": 166,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.0006758065591861728,
+      "parts": [
+        "transfer pilot pill",
+        "transfer spacer"
+      ]
+    },
+    {
+      "cells": 13,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.0027499998999974892,
+      "parts": [
+        "transfer pilot pill",
+        "transfer keeper"
+      ]
+    },
+    {
+      "cells": 28,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.004311523337497122,
+      "parts": [
+        "transfer pilot pill",
+        "transfer guide block"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.5,
+      "parts": [
+        "transfer pilot pill",
+        "sleeve index pin"
+      ]
+    },
+    {
+      "cells": 219,
+      "first_unclosed": [],
+      "lower_gap_mm": 4.018503655826844e-06,
+      "parts": [
+        "transfer pilot pill",
+        "stop pilot"
+      ]
+    },
+    {
+      "cells": 29,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.005937499899999563,
+      "parts": [
+        "transfer spacer",
+        "transfer keeper"
+      ]
+    },
+    {
+      "cells": 32,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.005624999899998338,
+      "parts": [
+        "transfer spacer",
+        "transfer guide block"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.28790097964703953,
+      "parts": [
+        "transfer spacer",
+        "sleeve index pin"
+      ]
+    },
+    {
+      "cells": 11,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.0025449962489068056,
+      "parts": [
+        "transfer spacer",
+        "stop pilot"
+      ]
+    },
+    {
+      "cells": 41,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.006968749899999314,
+      "parts": [
+        "transfer keeper",
+        "transfer guide block"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.04393595317535626,
+      "parts": [
+        "transfer keeper",
+        "sleeve index pin"
+      ]
+    },
+    {
+      "cells": 12,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.172830676188802,
+      "parts": [
+        "transfer keeper",
+        "stop pilot"
+      ]
+    },
+    {
+      "cells": 23,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.035080749296422784,
+      "parts": [
+        "transfer guide block",
+        "sleeve index pin"
+      ]
+    },
+    {
+      "cells": 16,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.04727047588068167,
+      "parts": [
+        "transfer guide block",
+        "stop pilot"
+      ]
+    },
+    {
+      "cells": 10,
+      "first_unclosed": [],
+      "lower_gap_mm": 0.5,
+      "parts": [
+        "sleeve index pin",
+        "stop pilot"
+      ]
+    }
+  ],
+  "limits": "Keyed kinematic model in straight guides. No measured finite guide tilt, wear, jam strength, spacer/keeper power-fail holding, actuator, optical or force calibration. Square dog is not an independently actuated or held power-loss brake. Pin depth measures axial engagement, not a loaded circumferential flank. Once the spacer leaves, both clear is physically possible. Reverse clearance and loaded escape are not solved.",
+  "minimum_remaining_axial_projection_past_flange_rear_at_that_threshold": 0.227,
+  "motion_path_theta_authorization_bar": [
+    [
+      -73,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      58,
+      0,
+      0
+    ],
+    [
+      61,
+      0,
+      1
+    ],
+    [
+      117,
+      0,
+      1
+    ],
+    [
+      117,
+      1,
+      1
+    ],
+    [
+      117,
+      2,
+      1
+    ],
+    [
+      117,
+      3,
+      1
+    ],
+    [
+      117.5,
+      3,
+      1
+    ],
+    [
+      121,
+      3,
+      1
+    ],
+    [
+      176,
+      3,
+      1
+    ]
+  ],
+  "negative_controls": [
+    [
+      "keeper retained",
+      0.005472000000000123
+    ],
+    [
+      "B jammed out",
+      0.0033613069955426974
+    ],
+    [
+      "positive dog rotation into ground stop",
+      0.00010044235316950398
+    ],
+    [
+      "unauthorized keeper lift",
+      0.00024226680644060688
+    ]
+  ],
+  "primary_at_prescribed_q_minus_0360": {
+    "new_gap_and_overlap": [
+      0.05740838269335123,
+      0.0
+    ],
+    "old_control": [
+      0.0,
+      2.5973862675357344e-05
+    ]
+  },
+  "rotary_guard": [
+    {
+      "cells": 3,
+      "first_unclosed": [],
+      "part": "transfer primary pill",
+      "turning_lower_mm": 0.09770565101168624,
+      "unlatched_vs_conservative_sweep_gap": 0.5
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "part": "transfer pilot pill",
+      "turning_lower_mm": 0.23138255354633985,
+      "unlatched_vs_conservative_sweep_gap": 0.5
+    },
+    {
+      "cells": 4,
+      "first_unclosed": [],
+      "part": "transfer spacer",
+      "turning_lower_mm": 0.04222695908898978,
+      "unlatched_vs_conservative_sweep_gap": 0.5
+    },
+    {
+      "cells": 7,
+      "first_unclosed": [],
+      "part": "transfer keeper",
+      "turning_lower_mm": 0.0046830291810361566,
+      "unlatched_vs_conservative_sweep_gap": 0.16600713849547558
+    },
+    {
+      "cells": 64,
+      "first_unclosed": [],
+      "part": "transfer guide block",
+      "turning_lower_mm": 0.005687389619527288,
+      "unlatched_vs_conservative_sweep_gap": 0.013992504224666046
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "part": "sleeve index pin",
+      "turning_lower_mm": 0.5000000000000001,
+      "unlatched_vs_conservative_sweep_gap": 0.5
+    },
+    {
+      "cells": 1,
+      "first_unclosed": [],
+      "part": "stop pilot",
+      "turning_lower_mm": 0.5000000000000001,
+      "unlatched_vs_conservative_sweep_gap": 0.5
+    }
+  ],
+  "straight_guide_land_excess_mm": 0.1771701105883663,
+  "withdrawn_spacer_clearance_mm": 0.06282988941163392
+}

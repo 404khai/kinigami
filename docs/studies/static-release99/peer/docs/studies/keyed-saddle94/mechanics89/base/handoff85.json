@@ -1,0 +1,197 @@
+{
+  "label": "exploratory",
+  "inputs": {
+    "mu": 0.23,
+    "thread_mean_d": 17.675,
+    "ratio": 7.285714285714286,
+    "free_axis_drift": 0.1400967741935484,
+    "supported_axis_drift": 0.05299999999999999,
+    "output_drag_allowance_Nmm": 5,
+    "net_seat_allowance_Nmm": 4,
+    "cam_clearance_oracle": false
+  },
+  "dry_rows": {
+    "service": {
+      "F": 33.811105155645166,
+      "raise_thread_Nmm": 82.24442230478822,
+      "lower_thread_Nmm": 76.48363055029645,
+      "mu0_Nmm": 2.6906022584603977,
+      "main_nut_with_drag_and_seat_Nmm": 91.24442230478822,
+      "gearhead_by_mesh": {
+        "0.84": 17.749070631961608,
+        "0.88": 16.172190389865843,
+        "0.92": 14.796484213034155
+      },
+      "motor_shaft_at_0p60_gearbox_0p84_mesh_Nmm": 0.11555384526016672,
+      "min_gearbox_efficiency_at_0p156Nmm": 0.4444378663852566
+    },
+    "table": {
+      "F": 43.169282310195435,
+      "raise_thread_Nmm": 105.00788627199161,
+      "lower_thread_Nmm": 97.6526328889658,
+      "mu0_Nmm": 3.435302334698559,
+      "main_nut_with_drag_and_seat_Nmm": 114.00788627199161,
+      "gearhead_by_mesh": {
+        "0.84": 22.177070936817547,
+        "0.88": 20.206793973422595,
+        "0.92": 18.487879552242976
+      },
+      "motor_shaft_at_0p60_gearbox_0p84_mesh_Nmm": 0.1443819722449059,
+      "min_gearbox_efficiency_at_0p156Nmm": 0.5553152778650227
+    },
+    "fault": {
+      "F": 34.652462263272575,
+      "raise_thread_Nmm": 84.29099632093777,
+      "lower_thread_Nmm": 78.3868527574504,
+      "mu0_Nmm": 2.757555329752599,
+      "main_nut_with_drag_and_seat_Nmm": 93.29099632093777,
+      "gearhead_by_mesh": {
+        "0.84": 18.14717482122195,
+        "0.88": 16.53492581851008,
+        "0.92": 15.128363130735117
+      },
+      "motor_shaft_at_0p60_gearbox_0p84_mesh_Nmm": 0.11814566940899705,
+      "min_gearbox_efficiency_at_0p156Nmm": 0.4544064208038348
+    },
+    "45N_sensitivity": {
+      "F": 45.0,
+      "raise_thread_Nmm": 109.46104798049004,
+      "lower_thread_Nmm": 101.7938739038436,
+      "mu0_Nmm": 3.580986219567645,
+      "main_nut_with_drag_and_seat_Nmm": 118.46104798049004,
+      "gearhead_by_mesh": {
+        "0.84": 23.043309986867815,
+        "0.88": 20.99607376902625,
+        "0.92": 19.210018344439895
+      },
+      "motor_shaft_at_0p60_gearbox_0p84_mesh_Nmm": 0.15002154939367068,
+      "min_gearbox_efficiency_at_0p156Nmm": 0.5770059592064256
+    }
+  },
+  "stop_seated_q_range": [
+    -0.07100487208224338,
+    0.0709969843324023
+  ],
+  "primary_permitted_actual_q": [
+    -0.17,
+    0.12
+  ],
+  "primary_clearance_with_one_bush": 0.03186508152010556,
+  "stop_insertion_actual_q": [
+    -0.46,
+    -0.25
+  ],
+  "stop_insertion_clearance": 0.07447333934262357,
+  "stop_withdraw_actual_q": [
+    -0.235,
+    -0.185
+  ],
+  "stop_withdraw_clearance": 0.026241916861456063,
+  "guaranteed_shortfall_mm": 0.09899512791775664,
+  "guaranteed_shortfall_deg": 0.42014837200334554,
+  "partial_samples_one_bush": [
+    {
+      "indicated_q": -0.4,
+      "lower_gap": -0.21017369353324142,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    },
+    {
+      "indicated_q": -0.36,
+      "lower_gap": -0.170157316484561,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    },
+    {
+      "indicated_q": -0.26,
+      "lower_gap": -0.07012886353776424,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    },
+    {
+      "indicated_q": -0.22,
+      "lower_gap": -0.03012257867063632,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    },
+    {
+      "indicated_q": -0.2,
+      "lower_gap": -0.010121077873723412,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    },
+    {
+      "indicated_q": -0.18,
+      "lower_gap": 0.009878040814803639,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": -0.17,
+      "lower_gap": 0.019875365895254373,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": -0.1,
+      "lower_gap": 0.0464386252192768,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": 0.0,
+      "lower_gap": 0.04689789247206541,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": 0.1,
+      "lower_gap": 0.0464386252192768,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": 0.16,
+      "lower_gap": 0.029867948759744314,
+      "zero_normal_proved": true,
+      "flange_side_upper_if_supported": 0.0
+    },
+    {
+      "indicated_q": 0.22,
+      "lower_gap": -0.03012257867063632,
+      "zero_normal_proved": false,
+      "flange_side_upper_if_supported": null
+    }
+  ],
+  "nominal_reseat_to_stop_deg": 1.5280685946107544,
+  "worst_mu0_primary_backlash_deg": 3.658307877964014,
+  "worst_mu0_primary_axial_slack_mm": 0.0050809831638389084,
+  "cone_min_tangential_lever_mm": 9.855576357235922,
+  "max_seating_normal_N": 23.63353369891652,
+  "max_full_flange_projected_bearing_MPa": 7.877844566305506,
+  "max_unassisted_residual_normal_N": 11.106509047552983,
+  "partial_torque_loss": [
+    {
+      "takeover_fraction": 0,
+      "max_not_yet_unloaded_N": 11.106509047552983
+    },
+    {
+      "takeover_fraction": 0.5,
+      "max_not_yet_unloaded_N": 5.553254523776491
+    },
+    {
+      "takeover_fraction": 0.9,
+      "max_not_yet_unloaded_N": 1.1106509047552982
+    },
+    {
+      "takeover_fraction": 0.99,
+      "max_not_yet_unloaded_N": 0.11106509047552991
+    },
+    {
+      "takeover_fraction": 1.0,
+      "max_not_yet_unloaded_N": 0.0
+    }
+  ],
+  "direct_45N_straight_hole_flank_to_flank_deg": 0.4244134241560256,
+  "powered_carry_no_passive_retention_midtravel": true
+}

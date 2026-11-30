@@ -771,3 +771,20 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
   - **Drive ratios at `137.57 g` (`W = 1.3491 N`, vs `23.96 N*mm` 0615/06-1 rating):** Sleeve (2x ratio): `17.44 / 21.80 / 17.83 N*mm` (service/table/fault); Selector (`15:1`): `13.24 / 17.41 / 19.28 N*mm` (rolling/plain/all-mesh); Ejector (`10:1`): `22.06 / 21.85 N*mm`; Yaw (`102:9`): `217.24 N*mm` output vs `51.27 N*mm` 1-unit cantilever lift (`4.24x` margin).
   - **G4 peak power:** `14,250 mW` all-simultaneous peak vs `26,640 mW` rated continuous discharge (`1S 240 mAh 30C` LiPo, `1.87x` margin).
   - All major exploratory blockers from Takes 81–97 now have verified quantitative closures at the true `137.57 g` mass inside `Ø59.9896 mm`; ready for the formal Q101 revision decision and `cand-d v8` promotion sequence (run 12 remains the latest official result).
+
+### Take 98 — forward-key catch stop and 9.964:1 ejector train packaging (exploratory)
+
+- **Graft:** `archive-takes98-99` (from `80013fa`; source archive from packaging session `25f59925`). Archive: `docs/studies/forward-key98/` (22/22 JSONs byte-identical across two clean replays; 199/199 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; forward key does not provide installed power-off retention; 9.964:1 ejector train packages inside Ø59.989588 mm (137.540 g) with tight cell-cassette clearance.**
+  - **Catch stop & forward pre-stroke:** Straight finger hits lock bushing; routed key stops catch after `1.51°` only while crosshead is held (unpowered screw can withdraw key, independent selector still reaches `121°` ramp). Moving host ring aft clears key at `+0.944 mm` before guest boss contact at `+1.150 mm`, cutting guest throw from `7.50` to `6.95 mm` and blocking assembled M18 extraction.
+  - **9.964:1 ejector train:** Both signed dry-load bounds drop below `23.96 N*mm` (`23.266` / `23.016 N*mm`), requiring bearing-seat relief and leaving `0.0156 mm` to cell cassette.
+  - **Sweeps:** Both lid pulls and `50/50` rigid cage checks pass; `73,153` internal pairs audited (`660` contact/unresolved) and `146,689` registered inter-Kin pairs have zero unintended collisions.
+
+### Take 99 — quasistatic tabletop separation, μ=0 retention, actual-mass drives & Variant B FE (exploratory)
+
+- **Graft:** `archive-takes98-99` (from `80013fa`; source archive from mechanics session `709fe37b`). Archive: `docs/studies/static-release99/` (8/8 JSONs byte-identical in clean replay; 241/241 `SHA256SUMS` verified).
+- **Outcome:** **Exploratory; keep G6 failed. The packaged Take 98 coaxial tri-roller route cannot guarantee quasistatic tabletop separation or two-sign power-off retention at `137.7 g` (rejects this revision, not every Ø60 mm design).**
+  - **Quasistatic separation:** Centered axial-only path clears through `6.95 mm`, but after pilot exit an allowed `137.7 g` tabletop wrench requires `63.70 N` lateral support while `20 N` compression supplies only `4.60 N` dry (**59.10 N unsupported**; `63.70 N` at `μ = 0`). Actual `8.53°` taper resists dry exit while touching; steeper taper gives nothing after contact ends. No velocity credit.
+  - **Power-off retention:** Pilot keeps `0.315 mm` nominal far-bush overlap at `125.74°`, but at `μ = 0` **2.697 free screw turns** clear the forward key before ring contact, permitting catch and pin release without a positive authorization stop.
+  - **Actual-mass (`137.7 g`) drives:** Against `23.96 N*mm`, table sleeve bound is `26.95 N*mm`, selector primary/pilot `21.39/19.56 N*mm`, packaged ejector `23.28/23.03 N*mm` (`24.78/24.52 N*mm` with added nut load).
+  - **Variant B joint FE:** Best-case bronze/steel pressure `40.32–43.02 MPa` (`7.82 MPa` steel/7075 tenons), but assigned-load FE peaks hit **690 MPa** H1025 steel, **361 MPa** C95400 bronze, and **81 MPa** 7075 aluminum (steel and bronze miss `2×` yield comparison).

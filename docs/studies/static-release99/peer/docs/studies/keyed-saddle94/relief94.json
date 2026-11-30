@@ -1,0 +1,220 @@
+{
+  "label": "exploratory",
+  "source": "Take 85 rocking transform about an ideal rim. These are three finite-solid comparison poses, not an angular sweep of the complete Kin. Slot ligament, loaded three-contact path, pilot and wear remain open.",
+  "variant_rows": {
+    "installed tapered and relieved": [
+      {
+        "after_takeup_mm": 1.75,
+        "azimuth_deg": 0.0,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.0167115977037039,
+            "positive_common_volume_mm3": 0.0
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.302213657583723,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 0": {
+            "min_gap_mm": 0.06280921635802128,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.81,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 8.0
+      },
+      {
+        "after_takeup_mm": 0.9,
+        "azimuth_deg": 34.30778784471597,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.003853442128632612,
+            "positive_common_volume_mm3": 0.0
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.21798708294839395,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 0": {
+            "min_gap_mm": 0.26140723276729105,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.6335074763761107,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 7.0
+      },
+      {
+        "after_takeup_mm": 1.75,
+        "azimuth_deg": 34.30778784471597,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.0,
+            "positive_common_volume_mm3": 0.04642812146717313
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.12060539514724399,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 0": {
+            "min_gap_mm": 0.18354550695615382,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.81,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 8.0
+      }
+    ],
+    "plain guest flats, same rebuilt cage": [
+      {
+        "after_takeup_mm": 1.75,
+        "azimuth_deg": 0.0,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.016711597703703743,
+            "positive_common_volume_mm3": 0.0
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.17804498129953544,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 0": {
+            "min_gap_mm": 0.06280921635802085,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.81,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 8.0
+      },
+      {
+        "after_takeup_mm": 0.9,
+        "azimuth_deg": 34.30778784471597,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.003853442128632,
+            "positive_common_volume_mm3": 0.0
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.07730544600060456,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 0": {
+            "min_gap_mm": 0.26140723276729105,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.48428204967880534,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 7.0
+      },
+      {
+        "after_takeup_mm": 1.75,
+        "azimuth_deg": 34.30778784471597,
+        "head_against": {
+          "V plate": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "pilot": {
+            "min_gap_mm": 0.0,
+            "positive_common_volume_mm3": 0.04642812146717356
+          },
+          "rail-free cage": {
+            "min_gap_mm": 0.0,
+            "positive_common_volume_mm3": 0.0020098122467490237
+          },
+          "roller 0": {
+            "min_gap_mm": 0.18354550695615382,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 120": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "roller 240": {
+            "min_gap_mm": 0.81,
+            "positive_common_volume_mm3": 0.0
+          },
+          "slotted sleeve and skirt": {
+            "support_plane_lower_mm": 0.81,
+            "unresolved": false
+          }
+        },
+        "tilt_deg": 8.0
+      }
+    ]
+  }
+}

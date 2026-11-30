@@ -1,0 +1,75 @@
+{
+  "aluminum_tenon_feasible_uniform_pressure": {
+    "max_equilibrium_residual": 2.1316282072803006e-14,
+    "nonzero_patches": 36,
+    "peak_uniform_patch_MPa": 8.941434878697773,
+    "total_patches": 128
+  },
+  "joint": "Station 1: B width only near barrel OD, curved top; four axially inserted tenons and screw envelopes. Original 93 flat-top numeric ratios do not apply.",
+  "label": "exploratory",
+  "limit": "An equilibrated pressure distribution is possible; equal geometry does not ensure it develops. Yield/contact peak, imposed fit, assembly, six-axis loading, fatigue and installed 2x margin are not proved.",
+  "max_radius_mm": 10.55,
+  "minimum_wall_normal_lower_mm": 0.3498126056167276,
+  "radial_tangential_load_N": [
+    0.0,
+    -32.53086866545892,
+    14.810106739564297
+  ],
+  "reference_xyz_mm": [
+    -10.21,
+    3.64,
+    0.0
+  ],
+  "steel_bronze_feasible_uniform_pressure_MPa": [
+    {
+      "MPa": 19.118186176884112,
+      "cells": 88,
+      "div": 0,
+      "max_residual": 3.699818229563334e-13
+    },
+    {
+      "MPa": 18.77143104938437,
+      "cells": 352,
+      "div": 1,
+      "max_residual": 6.41301456383303e-11
+    },
+    {
+      "MPa": 18.6982758350742,
+      "cells": 1408,
+      "div": 2,
+      "max_residual": 2.270718335584121e-13
+    },
+    {
+      "MPa": 18.67978895353531,
+      "cells": 5632,
+      "div": 3,
+      "max_residual": 4.263256414560601e-14
+    }
+  ],
+  "steel_bronze_relaxed_lower_MPa": [
+    {
+      "MPa": 13.093211561688763,
+      "cells": 88,
+      "div": 0,
+      "max_residual": 9.183764859699295e-13
+    },
+    {
+      "MPa": 15.086673074660913,
+      "cells": 352,
+      "div": 1,
+      "max_residual": 1.3877787807814457e-13
+    },
+    {
+      "MPa": 16.64682940667349,
+      "cells": 1408,
+      "div": 2,
+      "max_residual": 8.526512829121202e-14
+    },
+    {
+      "MPa": 17.57752827365607,
+      "cells": 5632,
+      "div": 3,
+      "max_residual": 6.110667527536862e-13
+    }
+  ]
+}

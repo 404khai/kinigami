@@ -1,0 +1,32 @@
+{
+  "centered_push": {
+    "certified_cells": 317,
+    "critical_cell": [
+      "guest ball and stem 60",
+      "barrel",
+      0.044116210937500004,
+      0.047509765625000006
+    ],
+    "nonboss_minimum_gap_lower_mm": 0.00010295535432469096,
+    "pairs_in_broadphase": 28,
+    "travel_mm": 6.95
+  },
+  "final_ring_to_boss_gap_on_backoff_mm": 0.2,
+  "fixed_pilot_end_x_mm": 0.0,
+  "full_stroke_pin_tip_x_mm": 0.1900000000000004,
+  "full_stroke_ring_to_pin_gap_mm": 0.823594379385007,
+  "label": "exploratory",
+  "note": "All frozen local guest solids versus all modeled host solids. Continuous distance certificate at fixed orientation and level center; ideal body support required to keep the guest still through backoff. No passive capture, ground load path, packaging of other poses, velocity or elastic-margin credit.",
+  "unloaded_held_guest_first_backoff": {
+    "certified_cells": 4,
+    "critical_cell": [
+      "guest tri-flat pin",
+      "annular ejector",
+      0.0,
+      0.2
+    ],
+    "nonboss_minimum_gap_lower_mm": 0.02,
+    "pairs_in_broadphase": 4,
+    "travel_mm": 0.2
+  }
+}
