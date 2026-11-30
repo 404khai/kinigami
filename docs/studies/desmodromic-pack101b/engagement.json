@@ -1,0 +1,76 @@
+{
+ "held_driver_output_angular_error": {
+  "worm bevel | motor bevel": [
+   {
+    "first_positive_deg": 0.99151611328125,
+    "half_pitch_vol": 0.14192459,
+    "last_no_volume_deg": 0.990142822265625,
+    "sign": -1
+   },
+   {
+    "first_positive_deg": 0.99151611328125,
+    "half_pitch_vol": 0.14192459,
+    "last_no_volume_deg": 0.990142822265625,
+    "sign": 1
+   }
+  ],
+  "worm thread | wheel 108": [
+   {
+    "first_positive_deg": 0.06510416666666667,
+    "half_pitch_vol": 0.89953887,
+    "last_no_volume_deg": 0.06490071614583334,
+    "sign": -1
+   },
+   {
+    "first_positive_deg": 0.06510416666666667,
+    "half_pitch_vol": 0.89953887,
+    "last_no_volume_deg": 0.06490071614583334,
+    "sign": 1
+   }
+  ],
+  "yaw compound pinion | yaw output wheel": [
+   {
+    "first_positive_deg": 0.238494873046875,
+    "half_pitch_vol": 0.21048309,
+    "last_no_volume_deg": 0.238037109375,
+    "sign": -1
+   },
+   {
+    "first_positive_deg": 0.238494873046875,
+    "half_pitch_vol": 0.21048309,
+    "last_no_volume_deg": 0.238037109375,
+    "sign": 1
+   }
+  ],
+  "yaw pinion | yaw compound wheel": [
+   {
+    "first_positive_deg": 0.3216552734375,
+    "half_pitch_vol": 0.18038353,
+    "last_no_volume_deg": 0.321044921875,
+    "sign": -1
+   },
+   {
+    "first_positive_deg": 0.3216552734375,
+    "half_pitch_vol": 0.18038353,
+    "last_no_volume_deg": 0.321044921875,
+    "sign": 1
+   }
+  ]
+ },
+ "label": "exploratory",
+ "method": "Held input, varying output phase at PARK. Bisected onset of >1e-7 mm3 overlap, not preload, working backlash measurement or load capacity.",
+ "units": "degree, mm, mm3",
+ "within_rigid_group_min_distances": {
+  "MCU and driver packages": [
+   2.220360331117452
+  ],
+  "PCB standoffs": [
+   13.04,
+   15.04,
+   20.30079376266795,
+   20.30079376266795,
+   15.04,
+   13.04
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "base": "883ba8cce7b3dd684fd0cdfbb5955a6d668a7421",
+  "graft": "take101b-desmodromic-pack",
+  "label": "exploratory",
+  "replay_outputs_sha256": "a7c42fa5d0e0ac2d480e9ea7211319d8cfab6eee7208422e4cd4d6d3a8948f7f",
+  "replayed_files": 9,
+  "scope": "Finite nominal solid package, continuous sphere and conservative interval boxes; clashing package, no qualification."
+}

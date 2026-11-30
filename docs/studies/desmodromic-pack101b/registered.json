@@ -1,0 +1,9092 @@
+{
+ "aabb_candidates": 7956,
+ "distinct_narrow_queries": 604,
+ "evaluations": 1928205,
+ "label": "exploratory",
+ "names": [
+  "funnel and three dog guides",
+  "dog and axial pin 0",
+  "dog and axial pin 120",
+  "dog and axial pin 240",
+  "blind track plate",
+  "wheel 108",
+  "ejector fork and pins",
+  "fork slide and rear bridge",
+  "worm thread",
+  "worm shaft",
+  "worm bevel",
+  "motor bevel",
+  "coupler journal",
+  "coupler motor",
+  "cam front sleeve",
+  "drum rear journal",
+  "cam rear sleeve",
+  "worm bush 0",
+  "worm bush 1",
+  "coupler bush",
+  "front metal frame",
+  "coupler motor saddle",
+  "yaw pinion",
+  "yaw compound wheel",
+  "yaw compound pinion",
+  "yaw output wheel",
+  "yaw motor",
+  "yaw motor journal",
+  "idler journal",
+  "yaw spindle",
+  "pivot bottom bush",
+  "pivot top bush",
+  "idler bottom bush",
+  "idler top bush",
+  "pivot fork and idler bridge",
+  "yaw motor clamp",
+  "yoke",
+  "tail with three V keys",
+  "cell",
+  "PCB",
+  "cell cradle",
+  "PCB standoffs",
+  "MCU and driver packages",
+  "cam optical head",
+  "fork end switch",
+  "yaw readhead",
+  "head harness",
+  "motor harness",
+  "yaw harness",
+  "sensor harness",
+  "switch harness",
+  "cell leads",
+  "upper cover",
+  "lower cover",
+  "cover screw 0",
+  "cover screw 1",
+  "cover screw 2",
+  "cover screw 3",
+  "eject driving face crown",
+  "eject return face crown",
+  "crown strap 40",
+  "crown strap 220",
+  "machined chassis tie",
+  "frame screw 0",
+  "frame screw 1",
+  "worm thrust collar 0",
+  "worm thrust collar 1",
+  "yaw thrust collar",
+  "idler thrust collar"
+ ],
+ "peak_pairs": {
+  "front metal frame | lower cover": [
+   9.91296579,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "front metal frame | upper cover": [
+   11.17224846,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "funnel and three dog guides | lower cover": [
+   5.07008071,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "funnel and three dog guides | upper cover": [
+   9.89955325,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "lower cover | lower cover": [
+   11.01840109,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "lower cover | pivot fork and idler bridge": [
+   0.02306981,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "upper cover | pivot fork and idler bridge": [
+   0.02187391,
+   0.0,
+   -15.0,
+   -15.0
+  ],
+  "upper cover | upper cover": [
+   40.88888989,
+   0.0,
+   -15.0,
+   -15.0
+  ]
+ },
+ "poses": [
+  [
+   0.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.625,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.625,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.625,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.625,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   0.625,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   0.625,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   0.625,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   5.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   5.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   5.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   5.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   5.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   5.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   5.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   10.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   10.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   10.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   10.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   10.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   10.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   10.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   14.75,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   14.75,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   14.75,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   14.75,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   14.75,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   14.75,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   14.75,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.25,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.25,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.25,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.25,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   15.25,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   15.25,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   15.25,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   20.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   20.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   20.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   20.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   20.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   20.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   20.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   25.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   25.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   25.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   25.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   25.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   25.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   25.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   30.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   30.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   30.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   30.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   30.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   30.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   30.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   35.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   35.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   35.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   35.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   35.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   35.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   35.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   40.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   40.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   40.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   40.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   40.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   40.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   40.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   44.75,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   44.75,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   44.75,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   44.75,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   44.75,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   44.75,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   44.75,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   -15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.0,
+   -15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   -15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.0,
+   -15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   -15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   0.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.0,
+   0.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   0.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.0,
+   0.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   0.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   15.0,
+   -15.0,
+   36,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.0,
+   15.0,
+   -7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   15.0,
+   0.0,
+   19,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.0,
+   15.0,
+   7.5,
+   22,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.0,
+   15.0,
+   15.0,
+   33,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.25,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.25,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.25,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.25,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.25,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.25,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.25,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   -15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   -15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   -15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   -15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   -15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   0.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   0.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   0.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   0.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   0.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   15.0,
+   -15.0,
+   38,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     9.89955325
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     5.07008071
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     11.17224846
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     9.91296579
+    ],
+    [
+     "upper cover",
+     "pivot fork and idler bridge",
+     0.02187391
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     40.88888989
+    ],
+    [
+     "lower cover",
+     "pivot fork and idler bridge",
+     0.02306981
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     11.01840109
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   15.0,
+   -7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   15.0,
+   0.0,
+   20,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11294164
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17982309
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.21937891
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91345432
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   15.0,
+   7.5,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   45.40909090909091,
+   15.0,
+   15.0,
+   35,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     5.11259518
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.17955548
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     1.22030761
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     4.91684644
+    ]
+   ]
+  ],
+  [
+   50.0,
+   -15.0,
+   -15.0,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     0.20158687
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.20158687
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     2.12165537
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     2.12165537
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     21.58485525
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     8.67325103
+    ]
+   ]
+  ],
+  [
+   50.0,
+   -15.0,
+   -7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   -15.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   50.0,
+   -15.0,
+   7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   -15.0,
+   15.0,
+   24,
+   []
+  ],
+  [
+   50.0,
+   0.0,
+   -15.0,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     0.20158687
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.20158687
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     2.12165537
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     2.12165537
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     21.58485525
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     8.67325103
+    ]
+   ]
+  ],
+  [
+   50.0,
+   0.0,
+   -7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   0.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   50.0,
+   0.0,
+   7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   0.0,
+   15.0,
+   24,
+   []
+  ],
+  [
+   50.0,
+   15.0,
+   -15.0,
+   24,
+   [
+    [
+     "funnel and three dog guides",
+     "upper cover",
+     0.20158687
+    ],
+    [
+     "funnel and three dog guides",
+     "lower cover",
+     0.20158687
+    ],
+    [
+     "front metal frame",
+     "upper cover",
+     2.12165537
+    ],
+    [
+     "front metal frame",
+     "lower cover",
+     2.12165537
+    ],
+    [
+     "upper cover",
+     "upper cover",
+     21.58485525
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     8.67325103
+    ]
+   ]
+  ],
+  [
+   50.0,
+   15.0,
+   -7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   15.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   50.0,
+   15.0,
+   7.5,
+   18,
+   []
+  ],
+  [
+   50.0,
+   15.0,
+   15.0,
+   24,
+   []
+  ],
+  [
+   55.0,
+   -15.0,
+   -15.0,
+   19,
+   [
+    [
+     "upper cover",
+     "upper cover",
+     2.69728314
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     1.34631036
+    ]
+   ]
+  ],
+  [
+   55.0,
+   -15.0,
+   -7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   -15.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   55.0,
+   -15.0,
+   7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   -15.0,
+   15.0,
+   19,
+   []
+  ],
+  [
+   55.0,
+   0.0,
+   -15.0,
+   19,
+   [
+    [
+     "upper cover",
+     "upper cover",
+     2.69728314
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     1.34631036
+    ]
+   ]
+  ],
+  [
+   55.0,
+   0.0,
+   -7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   0.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   55.0,
+   0.0,
+   7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   0.0,
+   15.0,
+   19,
+   []
+  ],
+  [
+   55.0,
+   15.0,
+   -15.0,
+   19,
+   [
+    [
+     "upper cover",
+     "upper cover",
+     2.69728314
+    ],
+    [
+     "lower cover",
+     "lower cover",
+     1.34631036
+    ]
+   ]
+  ],
+  [
+   55.0,
+   15.0,
+   -7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   15.0,
+   0.0,
+   9,
+   []
+  ],
+  [
+   55.0,
+   15.0,
+   7.5,
+   15,
+   []
+  ],
+  [
+   55.0,
+   15.0,
+   15.0,
+   19,
+   []
+  ],
+  [
+   60.0,
+   -15.0,
+   -15.0,
+   17,
+   []
+  ],
+  [
+   60.0,
+   -15.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   -15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   60.0,
+   -15.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   -15.0,
+   15.0,
+   17,
+   []
+  ],
+  [
+   60.0,
+   0.0,
+   -15.0,
+   17,
+   []
+  ],
+  [
+   60.0,
+   0.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   0.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   60.0,
+   0.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   0.0,
+   15.0,
+   17,
+   []
+  ],
+  [
+   60.0,
+   15.0,
+   -15.0,
+   17,
+   []
+  ],
+  [
+   60.0,
+   15.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   60.0,
+   15.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   60.0,
+   15.0,
+   15.0,
+   17,
+   []
+  ],
+  [
+   65.0,
+   -15.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   65.0,
+   -15.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   -15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   65.0,
+   -15.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   -15.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   65.0,
+   0.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   65.0,
+   0.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   0.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   65.0,
+   0.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   0.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   65.0,
+   15.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   65.0,
+   15.0,
+   -7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   65.0,
+   15.0,
+   7.5,
+   13,
+   []
+  ],
+  [
+   65.0,
+   15.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   -15.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   -15.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   -15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   67.5,
+   -15.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   -15.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   0.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   0.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   0.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   67.5,
+   0.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   0.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   15.0,
+   -15.0,
+   16,
+   []
+  ],
+  [
+   67.5,
+   15.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   67.5,
+   15.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   67.5,
+   15.0,
+   15.0,
+   16,
+   []
+  ],
+  [
+   70.0,
+   -15.0,
+   -15.0,
+   13,
+   []
+  ],
+  [
+   70.0,
+   -15.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   -15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   70.0,
+   -15.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   -15.0,
+   15.0,
+   13,
+   []
+  ],
+  [
+   70.0,
+   0.0,
+   -15.0,
+   13,
+   []
+  ],
+  [
+   70.0,
+   0.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   0.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   70.0,
+   0.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   0.0,
+   15.0,
+   13,
+   []
+  ],
+  [
+   70.0,
+   15.0,
+   -15.0,
+   13,
+   []
+  ],
+  [
+   70.0,
+   15.0,
+   -7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   15.0,
+   0.0,
+   7,
+   []
+  ],
+  [
+   70.0,
+   15.0,
+   7.5,
+   7,
+   []
+  ],
+  [
+   70.0,
+   15.0,
+   15.0,
+   13,
+   []
+  ],
+  [
+   75.0,
+   -15.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   75.0,
+   -15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   -15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   75.0,
+   -15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   -15.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   75.0,
+   0.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   75.0,
+   0.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   0.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   75.0,
+   0.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   0.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   75.0,
+   15.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   75.0,
+   15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   75.0,
+   15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   75.0,
+   15.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   -15.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   -15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   -15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   80.0,
+   -15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   -15.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   0.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   0.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   0.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   80.0,
+   0.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   0.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   15.0,
+   -15.0,
+   10,
+   []
+  ],
+  [
+   80.0,
+   15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   80.0,
+   15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   80.0,
+   15.0,
+   15.0,
+   10,
+   []
+  ],
+  [
+   85.0,
+   -15.0,
+   -15.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   -15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   -15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   -15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   -15.0,
+   15.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   0.0,
+   -15.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   0.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   0.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   0.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   0.0,
+   15.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   15.0,
+   -15.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   15.0,
+   -7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   15.0,
+   0.0,
+   4,
+   []
+  ],
+  [
+   85.0,
+   15.0,
+   7.5,
+   4,
+   []
+  ],
+  [
+   85.0,
+   15.0,
+   15.0,
+   4,
+   []
+  ],
+  [
+   89.75,
+   -15.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   -15.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   -15.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   -15.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   -15.0,
+   15.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   0.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   0.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   0.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   0.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   0.0,
+   15.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   15.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   15.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   15.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   89.75,
+   15.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   89.75,
+   15.0,
+   15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   -15.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   -15.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   -15.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   -15.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   -15.0,
+   15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   0.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   0.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   0.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   0.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   0.0,
+   15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   15.0,
+   -15.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   15.0,
+   -7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   15.0,
+   0.0,
+   0,
+   []
+  ],
+  [
+   90.0,
+   15.0,
+   7.5,
+   0,
+   []
+  ],
+  [
+   90.0,
+   15.0,
+   15.0,
+   0,
+   []
+  ]
+ ],
+ "rows_format": "theta,host_yaw,guest_yaw,aabb_candidates,all_positive_overlaps (unlisted pairs <=1e-7 mm3 incl touching)",
+ "units": "mm, degrees, mm3"
+}
