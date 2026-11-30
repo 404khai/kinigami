@@ -328,3 +328,14 @@ cand-d v4 values:
 | cand-d v7 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
 
 **Survivors: none.** Cand-d v7: D 57.868 mm; 2,145 box pairs clear, mass 46.534 g; peak 9,635 mW against 26,640 mW source. The head's adverse ejection screen gives 1.20 N against 2.45 N required before internal drag at the 50 g design load. The declaration disclaims bounded independent release. The independent Q61 review passes, including its explicit comparison to CONRO's eject sequence and industrial tool changers; zero fictional highs and neither exclusion.
+
+# Gate 1 paper-gate run 13
+
+- Report: [run13-e6bbdb9-ReleaseSafe.json](run13-e6bbdb9-ReleaseSafe.json), clean tree `e6bbdb9`, ReleaseSafe, pinned Zig 0.17.0. Label: **exploratory**.
+- Unchanged `gate1-v1` SHA-256 `ffe135329340…ddbf`. Q101 → frozen candidate `e4e1357` → fresh independent reviews `e6bbdb9` → this evaluation. [Disposition: Q102](../../../docs/decisions/Q102-gate1-run13-disposition.md).
+
+| Candidate | Overall | G1 | G2 | G3 | G4 | G5 | G6 | G7 | G8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cand-d v8 | **fail** | pass | pass | pass | pass | pass | **fail** | pass | pass |
+
+**Survivors: none.** Cand-d v8: D 59.527 mm; 171 box pairs clear; mass 137.569 g; peak 14,250 mW against 26,640 mW source (1.87× margin); independent Q61/Q62 originality review passes (0 F1/F2 highs, both exclusions not_present). Independent G6 retention review (`retention-review-v8-r1.md`) fails on five concrete physical items: (1) Take 93/94 deadbolt lug misses the rotary catch axially by ≥7.547 mm and its -0.90 mm backward pre-stroke hits the bronze bush after 0.090 mm; (2) Take 95/96 ballistic 6D escape implies unphysical screw speed (~719k RPM) rather than quasistatic tabletop release; (3) actual guest pin taper (8.53°) is self-resisting at μ=0.23; (4) Takes 96–97 drive reductions (2× sleeve, 15:1 selector, 10:1 ejector) were algebraically scaled rather than packaged in 3D; and (5) Variant A mortise pressure (299.22 MPa) exceeds mating bronze yield (Variant B 97.48 MPa stays below).
