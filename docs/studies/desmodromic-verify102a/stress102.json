@@ -1,0 +1,458 @@
+{
+  "cases": [
+    {
+      "mass_g": 60.0,
+      "peak_axial_dog_N": 16.070653212441435,
+      "screens": {
+        "adverse_retract": {
+          "lewis_MPa_6mm": 40.48689243392823,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 17.888743565439153,
+            "L_mm": 6,
+            "N": 29.183350777054912,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.010870251303115992,
+            "p0_MPa": 284.85539126536924,
+            "torque_or_force_fraction_to_target": 0.5031096771596579,
+            "vm_centerline_MPa": 155.78690257310657
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 17.88874356543916,
+            "L_mm": 2.4494896983745527,
+            "N": 29.183350777054912,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.017012862850247834,
+            "p0_MPa": 445.8227844614992,
+            "torque_or_force_fraction_to_target": 0.20539366189252148,
+            "vm_centerline_MPa": 243.81968120474303
+          },
+          "torque_Nmm": 368.93680730417105
+        },
+        "full_motor": {
+          "lewis_MPa_6mm": 66.668841607565,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 29.456985696516114,
+            "L_mm": 6,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.013949023858213871,
+            "p0_MPa": 365.5347551866147,
+            "torque_or_force_fraction_to_target": 0.30553024307115156,
+            "vm_centerline_MPa": 199.91030199702783
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 29.456985696516078,
+            "L_mm": 2.4494896983745527,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.02183140234546381,
+            "p0_MPa": 572.0928140093832,
+            "torque_or_force_fraction_to_target": 0.12473219715744324,
+            "vm_centerline_MPa": 312.87653388952816
+          },
+          "torque_Nmm": 607.5198191489361
+        },
+        "no_direct_side": {
+          "convex_inner": {
+            "LR_for_target_mm2": 0.7280841629338309,
+            "L_mm": 2.02,
+            "N": 16.996582987890037,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.009395169880856546,
+            "p0_MPa": 570.1455451874995,
+            "torque_or_force_fraction_to_target": 2.474306690252044,
+            "vm_centerline_MPa": 317.86538724491743
+          },
+          "flat": {
+            "LR_for_target_mm2": 0.7280841629338313,
+            "L_mm": 2.02,
+            "N": 16.996582987890037,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.009948618220003374,
+            "p0_MPa": 538.4279641045782,
+            "torque_or_force_fraction_to_target": 2.774404530185583,
+            "vm_centerline_MPa": 300.1823214409406
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 0.7280841629338309,
+            "L_mm": 1.0,
+            "N": 16.996582987890037,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.01413964317316791,
+            "p0_MPa": 765.249918987384,
+            "torque_or_force_fraction_to_target": 1.3734675892007846,
+            "vm_centerline_MPa": 426.6392395613157
+          }
+        },
+        "nominal_retract": {
+          "lewis_MPa_6mm": 10.496606274503822,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 4.637824408440526,
+            "L_mm": 6,
+            "N": 7.566057172142401,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.005534862241596697,
+            "p0_MPa": 145.0412971573158,
+            "torque_or_force_fraction_to_target": 1.9405650596906188,
+            "vm_centerline_MPa": 79.32282527267989
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 4.6378244084405225,
+            "L_mm": 2.4494896983745527,
+            "N": 7.566057172142401,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.008662527625677572,
+            "p0_MPa": 227.00189971248582,
+            "torque_or_force_fraction_to_target": 0.7922323537896289,
+            "vm_centerline_MPa": 124.14693180749505
+          },
+          "torque_Nmm": 95.65032467641609
+        },
+        "one_pin_takes_extra": {
+          "convex_inner": {
+            "LR_for_target_mm2": 2.833711529192141,
+            "L_mm": 2.02,
+            "N": 66.15088697380733,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.018534960447756675,
+            "p0_MPa": 1124.7934059231222,
+            "torque_or_force_fraction_to_target": 0.6357399110160397,
+            "vm_centerline_MPa": 627.0905640886904
+          },
+          "flat": {
+            "LR_for_target_mm2": 2.83371152919214,
+            "L_mm": 2.02,
+            "N": 66.15088697380733,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.019626813304708727,
+            "p0_MPa": 1062.2203903922032,
+            "torque_or_force_fraction_to_target": 0.712846025147761,
+            "vm_centerline_MPa": 592.2050932107641
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 2.8337115291921386,
+            "L_mm": 1.0,
+            "N": 66.15088697380733,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.027894942857187226,
+            "p0_MPa": 1509.6988304576605,
+            "torque_or_force_fraction_to_target": 0.35289407185532734,
+            "vm_centerline_MPa": 841.6815801109317
+          }
+        }
+      }
+    },
+    {
+      "mass_g": 66.58171910659334,
+      "peak_axial_dog_N": 17.83352863417079,
+      "screens": {
+        "adverse_retract": {
+          "lewis_MPa_6mm": 44.92811499224449,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 19.851054987399152,
+            "L_mm": 6,
+            "N": 32.384627733784214,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.011450948496665343,
+            "p0_MPa": 300.0725855751076,
+            "torque_or_force_fraction_to_target": 0.4533764077381744,
+            "vm_centerline_MPa": 164.10915884790103
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 19.85105498739914,
+            "L_mm": 2.4494896983745527,
+            "N": 32.384627733784214,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.01792170308180228,
+            "p0_MPa": 469.6389808435405,
+            "torque_or_force_fraction_to_target": 0.18509014004011995,
+            "vm_centerline_MPa": 256.8447162899122
+          },
+          "torque_Nmm": 409.4074478668279
+        },
+        "full_motor": {
+          "lewis_MPa_6mm": 66.668841607565,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 29.456985696516114,
+            "L_mm": 6,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.013949023858213871,
+            "p0_MPa": 365.5347551866147,
+            "torque_or_force_fraction_to_target": 0.30553024307115156,
+            "vm_centerline_MPa": 199.91030199702783
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 29.456985696516078,
+            "L_mm": 2.4494896983745527,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.02183140234546381,
+            "p0_MPa": 572.0928140093832,
+            "torque_or_force_fraction_to_target": 0.12473219715744324,
+            "vm_centerline_MPa": 312.87653388952816
+          },
+          "torque_Nmm": 607.5198191489361
+        },
+        "no_direct_side": {
+          "convex_inner": {
+            "LR_for_target_mm2": 0.8079515870403247,
+            "L_mm": 2.02,
+            "N": 18.861028571193287,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.009897067089173053,
+            "p0_MPa": 600.6031591628213,
+            "torque_or_force_fraction_to_target": 2.22971715670858,
+            "vm_centerline_MPa": 334.84600095406785
+          },
+          "flat": {
+            "LR_for_target_mm2": 0.8079515870403245,
+            "L_mm": 2.02,
+            "N": 18.861028571193287,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.010480081064693439,
+            "p0_MPa": 567.1912004792877,
+            "torque_or_force_fraction_to_target": 2.5001498015489174,
+            "vm_centerline_MPa": 316.2182921607633
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 0.8079515870403248,
+            "L_mm": 1.0,
+            "N": 18.861028571193287,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.014894993797499305,
+            "p0_MPa": 806.1301588207042,
+            "torque_or_force_fraction_to_target": 1.2376979215588697,
+            "vm_centerline_MPa": 449.4306362055008
+          }
+        },
+        "nominal_retract": {
+          "lewis_MPa_6mm": 11.648034842358642,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 5.146572033808159,
+            "L_mm": 6,
+            "N": 8.396018223000185,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.005830538843797802,
+            "p0_MPa": 152.7895149178258,
+            "torque_or_force_fraction_to_target": 1.748736817609552,
+            "vm_centerline_MPa": 83.56031166888187
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 5.146572033808159,
+            "L_mm": 2.4494896983745527,
+            "N": 8.396018223000185,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.009125286520665835,
+            "p0_MPa": 239.12851596243627,
+            "torque_or_force_fraction_to_target": 0.7139188033171496,
+            "vm_centerline_MPa": 130.77895648457957
+          },
+          "torque_Nmm": 106.14271750099314
+        },
+        "one_pin_takes_extra": {
+          "convex_inner": {
+            "LR_for_target_mm2": 3.1445564177631002,
+            "L_mm": 2.02,
+            "N": 73.40732958570075,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.01952511230482324,
+            "p0_MPa": 1184.8807356387788,
+            "torque_or_force_fraction_to_target": 0.5728959115623843,
+            "vm_centerline_MPa": 660.5902248153191
+          },
+          "flat": {
+            "LR_for_target_mm2": 3.144556417763104,
+            "L_mm": 2.02,
+            "N": 73.40732958570075,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.0206752927820042,
+            "p0_MPa": 1118.9650214436338,
+            "torque_or_force_fraction_to_target": 0.6423799517761356,
+            "vm_centerline_MPa": 623.8411452249936
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 3.1445564177631034,
+            "L_mm": 1.0,
+            "N": 73.40732958570075,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.029385112180756113,
+            "p0_MPa": 1590.3481042881745,
+            "torque_or_force_fraction_to_target": 0.3180098771168989,
+            "vm_centerline_MPa": 886.6448581257187
+          }
+        }
+      }
+    },
+    {
+      "mass_g": 70.0,
+      "peak_axial_dog_N": 18.749095414515004,
+      "screens": {
+        "adverse_retract": {
+          "lewis_MPa_6mm": 47.23470783958293,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 20.87020082634566,
+            "L_mm": 6,
+            "N": 34.047242573230726,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.011741213337004145,
+            "p0_MPa": 307.6789878890622,
+            "torque_or_force_fraction_to_target": 0.43123686613685003,
+            "vm_centerline_MPa": 168.2690866307386
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 20.870200826345663,
+            "L_mm": 2.4494896983745527,
+            "N": 34.047242573230726,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.018375992111672047,
+            "p0_MPa": 481.54364392285885,
+            "torque_or_force_fraction_to_target": 0.17605171019359,
+            "vm_centerline_MPa": 263.3553551760679
+          },
+          "torque_Nmm": 430.42627518819944
+        },
+        "full_motor": {
+          "lewis_MPa_6mm": 66.668841607565,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 29.456985696516114,
+            "L_mm": 6,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.013949023858213871,
+            "p0_MPa": 365.5347551866147,
+            "torque_or_force_fraction_to_target": 0.30553024307115156,
+            "vm_centerline_MPa": 199.91030199702783
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 29.456985696516078,
+            "L_mm": 2.4494896983745527,
+            "N": 48.05555757850763,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.02183140234546381,
+            "p0_MPa": 572.0928140093832,
+            "torque_or_force_fraction_to_target": 0.12473219715744324,
+            "vm_centerline_MPa": 312.87653388952816
+          },
+          "torque_Nmm": 607.5198191489361
+        },
+        "no_direct_side": {
+          "convex_inner": {
+            "LR_for_target_mm2": 0.8494315234228027,
+            "L_mm": 2.02,
+            "N": 19.82934681920504,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.010147943302553789,
+            "p0_MPa": 615.8275731187609,
+            "torque_or_force_fraction_to_target": 2.1208343059303236,
+            "vm_centerline_MPa": 343.3338586222185
+          },
+          "flat": {
+            "LR_for_target_mm2": 0.8494315234228027,
+            "L_mm": 2.02,
+            "N": 19.82934681920504,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.010745735831882972,
+            "p0_MPa": 581.5686700222377,
+            "torque_or_force_fraction_to_target": 2.3780610258733588,
+            "vm_centerline_MPa": 324.23396458414226
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 0.8494315234228025,
+            "L_mm": 1.0,
+            "N": 19.82934681920504,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.01527256016221902,
+            "p0_MPa": 826.5643824058096,
+            "torque_or_force_fraction_to_target": 1.177257933600673,
+            "vm_centerline_MPa": 460.8230472271332
+          }
+        },
+        "nominal_retract": {
+          "lewis_MPa_6mm": 12.246040653587789,
+          "one_normal_tooth_full6": {
+            "LR_for_target_mm2": 5.410795143180615,
+            "L_mm": 6,
+            "N": 8.827066700832798,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.0059783344981994445,
+            "p0_MPa": 156.66250623954744,
+            "torque_or_force_fraction_to_target": 1.6633414797348156,
+            "vm_centerline_MPa": 85.67844367622537
+          },
+          "reachable_projected_width_sensitivity": {
+            "LR_for_target_mm2": 5.410795143180606,
+            "L_mm": 2.4494896983745527,
+            "N": 8.827066700832798,
+            "Rprime_mm": 1.5,
+            "halfwidth_mm": 0.009356599222468507,
+            "p0_MPa": 245.1900750137677,
+            "torque_or_force_fraction_to_target": 0.6790563032482537,
+            "vm_centerline_MPa": 134.09401225788304
+          },
+          "torque_Nmm": 111.59204545581873
+        },
+        "one_pin_takes_extra": {
+          "convex_inner": {
+            "LR_for_target_mm2": 3.3059967840574953,
+            "L_mm": 2.02,
+            "N": 77.17603480277519,
+            "Rprime_mm": 0.8918334234721471,
+            "halfwidth_mm": 0.020020045419526105,
+            "p0_MPa": 1214.9157338444616,
+            "torque_or_force_fraction_to_target": 0.5449199237280343,
+            "vm_centerline_MPa": 677.3352233795194
+          },
+          "flat": {
+            "LR_for_target_mm2": 3.3059967840574935,
+            "L_mm": 2.02,
+            "N": 77.17603480277519,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.02119938129397978,
+            "p0_MPa": 1147.3291524489057,
+            "torque_or_force_fraction_to_target": 0.6110108786980814,
+            "vm_centerline_MPa": 639.6546082292363
+          },
+          "one_mm_engaged": {
+            "LR_for_target_mm2": 3.3059967840574944,
+            "L_mm": 1.0,
+            "N": 77.17603480277519,
+            "Rprime_mm": 1.0,
+            "halfwidth_mm": 0.030129981909055813,
+            "p0_MPa": 1630.6611088142845,
+            "torque_or_force_fraction_to_target": 0.302480633018852,
+            "vm_centerline_MPa": 909.120011887525
+          }
+        }
+      }
+    }
+  ],
+  "effective_width_not_measured": true,
+  "label": "exploratory",
+  "shoulder_final_contact": [
+    {
+      "projected_area_mm2": 4.578122895162276,
+      "tip_mm": 5.5
+    },
+    {
+      "projected_area_mm2": 0.1419731889559125,
+      "tip_mm": 6.7
+    },
+    {
+      "projected_area_mm2": 0.008142184623434164,
+      "tip_mm": 6.78
+    },
+    {
+      "projected_area_mm2": 0.002035545549218504,
+      "tip_mm": 6.79
+    },
+    {
+      "projected_area_mm2": 0.0005088860839846754,
+      "tip_mm": 6.795
+    },
+    {
+      "projected_area_mm2": 2.0355346297111308e-05,
+      "tip_mm": 6.799
+    }
+  ]
+}

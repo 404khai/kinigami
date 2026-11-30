@@ -1,0 +1,1787 @@
+{
+  "datum_x_mm": -16.0,
+  "label": "exploratory",
+  "shoulder_x_mm": -12.05930583446228,
+  "supported_sensitivities": [
+    {
+      "available_Nmm": 2328.9120000000003,
+      "mass_g": 60.0,
+      "mu": 0.0,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 16.070653212441435,
+            "peak_pin_normal_if_side_on_single_pin_N": 30.696738789634054,
+            "peak_pin_normal_no_extra_N": 0.9040694013257282
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              13.49029987830126,
+              2.7764863341401766,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.7589092474000027,
+              "radial_N": [
+                0.7069966584840501,
+                0.1455094829819986,
+                0.0
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.0935169146158623
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 30.55157863570833,
+              "radial_N": [
+                28.461721979088917,
+                0.1455094829819986,
+                0.0
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 103.80799633426672
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              -40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              13.490299878301267,
+              0.0,
+              2.7764863341401687
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.758909247400003,
+              "radial_N": [
+                0.7069966584840505,
+                0.0,
+                0.14550948298199817
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.093516914615862
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 30.55157863570833,
+              "radial_N": [
+                28.461721979088917,
+                0.0,
+                0.14550948298199817
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 103.80799633426672
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 944.9274098360656,
+      "mass_g": 60.0,
+      "mu": 0.12,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 10.332235282974016,
+            "peak_pin_normal_if_side_on_single_pin_N": 43.25470508795854,
+            "peak_pin_normal_no_extra_N": 5.209421001389816
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              8.50119815481459,
+              2.246746714707507,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.123932627274626,
+              "radial_N": [
+                3.7706293573885636,
+                0.9965241330475961,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 24.66472685547659
+            },
+            "residual_N_or_Nmm": 4.263256414560601e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 40.72865222534407,
+              "radial_N": [
+                37.239369710373424,
+                0.9965241330475961,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 197.82830144130594
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              14.709975,
+              -23.53596,
+              27.066354,
+              -29.890669199999998,
+              -40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              8.501198154814622,
+              0.0,
+              2.246746714707461
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.123932627274642,
+              "radial_N": [
+                3.770629357388578,
+                0.0,
+                0.9965241330475758
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 24.66472685547656
+            },
+            "residual_N_or_Nmm": 1.4068746168049984e-12,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 40.728652225344085,
+              "radial_N": [
+                37.23936971037344,
+                0.0,
+                0.9965241330475758
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 197.82830144130594
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 14.809171371881398,
+            "peak_pin_normal_if_side_on_single_pin_N": 45.511936388320585,
+            "peak_pin_normal_no_extra_N": 7.466652301751867
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              3.17895558413273,
+              14.809171371881398,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.183931475449181,
+              "radial_N": [
+                1.409996924324911,
+                6.568473680594042,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 41.27972774310032
+            },
+            "residual_N_or_Nmm": 6.039613253960852e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 43.78865107351862,
+              "radial_N": [
+                1.409996924324911,
+                40.0372140335789,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 214.44330232892963
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              14.709975,
+              23.53596,
+              -27.066354,
+              -29.890669199999998,
+              -40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              3.17895558413273,
+              14.809171371881398,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.183931475449181,
+              "radial_N": [
+                1.409996924324911,
+                6.568473680594042,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 41.27972774310032
+            },
+            "residual_N_or_Nmm": 6.039613253960852e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 43.78865107351862,
+              "radial_N": [
+                1.409996924324911,
+                40.0372140335789,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 214.44330232892963
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              14.709975,
+              23.53596,
+              -27.066354,
+              -29.890669199999998,
+              -40.32418162935418
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 16.070653212441435,
+            "peak_pin_normal_if_side_on_single_pin_N": 46.14796429642624,
+            "peak_pin_normal_no_extra_N": 8.102680209857516
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              13.490299878301267,
+              0.0,
+              2.7764863341401687
+            ],
+            "dog": {
+              "largest_pin_normal_N": 6.54414669634987,
+              "radial_N": [
+                5.983500188416385,
+                0.0,
+                1.2314853378600494
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 37.32954007645003
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 43.148866294419314,
+              "radial_N": [
+                39.452240541401245,
+                0.0,
+                1.2314853378600494
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 210.49311466227942
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              13.490299878301267,
+              0.0,
+              2.7764863341401687
+            ],
+            "dog": {
+              "largest_pin_normal_N": 6.54414669634987,
+              "radial_N": [
+                5.983500188416385,
+                0.0,
+                1.2314853378600494
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 37.32954007645003
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 43.148866294419314,
+              "radial_N": [
+                39.452240541401245,
+                0.0,
+                1.2314853378600494
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 210.49311466227942
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 607.5198191489361,
+      "mass_g": 60.0,
+      "mu": 0.23,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 8.990337607478386,
+            "peak_pin_normal_if_side_on_single_pin_N": 58.66263057443194,
+            "peak_pin_normal_no_extra_N": 9.508326588514642
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              8.000851512432785,
+              0.0,
+              1.024045385262788
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.970278198476347,
+              "radial_N": [
+                7.01722673684024,
+                0.0,
+                0.8981492339955821
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 53.067293512195334
+            },
+            "residual_N_or_Nmm": 4.831690603168681e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 54.26918444810211,
+              "radial_N": [
+                47.779909635843914,
+                0.0,
+                0.8981492339955821
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 326.3537761399503
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              8.000851512432785,
+              0.0,
+              1.024045385262788
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.970278198476347,
+              "radial_N": [
+                7.01722673684024,
+                0.0,
+                0.8981492339955821
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 53.067293512195334
+            },
+            "residual_N_or_Nmm": 4.831690603168681e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 54.26918444810211,
+              "radial_N": [
+                47.779909635843914,
+                0.0,
+                0.8981492339955821
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 326.3537761399503
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 12.084634700172847,
+            "peak_pin_normal_if_side_on_single_pin_N": 61.935209269892354,
+            "peak_pin_normal_no_extra_N": 12.780905283975054
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              12.084634700172847
+            ],
+            "dog": {
+              "largest_pin_normal_N": 12.038456199026673,
+              "radial_N": [
+                0.0,
+                0.0,
+                10.598949573208024
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 71.05885683696653
+            },
+            "residual_N_or_Nmm": 2.842170943040401e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 58.33736244865243,
+              "radial_N": [
+                0.0,
+                0.0,
+                51.361632472211696
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 344.3453394647215
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              23.53596,
+              27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              12.084634700172847
+            ],
+            "dog": {
+              "largest_pin_normal_N": 12.038456199026673,
+              "radial_N": [
+                0.0,
+                0.0,
+                10.598949573208024
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 71.05885683696653
+            },
+            "residual_N_or_Nmm": 2.842170943040401e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 58.33736244865243,
+              "radial_N": [
+                0.0,
+                0.0,
+                51.361632472211696
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 344.3453394647215
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              23.53596,
+              27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 16.070653212441435,
+            "peak_pin_normal_if_side_on_single_pin_N": 66.15088697380733,
+            "peak_pin_normal_no_extra_N": 16.996582987890037
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              13.490299878301267,
+              0.0,
+              2.7764863341401687
+            ],
+            "dog": {
+              "largest_pin_normal_N": 13.438749968531676,
+              "radial_N": [
+                11.831802258410375,
+                0.0,
+                2.4351450727618555
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 95.65032467641609
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 59.73765621815744,
+              "radial_N": [
+                52.59448515741405,
+                0.0,
+                2.4351450727618555
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 368.93680730417105
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              13.490299878301267,
+              0.0,
+              2.7764863341401687
+            ],
+            "dog": {
+              "largest_pin_normal_N": 13.438749968531676,
+              "radial_N": [
+                11.831802258410375,
+                0.0,
+                2.4351450727618555
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 95.65032467641609
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 59.73765621815744,
+              "radial_N": [
+                52.59448515741405,
+                0.0,
+                2.4351450727618555
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 368.93680730417105
+            },
+            "wrench_at_datum": [
+              -0.588399,
+              -14.709975,
+              -23.53596,
+              -27.066354,
+              -29.890669199999998,
+              40.32418162935418
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 2328.9120000000003,
+      "mass_g": 66.58171910659334,
+      "mu": 0.0,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 17.83352863417079,
+            "peak_pin_normal_if_side_on_single_pin_N": 34.064027326331384,
+            "peak_pin_normal_no_extra_N": 1.0032415821989271
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              14.970122619346075,
+              3.0810538867169392,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.8421580389630519,
+              "radial_N": [
+                0.7845508820747519,
+                0.16147119205421762,
+                0.0
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.4328612376741434
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 33.9029437830955,
+              "radial_N": [
+                31.583839635027537,
+                0.16147119205421762,
+                0.0
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 115.19524754910695
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              14.97012261934608,
+              0.0,
+              3.08105388671693
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.8421580389630521,
+              "radial_N": [
+                0.7845508820747521,
+                0.0,
+                0.16147119205421712
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.432861237674142
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 33.9029437830955,
+              "radial_N": [
+                31.583839635027537,
+                0.0,
+                0.16147119205421712
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 115.19524754910695
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 944.9274098360656,
+      "mass_g": 66.58171910659334,
+      "mu": 0.12,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 11.465633122570337,
+            "peak_pin_normal_if_side_on_single_pin_N": 47.999543736749914,
+            "peak_pin_normal_no_extra_N": 5.780870097042176
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              9.433739793555905,
+              2.4932043110386193,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.576308730061908,
+              "radial_N": [
+                4.184249745478662,
+                1.105838165158612,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 27.3703319222032
+            },
+            "residual_N_or_Nmm": 2.2737367544323206e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 45.19639470096644,
+              "radial_N": [
+                41.32435422937772,
+                1.105838165158612,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 219.52913996499177
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              9.433739793555933,
+              0.0,
+              2.4932043110385758
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.576308730061921,
+              "radial_N": [
+                4.184249745478675,
+                0.0,
+                1.1058381651585927
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 27.370331922203164
+            },
+            "residual_N_or_Nmm": 7.958078640513122e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 45.19639470096645,
+              "radial_N": [
+                41.32435422937773,
+                0.0,
+                1.1058381651585927
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 219.52913996499177
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 16.43366814140019,
+            "peak_pin_normal_if_side_on_single_pin_N": 50.5043827434051,
+            "peak_pin_normal_no_extra_N": 8.285709103697362
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              3.5276721292510445,
+              16.43366814140019,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.971975126322872,
+              "radial_N": [
+                1.5646669859427027,
+                7.289004492672735,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 45.807920623129284
+            },
+            "residual_N_or_Nmm": 7.460698725481052e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 48.59206109722741,
+              "radial_N": [
+                1.5646669859427027,
+                44.4291089765718,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 237.96672866591788
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              3.5276721292510445,
+              16.43366814140019,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.971975126322872,
+              "radial_N": [
+                1.5646669859427027,
+                7.289004492672735,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 45.807920623129284
+            },
+            "residual_N_or_Nmm": 7.460698725481052e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 48.59206109722741,
+              "radial_N": [
+                1.5646669859427027,
+                44.4291089765718,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 237.96672866591788
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 17.83352863417079,
+            "peak_pin_normal_if_side_on_single_pin_N": 51.21017993542917,
+            "peak_pin_normal_no_extra_N": 8.99150629572143
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              14.970122619346075,
+              3.0810538867169392,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.262008952145124,
+              "radial_N": [
+                6.639862146989795,
+                1.366573514154771,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 41.42441586247524
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 47.88209492304965,
+              "radial_N": [
+                43.77996663088885,
+                1.366573514154771,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 233.58322390526382
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              14.97012261934608,
+              0.0,
+              3.08105388671693
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.262008952145126,
+              "radial_N": [
+                6.639862146989797,
+                0.0,
+                1.3665735141547668
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 41.42441586247523
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 47.88209492304966,
+              "radial_N": [
+                43.77996663088886,
+                0.0,
+                1.3665735141547668
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 233.58322390526382
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 607.5198191489361,
+      "mass_g": 66.58171910659334,
+      "mu": 0.23,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 9.976535554242806,
+            "peak_pin_normal_if_side_on_single_pin_N": 65.09764651601138,
+            "peak_pin_normal_no_extra_N": 10.551345501503915
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              8.878507466906036,
+              1.1363783698994978,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 8.844580403539283,
+              "radial_N": [
+                7.786983658326225,
+                0.9966720002282602,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 58.88852717293552
+            },
+            "residual_N_or_Nmm": 2.5579538487363607e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 60.22225991779065,
+              "radial_N": [
+                53.02114203853621,
+                0.9966720002282602,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 362.1532575387703
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              8.878507466906036,
+              1.1363783698994978,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 8.844580403539283,
+              "radial_N": [
+                7.786983658326225,
+                0.9966720002282602,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 58.88852717293552
+            },
+            "residual_N_or_Nmm": 2.5579538487363607e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 60.22225991779065,
+              "radial_N": [
+                53.02114203853621,
+                0.9966720002282602,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 362.1532575387703
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 13.410262551878331,
+            "peak_pin_normal_if_side_on_single_pin_N": 68.72921177360084,
+            "peak_pin_normal_no_extra_N": 14.182910759093373
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              13.410262551878331
+            ],
+            "dog": {
+              "largest_pin_normal_N": 13.359018485343697,
+              "radial_N": [
+                0.0,
+                0.0,
+                11.761604721804742
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 78.85368076590898
+            },
+            "residual_N_or_Nmm": 1.4210854715202004e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 64.73669799959507,
+              "radial_N": [
+                0.0,
+                0.0,
+                56.99576310201473
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 382.1184111317437
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              26.117744627066944,
+              30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              13.410262551878331
+            ],
+            "dog": {
+              "largest_pin_normal_N": 13.359018485343697,
+              "radial_N": [
+                0.0,
+                0.0,
+                11.761604721804742
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 78.85368076590898
+            },
+            "residual_N_or_Nmm": 1.4210854715202004e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 64.73669799959507,
+              "radial_N": [
+                0.0,
+                0.0,
+                56.99576310201473
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 382.1184111317437
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              26.117744627066944,
+              30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 17.83352863417079,
+            "peak_pin_normal_if_side_on_single_pin_N": 73.40732958570075,
+            "peak_pin_normal_no_extra_N": 18.861028571193287
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              14.970122619346075,
+              3.0810538867169392,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 14.912917925808589,
+              "radial_N": [
+                13.129695574903927,
+                2.70226908697392,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 106.14271750099314
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 66.29059744005995,
+              "radial_N": [
+                58.36385395511391,
+                2.70226908697392,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 409.4074478668279
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              -44.74755557414852
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              14.97012261934608,
+              0.0,
+              3.08105388671693
+            ],
+            "dog": {
+              "largest_pin_normal_N": 14.912917925808596,
+              "radial_N": [
+                13.129695574903932,
+                0.0,
+                2.702269086973912
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 106.14271750099311
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 66.29059744005997,
+              "radial_N": [
+                58.36385395511392,
+                0.0,
+                2.702269086973912
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 409.4074478668279
+            },
+            "wrench_at_datum": [
+              -0.6529436156766736,
+              -16.323590391916838,
+              -26.117744627066944,
+              -30.035406321126985,
+              -33.16953567637501,
+              44.74755557414852
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 2328.9120000000003,
+      "mass_g": 70.0,
+      "mu": 0.0,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 0,
+          "maxima": null,
+          "worst_assignment": null,
+          "worst_superposition": null
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 18.749095414515004,
+            "peak_pin_normal_if_side_on_single_pin_N": 35.81286192123972,
+            "peak_pin_normal_no_extra_N": 1.054747634880016
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              15.738683191351466,
+              3.239234056496874,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.8853941219666696,
+              "radial_N": [
+                0.8248294348980583,
+                0.16976106347899841,
+                0.0
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.609103067051839
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 35.09715259532649,
+              "radial_N": [
+                33.20534230893706,
+                0.16976106347899841,
+                0.0
+              ],
+              "radius_mm": 10.6,
+              "torque_Nmm": 121.10932905664447
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              15.738683191351472,
+              0.0,
+              3.2392340564968634
+            ],
+            "dog": {
+              "largest_pin_normal_N": 0.8853941219666699,
+              "radial_N": [
+                0.8248294348980586,
+                0.0,
+                0.16976106347899786
+              ],
+              "radius_mm": 9.3,
+              "torque_Nmm": 3.6091030670518376
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 35.09715259532649,
+              "radial_N": [
+                33.20534230893706,
+                0.0,
+                0.16976106347899786
+              ],
+              "radius_mm": 10.6,
+              "torque_Nmm": 121.10932905664447
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              -17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              47.04487856757987
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 944.9274098360656,
+      "mass_g": 70.0,
+      "mu": 0.12,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 12.054274496802947,
+            "peak_pin_normal_if_side_on_single_pin_N": 50.46382260261826,
+            "peak_pin_normal_no_extra_N": 6.077657834954749
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              9.918064513950348,
+              2.621204500492087,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.8112547318203935,
+              "radial_N": [
+                4.3990675836199875,
+                1.1626114885555268,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 28.775514664722664
+            },
+            "residual_N_or_Nmm": 1.1368683772161603e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 47.51676092956807,
+              "radial_N": [
+                43.445931328768985,
+                1.1626114885555268,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 230.7996850148569
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              9.918064513950348,
+              2.621204500492087,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 4.8112547318203935,
+              "radial_N": [
+                4.3990675836199875,
+                1.1626114885555268,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 28.775514664722664
+            },
+            "residual_N_or_Nmm": 1.1368683772161603e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 47.51676092956807,
+              "radial_N": [
+                43.445931328768985,
+                1.1626114885555268,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 230.7996850148569
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 17.277366600528293,
+            "peak_pin_normal_if_side_on_single_pin_N": 53.097259119707346,
+            "peak_pin_normal_no_extra_N": 8.711094352043842
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              3.7087815148215313,
+              17.277366600528293,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 8.381253388024042,
+              "radial_N": [
+                1.644996411712402,
+                7.66321929402638,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 48.159682366950385
+            },
+            "residual_N_or_Nmm": 1.1368683772161603e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 51.086759585771716,
+              "radial_N": [
+                1.644996411712402,
+                46.71008303917537,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 250.18385271708462
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              3.7087815148215313,
+              17.277366600528293,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 8.381253388024042,
+              "radial_N": [
+                1.644996411712402,
+                7.66321929402638,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 48.159682366950385
+            },
+            "residual_N_or_Nmm": 1.1368683772161603e-13,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 51.086759585771716,
+              "radial_N": [
+                1.644996411712402,
+                46.71008303917537,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 250.18385271708462
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 18.749095414515004,
+            "peak_pin_normal_if_side_on_single_pin_N": 53.839291679163935,
+            "peak_pin_normal_no_extra_N": 9.453126911500433
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              15.738683191351466,
+              3.239234056496874,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.6348378124081755,
+              "radial_N": [
+                6.98075021981911,
+                1.4367328941700621,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 43.5511300891917
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 50.34034401015585,
+              "radial_N": [
+                46.027613964968104,
+                1.4367328941700621,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 245.57530043932593
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              15.738683191351472,
+              0.0,
+              3.2392340564968634
+            ],
+            "dog": {
+              "largest_pin_normal_N": 7.634837812408178,
+              "radial_N": [
+                6.980750219819113,
+                0.0,
+                1.4367328941700575
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 43.55113008919169
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 50.34034401015586,
+              "radial_N": [
+                46.02761396496811,
+                0.0,
+                1.4367328941700575
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 245.57530043932593
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              -17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              47.04487856757987
+            ]
+          }
+        }
+      }
+    },
+    {
+      "available_Nmm": 607.5198191489361,
+      "mass_g": 70.0,
+      "mu": 0.23,
+      "solutions": {
+        "all_sides_relaxed": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 10.488727208724772,
+            "peak_pin_normal_if_side_on_single_pin_N": 68.43973567017058,
+            "peak_pin_normal_no_extra_N": 11.093047686600404
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              9.33432676450498,
+              1.1947196161398432,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 9.298657898222467,
+              "radial_N": [
+                8.186764526313668,
+                1.0478407729947792,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 61.911842430894474
+            },
+            "residual_N_or_Nmm": 1.3926637620897964e-12,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 63.314048522785846,
+              "radial_N": [
+                55.74322790848461,
+                1.0478407729947792,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 380.74607216327524
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              9.33432676450498,
+              1.1947196161398432,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 9.298657898222467,
+              "radial_N": [
+                8.186764526313668,
+                1.0478407729947792,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 61.911842430894474
+            },
+            "residual_N_or_Nmm": 1.3926637620897964e-12,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 63.314048522785846,
+              "radial_N": [
+                55.74322790848461,
+                1.0478407729947792,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 380.74607216327524
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          }
+        },
+        "loaded_side_within_15deg": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 14.098740483534973,
+            "peak_pin_normal_if_side_on_single_pin_N": 72.25774414820772,
+            "peak_pin_normal_no_extra_N": 14.911056164637548
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              14.098740483534973
+            ],
+            "dog": {
+              "largest_pin_normal_N": 14.044865565531103,
+              "radial_N": [
+                0.0,
+                0.0,
+                12.365441168742683
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 82.90199964312754
+            },
+            "residual_N_or_Nmm": 1.4210854715202004e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 68.06025619009449,
+              "radial_N": [
+                0.0,
+                0.0,
+                59.92190455091363
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 401.7362293755083
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              -17.161637499999998,
+              27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              0.0,
+              0.0,
+              14.098740483534973
+            ],
+            "dog": {
+              "largest_pin_normal_N": 14.044865565531103,
+              "radial_N": [
+                0.0,
+                0.0,
+                12.365441168742683
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 82.90199964312754
+            },
+            "residual_N_or_Nmm": 1.4210854715202004e-14,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 68.06025619009449,
+              "radial_N": [
+                0.0,
+                0.0,
+                59.92190455091363
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 401.7362293755083
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              -17.161637499999998,
+              27.458619999999996,
+              31.577412999999996,
+              -34.8724474,
+              47.04487856757987
+            ]
+          }
+        },
+        "signed_tripod_with_other_side_reaction": {
+          "feasible": 64,
+          "maxima": {
+            "peak_axial_N": 18.749095414515004,
+            "peak_pin_normal_if_side_on_single_pin_N": 77.17603480277519,
+            "peak_pin_normal_no_extra_N": 19.82934681920504
+          },
+          "worst_assignment": {
+            "axial_dog_reactions_N": [
+              15.738683191351466,
+              3.239234056496874,
+              0.0
+            ],
+            "dog": {
+              "largest_pin_normal_N": 15.67854162995361,
+              "radial_N": [
+                13.803769301478761,
+                2.841002584888841,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 111.59204545581873
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 69.693932254517,
+              "radial_N": [
+                61.360232683649706,
+                2.841002584888841,
+                0.0
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 430.42627518819944
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              -47.04487856757987
+            ]
+          },
+          "worst_superposition": {
+            "axial_dog_reactions_N": [
+              15.738683191351472,
+              0.0,
+              3.2392340564968634
+            ],
+            "dog": {
+              "largest_pin_normal_N": 15.678541629953616,
+              "radial_N": [
+                13.803769301478765,
+                0.0,
+                2.8410025848888316
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 111.59204545581872
+            },
+            "residual_N_or_Nmm": 0.0,
+            "superposed_direct_side": {
+              "largest_pin_normal_N": 69.693932254517,
+              "radial_N": [
+                61.36023268364971,
+                0.0,
+                2.8410025848888316
+              ],
+              "radius_mm": 11.2,
+              "torque_Nmm": 430.42627518819944
+            },
+            "wrench_at_datum": [
+              -0.6864655,
+              -17.161637499999998,
+              -27.458619999999996,
+              -31.577412999999996,
+              -34.8724474,
+              47.04487856757987
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "undercut_deg": 3.0
+}
