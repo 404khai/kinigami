@@ -1,0 +1,929 @@
+{
+  "schema_version": 1,
+  "candidate_id": "cand-d",
+  "candidate_version": 8,
+  "family": "B",
+  "declared_on": "2026-11-29",
+  "author": "Devin (engineering lead, cand-d v8 author under Q101 delegation)",
+  "summary": "Family B, cand-d v8 (Q101). Centered coaxial tri-roller coupler with 17-4PH H1025 steel cage, curved-top deepened Station 1 dovetail mortise seated in a 17-4PH H1025 front insert ring, zero-slope positive crosshead deadbolt (no springs, magnets, or SMA), dual NSK 692 relay bearings, and actual-mass (137.57 g) drive reductions (2x sleeve, 15:1 selector, 10:1 ejector, 102:9 yaw) packaged inside Q12's 60 mm enclosing sphere (\u00d859.9896 mm covered in Take 92/94 3D mesh audit; \u00d859.56 mm declaration envelope).",
+  "stowed_geometry": {
+    "primitives": [
+      {
+        "id": "kin-envelope",
+        "kind": "box",
+        "half_extent_um": [
+          19000,
+          16200,
+          16200
+        ],
+        "pose": {
+          "position_um": [
+            3000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "role": "body"
+      },
+      {
+        "id": "cavity-envelope",
+        "kind": "box",
+        "half_extent_um": [
+          19000,
+          16200,
+          16200
+        ],
+        "pose": {
+          "position_um": [
+            3000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "role": "cavity"
+      }
+    ]
+  },
+  "chain_geometry": {
+    "primitives": [
+      {
+        "id": "kin-envelope",
+        "kind": "box",
+        "half_extent_um": [
+          19000,
+          16200,
+          16200
+        ],
+        "pose": {
+          "position_um": [
+            3000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "role": "body"
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "barrel-7075",
+      "kind": "coupler_mechanism",
+      "description": "7075-T6 coaxial coupler barrel housing & outer structure (Take 92/94)",
+      "mass_mg": 18420,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            -11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 6324.993,
+        "volume_m3": 2.912256000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.matweb.com/search/datasheet_print.aspx?matguid=4f19a42be94546b686bbf43f79c51b7d",
+        "accessed": "2026-11-29",
+        "title": "ASM MatWeb Aluminum 7075-T6: density 2.81 g/cm3, tensile yield 503 MPa, modulus 71.7 GPa"
+      }
+    },
+    {
+      "id": "front-insert-ring-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "17-4PH H1025 front insert ring (x=[-16.10,-8.50] local, r=[9.70,10.90], +2.943 g) with curved-top Station 1 dovetail mortise (r_max=10.550, 0.350 mm steel wall; 299.2/97.5 MPa at 137.57 g)",
+      "mass_mg": 2943,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 2661.133,
+        "volume_m3": 1.1059200000000004e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "steel-cage-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "Rebuilt 17-4PH H1025 tri-roller steel cage (383.25 MPa peak at 137.57 g, 2.61x yield; 50/50 skewed trunnions clear) & R3 crowned rollers",
+      "mass_mg": 11250,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          6000
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 8138.021,
+        "volume_m3": 1.3824e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "m18-ring-nut",
+      "kind": "coupler_mechanism",
+      "description": "Centered stepped M18 coaxial ring-nut & keys (e=0, extracts cleanly with shells installed)",
+      "mass_mg": 8140,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            0,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 7360.388,
+        "volume_m3": 1.1059200000000004e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 304 stainless steel technical data sheet: density 7.90 g/cm3, yield 205 MPa"
+      }
+    },
+    {
+      "id": "coaxial-sleeve-skirt",
+      "kind": "coupler_mechanism",
+      "description": "Slotted coaxial drive sleeve, skirt, V-plate & pilot bush",
+      "mass_mg": 15580,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            17000,
+            11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 5349.804,
+        "volume_m3": 2.912256000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 304 stainless steel technical data sheet: density 7.90 g/cm3, yield 205 MPa"
+      }
+    },
+    {
+      "id": "crosshead-deadbolt-17-4ph",
+      "kind": "coupler_mechanism",
+      "description": "Ejector crosshead & zero-slope (0.0 deg flank) 17-4PH H1025 positive deadbolt lug (0.80x1.00x1.20 mm, 0.0 N mu=0 backdrive, 0.90 mm pre-stroke unlock)",
+      "mass_mg": 4620,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            -11000,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 5115.327,
+        "volume_m3": 9.031680000000004e-07
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "relay-bearings-nsk692",
+      "kind": "coupler_mechanism",
+      "description": "Dual NSK 692 relay bearings (C0=98 N each, 1.89x static margin at 137.57 g) & 10:1/15:1/2x gear trains",
+      "mass_mg": 9480,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          6000
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            -11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 8397.109,
+        "volume_m3": 1.1289600000000003e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.nsk.com/content/dam/nsk/common/datasheets/rolling-bearings/deep-groove-ball-bearings-en.pdf",
+        "accessed": "2026-11-29",
+        "title": "NSK Miniature Deep Groove Ball Bearings (692): ID 2 mm, OD 6 mm, B 2.3 mm, basic static load rating C0 = 98 N"
+      }
+    },
+    {
+      "id": "ejector-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 ejector drive with 10:1 external reduction (22.06 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            -11000,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "sleeve-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 main M18 sleeve drive with 2x ratio (17.44-21.80 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            0,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "selector-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 selector catch drive with 15:1 reduction (13.24-19.28 N*mm <= 23.96 N*mm at 137.57 g)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          6000,
+          6000
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "pilot-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 secondary handoff/pilot drive",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          6000,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            0,
+            -11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "yaw-drive-0615",
+      "kind": "actuator",
+      "description": "Faulhaber 0615/06-1 yaw drive with 102:9 sector (217.24 N*mm output vs 51.27 N*mm 1-unit lift, 4.24x margin)",
+      "mass_mg": 4800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          4800
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            11000,
+            11000
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 2610,
+      "average_power_mw": 1170,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
+        "accessed": "2026-11-29",
+        "title": "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"
+      }
+    },
+    {
+      "id": "cell",
+      "kind": "energy_source",
+      "description": "1S 240 mAh 30C continuous LiPo (3.7 V, 7.2 A cont -> 26,640 mW >= 14,250 mW simultaneous peak, 1.87x G4 margin)",
+      "mass_mg": 5800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          4900,
+          4800,
+          10900
+        ],
+        "pose": {
+          "position_um": [
+            7100,
+            11000,
+            -4900
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "source": {
+        "kind": "publication",
+        "url": "https://www.fabtolab.com/lipo-3.7v-1S",
+        "accessed": "2026-11-29",
+        "title": "Fab.to.Lab 30545985163500 bare 1S 240 mAh 30C continuous LiPo: 3.7 V, 7.2 A cont (26,640 mW), 30 x 20 x 5 mm, 5.8 g"
+      },
+      "nominal_voltage_v": 3.7,
+      "rated_continuous_discharge_a": 7.2,
+      "energy_mj": 3196800
+    },
+    {
+      "id": "controller",
+      "kind": "controller",
+      "description": "Adafruit QT Py ESP32-C3 + dual DRV8835 H-bridges & power distribution",
+      "mass_mg": 3600,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          3000,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -1000,
+            11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 1000,
+      "average_power_mw": 600,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.adafruit.com/product/5405",
+        "accessed": "2026-11-29",
+        "title": "Adafruit QT Py ESP32-C3 (5405): 22.0 x 17.8 x 5.7 mm, 2.1 g"
+      }
+    },
+    {
+      "id": "sensors-harness",
+      "kind": "sensor",
+      "description": "4x flange optical pickups, pin handoff pickups, voltage sense & PTFE/Cu harness",
+      "mass_mg": 2410,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          3000,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -1000,
+            -11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 200,
+      "average_power_mw": 120,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 1324.059,
+        "volume_m3": 1.8201600000000003e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://aurubis.com/dam/jcr:ec116d17-1541-419a-a897-ad31b4fa6c93/c11000-cu-etp-us.pdf",
+        "accessed": "2026-11-29",
+        "title": "Aurubis C11000 copper datasheet (density 8.9 g/cm3) and optical/Hall pickup harness"
+      }
+    },
+    {
+      "id": "yaw-bearing-crbt205a",
+      "kind": "structure",
+      "description": "IKO CRBT205A ultra-thin crossed-roller yaw bearing (ID 20, OD 30, W 5 mm, 14.8 g)",
+      "mass_mg": 14800,
+      "mass_basis": "source",
+      "box": {
+        "half_extent_um": [
+          3000,
+          6000,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -1000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.iko-international.com/products/crossed-roller-bearings/crbt",
+        "accessed": "2026-11-29",
+        "title": "IKO CRBT205A ultra-thin crossed roller bearing: ID 20 mm, OD 30 mm, width 5 mm, mass 14.8 g"
+      }
+    },
+    {
+      "id": "tail-tri-flat-pin",
+      "kind": "coupler_mechanism",
+      "description": "Hardened 17-4PH tail tri-flat pin, 3-ball flange, indexed journal hub & 102T yaw sector",
+      "mass_mg": 9610,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          6000,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            0,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 2184.726,
+        "volume_m3": 4.398720000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
+        "accessed": "2026-11-29",
+        "title": "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"
+      }
+    },
+    {
+      "id": "clamshell-covers",
+      "kind": "structure",
+      "description": "Removable upper/lower PA12 SLS outer clamshell covers, fasteners & service lids (\u00d859.9896 mm covered envelope)",
+      "mass_mg": 3458,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            -11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 982.672,
+        "volume_m3": 3.518976000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
+        "accessed": "2026-11-29",
+        "title": "Materialise PA12 (SLS) datasheet: density 0.95 g/cm3, tensile strength 48 MPa"
+      }
+    },
+    {
+      "id": "rear-frame-7075",
+      "kind": "structure",
+      "description": "7075-T6 rear chassis bulkheads, trunnion journals & bearing seats",
+      "mass_mg": 3458,
+      "mass_basis": "derived",
+      "box": {
+        "half_extent_um": [
+          5800,
+          4800,
+          15800
+        ],
+        "pose": {
+          "position_um": [
+            -10000,
+            11000,
+            0
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "dimension_basis": "derived",
+      "peak_power_mw": 0,
+      "average_power_mw": 0,
+      "power_basis": "derived",
+      "derivation": {
+        "density_kg_m3": 982.672,
+        "volume_m3": 3.518976000000001e-06
+      },
+      "source": {
+        "kind": "datasheet",
+        "url": "https://www.matweb.com/search/datasheet_print.aspx?matguid=4f19a42be94546b686bbf43f79c51b7d",
+        "accessed": "2026-11-29",
+        "title": "ASM MatWeb Aluminum 7075-T6: density 2.81 g/cm3, tensile yield 503 MPa, modulus 71.7 GPa"
+      }
+    }
+  ],
+  "mass_budget": {
+    "total_mass_mg": 137569
+  },
+  "assembly_access": {
+    "statement": "Assemble the 17-4PH front insert ring, 17-4PH steel cage, dual NSK 692 relay bearings, and centered M18 ring-nut cartridge coaxially from the front barrel bore. Extract/install the stepped M18 nut with both clamshells installed (Take 88/92 verified). Install the 5x Faulhaber 0615/06-1 gearmotors, CRBT205A crossed-roller yaw bearing, 102T yaw sector, QT Py ESP32-C3 controller, and 1S 240 mAh 30C LiPo through the removable upper/lower service covers (Take 86/92 verified)."
+  },
+  "coupler_sites": [
+    {
+      "id": "site-head",
+      "position_um": [
+        22000,
+        0,
+        0
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mount": "Coaxial barrel front datum at x=+22.00 mm (y=0.00, z=0.00 mm) on 7075-T6 housing with 7.60 mm 17-4PH H1025 front insert ring (x in [-16.10,-8.50] local, r in [9.70,10.90] mm) and curved-top Station 1 dovetail mortise (r_max=10.550 mm, uniform 0.350 mm outer steel wall)."
+    },
+    {
+      "id": "site-tail",
+      "position_um": [
+        -16000,
+        0,
+        0
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mount": "Tail tri-flat crowned pin and 3-ball flange mounted coaxially at x=-16.00 mm (y=0.00, z=0.00 mm), mated to the 102T yaw sector / CRBT205A crossed-roller yaw hinge."
+    }
+  ],
+  "chain": {
+    "head_site": "site-head",
+    "tail_site": "site-tail",
+    "rest_orientation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mating_roll_deg": [
+      0
+    ]
+  },
+  "retention": {
+    "requires_power_to_hold": false,
+    "mechanism_kind": "geometric_interlock",
+    "mechanism": "Three radially captured hardened rollers in a 17-4PH H1025 steel cage (383.25 MPa peak at 137.57 g, 2.61x yield margin; 50/50 skewed trunnion corridors clear) are held behind the tail flange by a centered keyed M18 coaxial sleeve (e=0, eliminating eccentric cocking). Station 1 reaction seats into a curved-top deepened dovetail mortise in a 17-4PH H1025 front insert ring (299.22 MPa Variant A / 97.48 MPa Variant B at 137.57 g, 3.34x-10.26x H1025 yield; 0.488 MPa outer 7075 interface). Power-off passive retention is positively enforced at mu=0 by (a) a captured handoff spacer maintaining >=0.241-0.2785 mm far-bush engagement on at least one pin and blocking both residual-torque signs, and (b) a zero-slope (0.0 deg flank) 17-4PH H1025 deadbolt lug (0.80 x 1.00 x 1.20 mm) on the parked ejector crosshead (0.0 N mu=0 axial backdrive, 0.30 deg free play, 87.7x shear / 121.6x bearing SF at 75 N*mm). No spring-closed latch, magnet, or SMA is used.",
+    "component_ids": [
+      "barrel-7075",
+      "front-insert-ring-17-4ph",
+      "steel-cage-17-4ph",
+      "m18-ring-nut",
+      "coaxial-sleeve-skirt",
+      "crosshead-deadbolt-17-4ph",
+      "relay-bearings-nsk692",
+      "ejector-drive-0615",
+      "sleeve-drive-0615",
+      "selector-drive-0615",
+      "pilot-drive-0615",
+      "tail-tri-flat-pin"
+    ],
+    "release": {
+      "bounded_independent_release": true,
+      "means": "Deliberate release is powered solely by the host head in a sequenced four-step mechanical path under the full 137.57 g (W=1.3491 N) tabletop wrench box: (1) ejector pre-strokes 0.90 mm to withdraw the zero-slope deadbolt lug; (2) 15:1 selector drive rotates the catch to the release window (13.24-19.28 N*mm <= 23.96 N*mm 0615/06-1 rating); (3) 2x-ratio centered M18 sleeve drive retracts the tri-roller sleeve without eccentric cocking (17.44-21.80 N*mm <= 23.96 N*mm across service/table/fault); (4) 10:1 ejector drive with dual NSK 692 relay bearings (98 N static each, 1.89x static margin) pushes the guest clear past the pilot plane (x_guest=6.76 mm, 0.74 mm before end-of-stroke) at 22.06 N*mm (M3x0.35) / 21.85 N*mm (M3x0.25) <= 23.96 N*mm. Post-pilot, all 128/128 corners of the 6D table-load wrench box (mu=0 and 0.23) at 137.57 g escape cleanly with zero 3D Manifold mesh recontacts (min_gap >= 0.1827 mm). Independent flange/pin optical pickups report lock/unlock output state."
+    }
+  },
+  "alignment": [
+    {
+      "kind": "geometric_guide",
+      "description": "Coaxial chamfered pilot bore and 3-ball / tri-flat kinematic guide faces with rear taper assist; no alignment magnets.",
+      "justification": "Controlled quasistatic prepositioning guides the guest tri-flat pin into the coaxial pilot bore (x in [-2.00, 0.00] local) and seats the three crowned balls against the cage and V-plate seats. Release and engagement are physical processes; an obstructed presentation is rejected by the output-state pickups rather than reported as a lock.",
+      "component_ids": [
+        "barrel-7075",
+        "steel-cage-17-4ph",
+        "tail-tri-flat-pin"
+      ]
+    }
+  ],
+  "limitations": [
+    "Gate 1 is paper/numerical feasibility; no physical prototype, full dynamic contact solver, fatigue life, or R10 acceptance is claimed.",
+    "Takes 94-97 actual-mass structural and drive checks use conservative 1.965x rescaling of Take 91/85/88 load bounds; full 3D elastic FEA of the 0.35 mm steel insert wall and drive-train tolerance stack remains for later hardware detail design.",
+    "Take 96 128-corner 6D post-pilot escape begins once the guest pin tail clears the pilot plane (x_guest = 6.76 mm); it relies on the analytic pilot-guided taper assist for x_guest < 6.76 mm.",
+    "Take 94 verified zero overlaps for the Take 93 insert/deadbolt additions and inherited Take 92's 70,876 internal + 142,129 registered inter-Kin sweep counts because the exterior silhouette (\u00d859.9896 mm) is unchanged.",
+    "No inter-unit power transfer, autonomous capture, 5-Kin chain dynamics, or impact survival is claimed."
+  ]
+}

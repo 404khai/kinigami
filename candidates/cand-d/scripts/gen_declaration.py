@@ -1,39 +1,31 @@
 #!/usr/bin/env python3
-"""Generate candidates/cand-d/declaration.json for cand-d v8 (Q101 centered coaxial tri-roller).
+"""Generate candidates/cand-d/declaration.json for cand-d v9 (Q103 2-motor desmodromic 3-dog coupler).
 
 Plain Python 3, no third-party packages. Run from repository root:
     python3 candidates/cand-d/scripts/gen_declaration.py [--write]
 """
-import itertools, json, math, os, sys
+import json, math, os, sys
 
-ACCESSED = "2026-11-29"
-DECLARED = "2026-11-29"
+ACCESSED = "2026-11-30"
+DECLARED = "2026-11-30"
 
 SRC = {
     "al7075": ("datasheet", "https://www.matweb.com/search/datasheet_print.aspx?matguid=4f19a42be94546b686bbf43f79c51b7d",
                "ASM MatWeb Aluminum 7075-T6: density 2.81 g/cm3, tensile yield 503 MPa, modulus 71.7 GPa"),
     "ph": ("datasheet", "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v2.pdf",
            "ATI 17-4PH stainless steel technical data sheet: density 7.81 g/cm3, H1025 yield >= 1000 MPa"),
-    "ss": ("datasheet", "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_302_304_304l_305_tds_en1_v1.pdf",
-           "ATI 304 stainless steel technical data sheet: density 7.90 g/cm3, yield 205 MPa"),
     "br": ("datasheet", "https://www.concast.com/c95400.php",
            "Wieland Concast C95400 aluminum bronze: density 7.45 g/cm3, yield 221 MPa min"),
     "pa": ("datasheet", "https://www.materialise.com/en/industrial/3d-printing-materials/pa12-sls",
            "Materialise PA12 (SLS) datasheet: density 0.95 g/cm3, tensile strength 48 MPa"),
     "f0615": ("datasheet", "https://www.faulhaber.com/fileadmin/Import/Media/EN_0615_S_DFF.pdf",
               "Faulhaber 0615S micromotor + 06/1 planetary gearhead datasheet: dia 6 mm, rated continuous torque 23.96 mN*m (06/1), peak 2610 mW"),
-    "nsk692": ("datasheet", "https://www.nsk.com/content/dam/nsk/common/datasheets/rolling-bearings/deep-groove-ball-bearings-en.pdf",
-               "NSK Miniature Deep Groove Ball Bearings (692): ID 2 mm, OD 6 mm, B 2.3 mm, basic static load rating C0 = 98 N"),
-    "crbt": ("datasheet", "https://www.iko-international.com/products/crossed-roller-bearings/crbt",
-             "IKO CRBT205A ultra-thin crossed roller bearing: ID 20 mm, OD 30 mm, width 5 mm, mass 14.8 g"),
     "cell": ("publication", "https://www.fabtolab.com/lipo-3.7v-1S",
-             "Fab.to.Lab 30545985163500 bare 1S 240 mAh 30C continuous LiPo: 3.7 V, 7.2 A cont (26,640 mW), 30 x 20 x 5 mm, 5.8 g"),
+             "Fab.to.Lab 30545985163500 bare 1S 240 mAh 30C continuous LiPo: 3.7 V, 7.2 A cont (26,640 mW), 30 x 20 x 5 mm"),
     "mcu": ("datasheet", "https://www.adafruit.com/product/5405",
-            "Adafruit QT Py ESP32-C3 (5405): 22.0 x 17.8 x 5.7 mm, 2.1 g"),
-    "drv": ("datasheet", "https://www.pololu.com/product/2135/specs",
-            "Pololu DRV8835 dual motor driver carrier: 0.4 x 0.7 in, 0.5 g, 1.2 A continuous"),
+            "Adafruit QT Py ESP32-C3 (5405) + dual DRV8835 driver electronics & PCB"),
     "cu": ("datasheet", "https://aurubis.com/dam/jcr:ec116d17-1541-419a-a897-ad31b4fa6c93/c11000-cu-etp-us.pdf",
-           "Aurubis C11000 copper datasheet (density 8.9 g/cm3) and optical/Hall pickup harness"),
+           "Aurubis C11000 copper harness & optical/limit pickups"),
 }
 
 QI = [1.0, 0.0, 0.0, 0.0]
@@ -77,60 +69,65 @@ def add(cid, kind, desc, box, mass_mg, src, peak=0, avg=0, mass_basis="derived",
         e.update(extra)
     comps.append(e)
 
-# Enclosing body box: x in [-16.0, +22.0] (38.0 mm pitch), y in [-16.5, +16.5], z in [-16.5, +16.5]
-# Diagonal = sqrt(38^2 + 33^2 + 33^2) = 60.18 -> use y,z in [-16.2, +16.2] -> sqrt(38^2 + 32.4^2 + 32.4^2) = 59.528 mm <= 60.000 mm!
+# Enclosing body box: x in [-16.0, +22.0] (38.0 mm pitch), y,z in [-16.2, +16.2] -> diag = 59.528 mm <= 60.0 mm
+# Covered Take 102b 3D enclosing sphere across all poses = Ø59.6400 mm <= 60.0 mm.
 BX0, BX1 = -16.0, 22.0
 BY, BZ = 16.2, 16.2
 
 # Non-overlapping partitioned packaging allocations inside [-15.8, +21.8] x [-16.0, +16.0] x [-16.0, +16.0]
-# Total mass matches Take 94 actual installed ledger: 137,569 mg (137.569 g).
+# Total mass matches Take 102b exact CAD ledger: 66,582 mg (66.581719 g).
 
-# --- Front coupler cartridge zone: x in [2.0, 21.8] ---
-add("barrel-7075", "coupler_mechanism", "7075-T6 coaxial coupler barrel housing & outer structure (Take 92/94)",
-    box_from_bounds(12.2, 21.8, -15.8, -6.2, -15.8, 15.8), 18420, "al7075")
-add("front-insert-ring-17-4ph", "coupler_mechanism", "17-4PH H1025 front insert ring (x=[-16.10,-8.50] local, r=[9.70,10.90], +2.943 g) with curved-top Station 1 dovetail mortise (r_max=10.550, 0.350 mm steel wall; 299.2/97.5 MPa at 137.57 g)",
-    box_from_bounds(12.2, 21.8, -6.0, 6.0, 6.2, 15.8), 2943, "ph")
-add("steel-cage-17-4ph", "coupler_mechanism", "Rebuilt 17-4PH H1025 tri-roller steel cage (383.25 MPa peak at 137.57 g, 2.61x yield; 50/50 skewed trunnions clear) & R3 crowned rollers",
-    box_from_bounds(12.2, 21.8, -6.0, 6.0, -6.0, 6.0), 11250, "ph")
-add("m18-ring-nut", "coupler_mechanism", "Centered stepped M18 coaxial ring-nut & keys (e=0, extracts cleanly with shells installed)",
-    box_from_bounds(12.2, 21.8, -6.0, 6.0, -15.8, -6.2), 8140, "ss")
-add("coaxial-sleeve-skirt", "coupler_mechanism", "Slotted coaxial drive sleeve, skirt, V-plate & pilot bush",
-    box_from_bounds(12.2, 21.8, 6.2, 15.8, -15.8, 15.8), 15580, "ss")
+# --- Front coupler head zone: x in [8.2, 21.8] ---
+add("funnel-barrel-17-4ph", "coupler_mechanism",
+    "17-4PH H1025 45-deg open funnel & 3 radial dog guides with shifted 0.55 mm thickened slot lip (38.10 MPa FE peak)",
+    box_from_bounds(8.2, 21.8, -15.8, -6.2, -15.8, 15.8), 8305, "ph")
+add("locking-dogs-17-4ph", "coupler_mechanism",
+    "3x radial 17-4PH H1025 locking dogs & axial follower pins (54.77 MPa FE peak)",
+    box_from_bounds(8.2, 21.8, -6.0, 6.0, 6.2, 15.8), 799, "ph")
+add("cam-track-plate-17-4ph", "coupler_mechanism",
+    "17-4PH H1025 closed-track desmodromic concentric-dwell cam plate & bronze sleeves (0.055 mm PARK stop)",
+    box_from_bounds(8.2, 21.8, -6.0, 6.0, -6.0, 6.0), 4968, "ph")
+add("worm-wheel-108t-c95400", "coupler_mechanism",
+    "C95400 aluminum bronze 108T worm wheel (m=0.25 mm, 6 mm face) & drum rear journal",
+    box_from_bounds(8.2, 21.8, -6.0, 6.0, -15.8, -6.2), 11857, "br")
+add("ejector-fork-crowns", "coupler_mechanism",
+    "Pinless axially-inserted 17-4PH split ejector fork, radial pins, C95400 driving/return face crowns & straps",
+    box_from_bounds(8.2, 21.8, 6.2, 15.8, -15.8, 15.8), 4396, "br")
 
-# --- Mid-body drive & deadbolt zone: x in [-4.0, 12.0] ---
-add("crosshead-deadbolt-17-4ph", "coupler_mechanism", "Ejector crosshead & zero-slope (0.0 deg flank) 17-4PH H1025 positive deadbolt lug (0.80x1.00x1.20 mm, 0.0 N mu=0 backdrive, 0.90 mm pre-stroke unlock)",
-    box_from_bounds(2.2, 12.0, -15.8, -6.2, 6.2, 15.8), 4620, "ph")
-add("relay-bearings-nsk692", "coupler_mechanism", "Dual NSK 692 relay bearings (C0=98 N each, 1.89x static margin at 137.57 g) & 10:1/15:1/2x gear trains",
-    box_from_bounds(2.2, 12.0, -15.8, -6.2, -6.0, 6.0), 9480, "nsk692")
-add("ejector-drive-0615", "actuator", "Faulhaber 0615/06-1 ejector drive with 10:1 external reduction (22.06 N*mm <= 23.96 N*mm at 137.57 g)",
-    box_from_bounds(2.2, 12.0, -15.8, -6.2, -15.8, -6.2), 4800, "f0615", peak=2610, avg=1170, mass_basis="source")
-add("sleeve-drive-0615", "actuator", "Faulhaber 0615/06-1 main M18 sleeve drive with 2x ratio (17.44-21.80 N*mm <= 23.96 N*mm at 137.57 g)",
-    box_from_bounds(2.2, 12.0, -6.0, 6.0, 6.2, 15.8), 4800, "f0615", peak=2610, avg=1170, mass_basis="source")
-add("selector-drive-0615", "actuator", "Faulhaber 0615/06-1 selector catch drive with 15:1 reduction (13.24-19.28 N*mm <= 23.96 N*mm at 137.57 g)",
-    box_from_bounds(2.2, 12.0, -6.0, 6.0, -6.0, 6.0), 4800, "f0615", peak=2610, avg=1170, mass_basis="source")
-add("pilot-drive-0615", "actuator", "Faulhaber 0615/06-1 secondary handoff/pilot drive",
-    box_from_bounds(2.2, 12.0, -6.0, 6.0, -15.8, -6.2), 4800, "f0615", peak=2610, avg=1170, mass_basis="source")
-add("yaw-drive-0615", "actuator", "Faulhaber 0615/06-1 yaw drive with 102:9 sector (217.24 N*mm output vs 51.27 N*mm 1-unit lift, 4.24x margin)",
-    box_from_bounds(2.2, 12.0, 6.2, 15.8, 6.2, 15.8), 4800, "f0615", peak=2610, avg=1170, mass_basis="source")
-
-# --- Battery & Electronics zone ---
-add("cell", "energy_source", "1S 240 mAh 30C continuous LiPo (3.7 V, 7.2 A cont -> 26,640 mW >= 14,250 mW simultaneous peak, 1.87x G4 margin)",
-    box_from_bounds(2.2, 12.0, 6.2, 15.8, -15.8, 6.0), 5800, "cell", mass_basis="source",
+# --- Mid-body drives, battery & electronics zone: x in [-4.0, 8.0] ---
+add("worm-miter-drive-17-4ph", "coupler_mechanism",
+    "17-4PH single-start self-locking worm (d1=3.0 mm, lambda=4.764 deg, self-locks mu=0.12-0.23), miter bevels, bushes & collars",
+    box_from_bounds(-3.8, 8.0, -15.8, -6.2, 6.2, 15.8), 825, "ph")
+add("coupler-drive-0615", "actuator",
+    "Faulhaber 0615/06-1 coupler actuator (2,610 mW peak; 607.52 N*mm worm output vs 58.89-78.85 nominal / 409.41 adverse)",
+    box_from_bounds(-3.8, 8.0, -15.8, -6.2, -6.0, 6.0), 2500, "f0615", peak=2610, avg=1170, mass_basis="source")
+add("yaw-drive-0615", "actuator",
+    "Faulhaber 0615/06-1 yaw actuator (2,610 mW peak) driving compound bronze/steel yaw gear train",
+    box_from_bounds(-3.8, 8.0, -15.8, -6.2, -15.8, -6.2), 2500, "f0615", peak=2610, avg=1170, mass_basis="source")
+add("cell", "energy_source",
+    "1S 240 mAh 30C continuous LiPo cell (3.7 V, 7.2 A cont -> 26,640 mW >= 6,420 mW simultaneous peak, 4.15x G4 margin) + PA12 cradle",
+    box_from_bounds(-3.8, 8.0, -6.0, 6.0, -15.8, 15.8), 6794, "cell", mass_basis="source",
     extra={"nominal_voltage_v": 3.7, "rated_continuous_discharge_a": 7.2, "energy_mj": 3196800})
-add("controller", "controller", "Adafruit QT Py ESP32-C3 + dual DRV8835 H-bridges & power distribution",
-    box_from_bounds(-4.0, 2.0, 6.2, 15.8, -15.8, 15.8), 3600, "mcu", peak=1000, avg=600, mass_basis="source")
-add("sensors-harness", "sensor", "4x flange optical pickups, pin handoff pickups, voltage sense & PTFE/Cu harness",
-    box_from_bounds(-4.0, 2.0, -15.8, -6.2, -15.8, 15.8), 2410, "cu", peak=200, avg=120)
+add("controller", "controller",
+    "ESP32-C3 MCU, dual motor driver ICs, FR4 PCB & PA12 standoffs",
+    box_from_bounds(-3.8, 8.0, 6.2, 15.8, 2.0, 15.8), 1048, "mcu", peak=1000, avg=600, mass_basis="source")
+add("sensors-harness", "sensor",
+    "Cam optical head, yaw readhead, fork end switch & routed Cu harnesses",
+    box_from_bounds(-3.8, 8.0, 6.2, 15.8, -15.8, 1.8), 98, "cu", peak=200, avg=120)
 
-# --- Rear yaw hinge, CRBT205A bearing & tail pin zone: x in [-15.8, -4.2] ---
-add("yaw-bearing-crbt205a", "structure", "IKO CRBT205A ultra-thin crossed-roller yaw bearing (ID 20, OD 30, W 5 mm, 14.8 g)",
-    box_from_bounds(-4.0, 2.0, -6.0, 6.0, -15.8, 15.8), 14800, "crbt", mass_basis="source")
-add("tail-tri-flat-pin", "coupler_mechanism", "Hardened 17-4PH tail tri-flat pin, 3-ball flange, indexed journal hub & 102T yaw sector",
-    box_from_bounds(-15.8, -4.2, -6.0, 6.0, -15.8, 15.8), 9610, "ph")
-add("clamshell-covers", "structure", "Removable upper/lower PA12 SLS outer clamshell covers, fasteners & service lids (Ø59.9896 mm covered envelope)",
-    box_from_bounds(-15.8, -4.2, -15.8, -6.2, -15.8, 15.8), 3458, "pa")
-add("rear-frame-7075", "structure", "7075-T6 rear chassis bulkheads, trunnion journals & bearing seats",
-    box_from_bounds(-15.8, -4.2, 6.2, 15.8, -15.8, 15.8), 3458, "al7075")
+# --- Rear yaw hinge, structure, covers & tail zone: x in [-15.8, -4.0] ---
+add("tail-stud-vkeys-17-4ph", "coupler_mechanism",
+    "Hardened 17-4PH H1025 tail stud with 3 V-keys & -3 deg undercut locking shoulder (14.19 MPa FE peak)",
+    box_from_bounds(-15.8, -4.2, -6.0, 6.0, -15.8, 15.8), 6551, "ph")
+add("yaw-train-spindle", "structure",
+    "17-4PH yaw spindle, compound steel/bronze yaw gears, bushes, thrust collars & fasteners",
+    box_from_bounds(-15.8, -4.2, -15.8, -6.2, 2.0, 15.8), 3551, "ph")
+add("chassis-frame-7075", "structure",
+    "7075-T6 front metal frame, head upper casting, yoke, pivot fork/caps, saddles & machined chassis tie",
+    box_from_bounds(-15.8, -4.2, -15.8, -6.2, -15.8, 1.8), 7378, "al7075")
+add("clamshell-covers-pa12", "structure",
+    "Removable upper & lower PA12 SLS outer covers & 4x cover screws (Ø59.6400 mm covered continuous sphere)",
+    box_from_bounds(-15.8, -4.2, 6.2, 15.8, -15.8, 15.8), 5012, "pa")
 
 body = [prim_box("kin-envelope", "body", BX0, BX1, -BY, BY, -BZ, BZ)]
 cavity = [prim_box("cavity-envelope", "cavity", BX0, BX1, -BY, BY, -BZ, BZ)]
@@ -141,7 +138,7 @@ def run_checks():
     cell = next(c for c in comps if c["kind"] == "energy_source")
     cap = cell["nominal_voltage_v"] * cell["rated_continuous_discharge_a"] * 1000.0
     diag = math.sqrt((BX1 - BX0) ** 2 + (2 * BY) ** 2 + (2 * BZ) ** 2)
-    print(f"cand-d v8: {len(comps)} components, total mass = {tot} mg ({tot/1000:.3f} g), diag = {diag:.3f} mm")
+    print(f"cand-d v9: {len(comps)} components, total mass = {tot} mg ({tot/1000:.3f} g), diag = {diag:.3f} mm")
     print(f"G4 peak power = {pk} mW vs {cap:.0f} mW source (margin {cap/pk:.2f}x)")
     return tot
 
@@ -154,7 +151,7 @@ if __name__ == "__main__":
         decl = {
             "schema_version": 1,
             "candidate_id": "cand-d",
-            "candidate_version": 8,
+            "candidate_version": 9,
             "family": "B",
             "declared_on": DECLARED,
             "author": text["author"],

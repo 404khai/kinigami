@@ -1,49 +1,45 @@
 {
- "author": "Devin (engineering lead, cand-d v8 author under Q101 delegation)",
- "summary": "Family B, cand-d v8 (Q101). Centered coaxial tri-roller coupler with 17-4PH H1025 steel cage, curved-top deepened Station 1 dovetail mortise seated in a 17-4PH H1025 front insert ring, zero-slope positive crosshead deadbolt (no springs, magnets, or SMA), dual NSK 692 relay bearings, and actual-mass (137.57 g) drive reductions (2x sleeve, 15:1 selector, 10:1 ejector, 102:9 yaw) packaged inside Q12's 60 mm enclosing sphere (\u00d859.9896 mm covered in Take 92/94 3D mesh audit; \u00d859.56 mm declaration envelope).",
- "assembly_access": "Assemble the 17-4PH front insert ring, 17-4PH steel cage, dual NSK 692 relay bearings, and centered M18 ring-nut cartridge coaxially from the front barrel bore. Extract/install the stepped M18 nut with both clamshells installed (Take 88/92 verified). Install the 5x Faulhaber 0615/06-1 gearmotors, CRBT205A crossed-roller yaw bearing, 102T yaw sector, QT Py ESP32-C3 controller, and 1S 240 mAh 30C LiPo through the removable upper/lower service covers (Take 86/92 verified).",
- "mount_head": "Coaxial barrel front datum at x=+22.00 mm (y=0.00, z=0.00 mm) on 7075-T6 housing with 7.60 mm 17-4PH H1025 front insert ring (x in [-16.10,-8.50] local, r in [9.70,10.90] mm) and curved-top Station 1 dovetail mortise (r_max=10.550 mm, uniform 0.350 mm outer steel wall).",
- "mount_tail": "Tail tri-flat crowned pin and 3-ball flange mounted coaxially at x=-16.00 mm (y=0.00, z=0.00 mm), mated to the 102T yaw sector / CRBT205A crossed-roller yaw hinge.",
- "retention": {
-  "requires_power_to_hold": false,
-  "mechanism_kind": "geometric_interlock",
-  "mechanism": "Three radially captured hardened rollers in a 17-4PH H1025 steel cage (383.25 MPa peak at 137.57 g, 2.61x yield margin; 50/50 skewed trunnion corridors clear) are held behind the tail flange by a centered keyed M18 coaxial sleeve (e=0, eliminating eccentric cocking). Station 1 reaction seats into a curved-top deepened dovetail mortise in a 17-4PH H1025 front insert ring (299.22 MPa Variant A / 97.48 MPa Variant B at 137.57 g, 3.34x-10.26x H1025 yield; 0.488 MPa outer 7075 interface). Power-off passive retention is positively enforced at mu=0 by (a) a captured handoff spacer maintaining >=0.241-0.2785 mm far-bush engagement on at least one pin and blocking both residual-torque signs, and (b) a zero-slope (0.0 deg flank) 17-4PH H1025 deadbolt lug (0.80 x 1.00 x 1.20 mm) on the parked ejector crosshead (0.0 N mu=0 axial backdrive, 0.30 deg free play, 87.7x shear / 121.6x bearing SF at 75 N*mm). No spring-closed latch, magnet, or SMA is used.",
-  "component_ids": [
-   "barrel-7075",
-   "front-insert-ring-17-4ph",
-   "steel-cage-17-4ph",
-   "m18-ring-nut",
-   "coaxial-sleeve-skirt",
-   "crosshead-deadbolt-17-4ph",
-   "relay-bearings-nsk692",
-   "ejector-drive-0615",
-   "sleeve-drive-0615",
-   "selector-drive-0615",
-   "pilot-drive-0615",
-   "tail-tri-flat-pin"
+  "author": "Devin (engineering lead, cand-d v9 author under Q103 delegation)",
+  "summary": "Family B, cand-d v9 (Q103). 2-motor desmodromic concentric-dwell 3-dog + 45-deg open-funnel coupler with -3 deg undercut guest locking shoulder, 17-4PH H1025 closed-track cam plate, 108:1 single-start self-locking worm drive (m=0.25 mm, lambda=4.764 deg), pinless axially-inserted split ejector fork, and 2x Faulhaber 0615/06-1 actuators packaged inside Q12's 60 mm enclosing sphere (Ø59.6400 mm covered continuous sphere at 66.582 g in Take 102b with 0 overlaps across 481,950 internal and 29,261,250 registered pair-poses; 6,420 mW <= 26,640 mW G4 power).",
+  "assembly_access": "Both PA12 outer clamshell covers pull clear (Take 102b pulls.json verified); the cell leads, cradle, and 1S LiPo cell remove cleanly after cover removal. The pinless 17-4PH ejector fork inserts axially into the completed bronze face-crown rotor, followed by both radial follower pins. The full geometric assembly sequence reverses without any trapped part.",
+  "mount_head": "45-deg open-funnel 17-4PH H1025 front coupler barrel datum at x=+22.00 mm (y=0.00, z=0.00 mm) housing 3 radial locking dogs (0/120/240 deg), 17-4PH closed-track desmodromic cam plate, C95400 108T worm wheel, and central split ejector fork (Take 102b).",
+  "mount_tail": "Hardened 17-4PH H1025 rear guest stud with 3 V-keys, -3 deg undercut locking shoulder, and yaw-yoke pivot at x=-16.00 mm (y=0.00, z=0.00 mm), driven across +-15 deg yaw by the second Faulhaber 0615/06-1 actuator.",
+  "retention": {
+    "requires_power_to_hold": false,
+    "mechanism_kind": "geometric_interlock",
+    "mechanism": "Three radial 17-4PH H1025 locking dogs engage a -3 deg undercut guest locking shoulder (retaining an inward-facing contact sign even at 1 deg adverse dog tilt) and are positively confined in both lock and unlock directions by a 17-4PH H1025 closed-track desmodromic cam plate (stopping radial dog motion after 0.055 mm at PARK, well before the 1.30 mm shoulder clearance) driven by a 108:1 single-start self-locking worm (m=0.25 mm, d1=3.0 mm, lambda=4.764 deg). The smooth concentric dwell (dr/dtheta=0) transmits zero ideal backdrive torque, and both worm torque signs admit static self-locking across all 31/31 sampled phases for mu=0.12-0.23 (max required mu=0.1065; no lock at mu=0 claimed). No springs, magnets, or SMA are used (Q85).",
+    "component_ids": [
+      "funnel-barrel-17-4ph",
+      "locking-dogs-17-4ph",
+      "cam-track-plate-17-4ph",
+      "worm-wheel-108t-c95400",
+      "worm-miter-drive-17-4ph",
+      "ejector-fork-crowns",
+      "coupler-drive-0615",
+      "tail-stud-vkeys-17-4ph"
+    ],
+    "release": {
+      "bounded_independent_release": true,
+      "means": "Rotating the 108:1 worm wheel through the 17-4PH closed-track desmodromic cam plate positively retracts all three dogs by 1.90 mm (clearing the 1.30 mm -3 deg undercut shoulder) before the C95400 bronze face crowns drive the pinless split ejector fork axially through a 5.50 mm stroke (centered sweep clears through 5.45 mm; 45-deg open funnel self-releases at +0.5445 N/N for mu=0.23 and prevents bore-wall wedging). Dry six-axis contact unlock requires 58.89/78.85 N*mm (adverse signed-tripod side-load 409.41 N*mm) versus 607.52 N*mm nominal worm output (7.7x-10.3x nominal / 1.48x adverse torque margin). At x=5.20 mm the centered tip clears the funnel mouth; no ballistic or velocity credit is claimed, and independent external/tabletop support must carry any residual lateral/roll wrench after mouth clearance. Cam optical head, yaw readhead, and fork end switch report output state."
+    }
+  },
+  "alignment": [
+    {
+      "kind": "geometric_guide",
+      "description": "45-deg open funnel cone in the 17-4PH H1025 front barrel paired with three 120-deg V-keys on the hardened 17-4PH tail stud; no alignment magnets.",
+      "justification": "The 45-deg open funnel guides coarse axial/radial entry into the 17-4PH barrel bore while the three 120-deg V-keys index roll to 0 deg before the three radial dogs close behind the -3 deg undercut shoulder. Take 102b verifies 0 overlaps across 481,950 internal and 29,261,250 registered two-Kin pair-poses through +-15 deg yaw and full coupler stroke inside Ø59.6400 mm; engagement is verified physically via the cam optical head and fork end switch rather than assumed.",
+      "component_ids": [
+        "funnel-barrel-17-4ph",
+        "locking-dogs-17-4ph",
+        "tail-stud-vkeys-17-4ph"
+      ]
+    }
   ],
-  "release": {
-   "bounded_independent_release": true,
-   "means": "Deliberate release is powered solely by the host head in a sequenced four-step mechanical path under the full 137.57 g (W=1.3491 N) tabletop wrench box: (1) ejector pre-strokes 0.90 mm to withdraw the zero-slope deadbolt lug; (2) 15:1 selector drive rotates the catch to the release window (13.24-19.28 N*mm <= 23.96 N*mm 0615/06-1 rating); (3) 2x-ratio centered M18 sleeve drive retracts the tri-roller sleeve without eccentric cocking (17.44-21.80 N*mm <= 23.96 N*mm across service/table/fault); (4) 10:1 ejector drive with dual NSK 692 relay bearings (98 N static each, 1.89x static margin) pushes the guest clear past the pilot plane (x_guest=6.76 mm, 0.74 mm before end-of-stroke) at 22.06 N*mm (M3x0.35) / 21.85 N*mm (M3x0.25) <= 23.96 N*mm. Post-pilot, all 128/128 corners of the 6D table-load wrench box (mu=0 and 0.23) at 137.57 g escape cleanly with zero 3D Manifold mesh recontacts (min_gap >= 0.1827 mm). Independent flange/pin optical pickups report lock/unlock output state."
-  }
- },
- "alignment": [
-  {
-   "kind": "geometric_guide",
-   "description": "Coaxial chamfered pilot bore and 3-ball / tri-flat kinematic guide faces with rear taper assist; no alignment magnets.",
-   "justification": "Controlled quasistatic prepositioning guides the guest tri-flat pin into the coaxial pilot bore (x in [-2.00, 0.00] local) and seats the three crowned balls against the cage and V-plate seats. Release and engagement are physical processes; an obstructed presentation is rejected by the output-state pickups rather than reported as a lock.",
-   "component_ids": [
-    "barrel-7075",
-    "steel-cage-17-4ph",
-    "tail-tri-flat-pin"
-   ]
-  }
- ],
- "limitations": [
-  "Gate 1 is paper/numerical feasibility; no physical prototype, full dynamic contact solver, fatigue life, or R10 acceptance is claimed.",
-  "Takes 94-97 actual-mass structural and drive checks use conservative 1.965x rescaling of Take 91/85/88 load bounds; full 3D elastic FEA of the 0.35 mm steel insert wall and drive-train tolerance stack remains for later hardware detail design.",
-  "Take 96 128-corner 6D post-pilot escape begins once the guest pin tail clears the pilot plane (x_guest = 6.76 mm); it relies on the analytic pilot-guided taper assist for x_guest < 6.76 mm.",
-  "Take 94 verified zero overlaps for the Take 93 insert/deadbolt additions and inherited Take 92's 70,876 internal + 142,129 registered inter-Kin sweep counts because the exterior silhouette (\u00d859.9896 mm) is unchanged.",
-  "No inter-unit power transfer, autonomous capture, 5-Kin chain dynamics, or impact survival is claimed."
- ]
+  "limitations": [
+    "C95400 bronze 108T worm-wheel flank contact screens at 199.91 MPa (optimistic full 6 mm face; 2.45 mm projected width within worm reach): below C95400's 221 MPa tensile yield and typical 450-550 MPa AGMA contact stress allowable, but above a 0.5xSy=110.5 MPa screen; physical wear/life testing is required in Gate 2/3.",
+    "Single-pin adverse side-load contact on the 17-4PH cam track screens at 623.84 MPa (316.22 MPa nominal vs 1000 MPa H1025 yield); assigned-load FE peaks on slot lip (38.10 MPa), dog (54.77 MPa), shoulder (14.19 MPa), and frame sector (23.99 MPa) all carry >18x yield margin.",
+    "At x=5.20 mm terminal separation the centered guest tip clears the host funnel mouth; under 20 N compression the pusher-only state lacks 26.20 N lateral (or 7.04 N*mm roll) support. No velocity credit is claimed; independent external/tabletop support must carry the wrench after mouth clearance.",
+    "Worm self-locking is established for mu=0.12-0.23 (max required mu=0.1065 across 31 phases); no static lock at mu=0 is claimed, and the modeled outer track facet couples to the ramp at 14.5 deg.",
+    "Isolated 1 N FE on the 7075 chassis tie showed an unconverged local corner singularity (184/303/826 MPa across 3 meshes); installed cover/frame load sharing requires Gate 2/3 validation."
+  ]
 }
