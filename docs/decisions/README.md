@@ -114,3 +114,4 @@ Append-only record of Kinigami's engineering decisions (Q39).
 | Q101 | [Adopt centered coaxial tri-roller coupler with positive deadbolt and actual-mass drive sizing in cand-d v8](Q101-cand-d-v8-coaxial-tri-roller.md) (agent decision under owner delegation) | accepted design direction |
 | Q102 | [Gate 1 run 13 disposition (cand-d v8)](Q102-gate1-run13-disposition.md) (agent decision under owner delegation) | accepted |
 | Q103 | [Adopt 2-motor desmodromic concentric-dwell 3-dog + 45° open-funnel coupler in cand-d v9](Q103-cand-d-v9-desmodromic-3dog.md) (agent decision under owner delegation) | accepted design direction |
+| Q104 | [Gate 1 run 14 disposition (cand-d v9 — G1–G8 pass)](Q104-gate1-run14-disposition.md) (agent decision under owner delegation) | accepted |

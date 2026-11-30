@@ -826,3 +826,9 @@ Packaging Graft. Package Take 83's centered coaxial sleeve drive, slotted trunni
 ### Take 102a — mechanics verification on final 66.582 g Take 102b package (exploratory)
 
 - Archived in `docs/studies/desmodromic-verify102a/`: real closed track stops dog at `0.055 mm`, `-3°` undercut stays inward-facing at `1°` tilt, worm self-locks across all `31/31` phases for `μ = 0.12–0.23` (`μ_req ≤ 0.1065`), dry unlock `58.89/78.85 N·mm` (adverse `409.41` vs `607.52 N·mm` = `1.48×`), FE peaks `38.10` slot / `54.77` dog / `14.19` shoulder / `23.99 MPa` frame, `199.91 MPa` bronze flank screen, centered sweep clear through `5.45 mm` with explicit external-support boundary at `≥ 5.20 mm`.
+
+### Take 103 — Formal `cand-d v9` promotion & clean-tree Official Gate 1 Run 14 (G1–G8 pass)
+
+- **Graft:** `v9-promotion` (from `634ef2a`, `feat/cand-d-coupler-first`).
+- **Commits:** `89f8934` (Q103 decision), `041beb5` (frozen `cand-d v9` declaration `61a6928fc22a...`, `dossier-v9.md`, `declaration-v8.json` archive), `c2682a5` (independent `retention-review-v9-r1.md` and `originality-review-gate1-v9-r1.md`, both `outcome: pass`), plus Official Run 14 (`results/gates/gate1-v1/run14-c2682a5-ReleaseSafe.json`, `working_tree_dirty: false`) and Q104 disposition.
+- **Outcome:** **Official clean-tree Gate 1 PASS (G1–G8)** for `cand-d v9` (`66.582 g`, `Ø59.6400 mm` covered continuous sphere / `59.527 mm` declaration body diagonal, `0` overlaps across `481,950` internal & `29,261,250` registered poses, `6,420 ≤ 26,640 mW` G4 power, passive unpowered retention without springs/magnets/SMA). All five Gate 2/3 limitations remain explicitly recorded in `declaration.json`, `retention-review-v9-r1.md`, and `Q104`.
